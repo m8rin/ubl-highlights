@@ -98,13 +98,23 @@ tr.top td.sticky, tr.top td.vid { background: #3a2c3a; }
 .vid { position: sticky; right: 0; z-index: 1; background: var(--panel); box-shadow: -10px 0 10px -10px #000a; }
 th.vid { z-index: 2; background: #0f2240; }
 tfoot td.vid { background: #0f2240; }
-tr.top .name::after { content: " ★"; color: var(--orange); }
+tr.top .nm::after { content: " ★"; color: var(--orange); }
 tfoot td { background: #0f2240; font-weight: 700; color: var(--text); }
 tfoot td.sticky { background: #0f2240; }
 .play { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-width: 40px; height: 34px; padding: 0 10px; border-radius: 999px; background: var(--orange); color: #062033; font-size: 14px; font-weight: 700; transition: transform .15s, filter .15s; }
 .play:hover { transform: scale(1.06); filter: brightness(1.1); }
 .play span { display: none; }
 @media (min-width: 640px) { .play span { display: inline; } }
+
+/* Предупреждение о неполных хайлайтах */
+:root { --amber: #f5b042; }
+.warn-icon { flex: none; width: 1.15em; height: 1.15em; fill: none; stroke: var(--amber); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; vertical-align: -0.2em; }
+.warn { display: flex; gap: 12px; align-items: flex-start; margin-top: 14px; padding: 12px 14px; border-radius: var(--radius); border: 1px solid #f5b04255; border-left: 5px solid var(--amber); background: #f5b0421c; color: #ffe2b0; font-size: 15px; line-height: 1.45; }
+.warn .warn-icon { width: 24px; height: 24px; margin-top: 1px; }
+.warn b { color: #fff; font-weight: 600; }
+.warn-tag { display: flex; align-items: center; gap: 6px; margin-top: 8px; font-size: 13px; color: var(--amber); }
+td small.miss { display: flex; align-items: center; gap: 4px; margin-top: 2px; color: var(--amber); font-size: 11px; line-height: 1.25; }
+.nov { display: inline-flex; align-items: center; gap: 3px; height: 34px; padding: 0 8px; border-radius: 999px; border: 1px solid #f5b04266; color: var(--amber); font-size: 13px; font-weight: 600; cursor: help; }
 
 /* Состояния */
 .state { margin: 40px auto; max-width: 420px; text-align: center; color: var(--muted); }

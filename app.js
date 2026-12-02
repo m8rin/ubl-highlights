@@ -40,9 +40,9 @@ async function load(path) {
 function normalize(raw, gameId) {
   const teams = (Array.isArray(raw?.teams) ? raw.teams : []).map(team => ({
     name: String(team?.name ?? ''), score: num(team?.score),
-    players: (Array.isArray(team?.players) ? team.players : []).map(p => ({ ...p, number: String(p?.number ?? ''), name: String(p?.name ?? '') })),
+    players: (Array.isArray(team?.players) ? team.players : []).map(p => ({ ...p, number: String(p?.number ?? ''), name: String(p?.name ?? ''), missing: num(p?.missing) ?? 0 })),
   }));
-  return { gameId: raw?.gameId ?? gameId, date: String(raw?.date ?? ''), title: String(raw?.title ?? ''), division: raw?.division || '', teams };
+  return { gameId: raw?.gameId ?? gameId, date: String(raw?.date ?? ''), title: String(raw?.title ?? ''), division: raw?.division || '', missing: num(raw?.missing) ?? 0, teams };
 }
 async function loadGame(id) {
   const key = String(id);
@@ -53,7 +53,7 @@ async function loadIndex() {
   if (state.index) return state.index;
   const rows = await load('games/index.json');
   state.index = (Array.isArray(rows) ? rows : []).map(row => ({
-    gameId: row.gameId, date: String(row.date ?? ''), title: String(row.title ?? ''), division: row.division || '',
+    gameId: row.gameId, date: String(row.date ?? ''), title: String(row.title ?? ''), division: row.division || '', missing: num(row.missing) ?? 0,
     teams: Array.isArray(row.teams) ? row.teams.map(t => ({ name: String(t.name ?? ''), score: num(t.score) })) : [],
   })).sort((a, b) => b.date.localeCompare(a.date) || b.gameId - a.gameId);
   return state.index;
@@ -94,6 +94,7 @@ function gameCard(game, found) {
     h('span', { class: 'badge' }, h('i'), divOf(game.division).name),
     a && b ? [side(a, b), side(b, a)] : h('p', { class: 'title' }, game.title || `Матч ${game.gameId}`),
     found ? h('p', { class: 'found' }, `Игрок: ${found}`) : null,
+    game.missing > 0 ? h('p', { class: 'warn-tag' }, warnIcon(), 'часть хайлайтов отсутствует') : null,
     h('span', { class: 'go' }, 'Смотреть хайлайты ›'));
 }
 /** Совпадение запроса с командой/названием или (если игры уже загружены) с игроком; возвращает `true` или имя игрока. */
@@ -139,6 +140,15 @@ function renderList(index, divKey) {
   window.scrollTo(0, state.back ? state.scroll : 0);
   state.back = false;
 }
+/** Иконка-предупреждение (треугольник с восклицательным знаком). */
+function warnIcon() {
+  const ns = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(ns, 'svg');
+  svg.setAttribute('viewBox', '0 0 24 24'); svg.setAttribute('aria-hidden', 'true'); svg.setAttribute('class', 'warn-icon');
+  const path = document.createElementNS(ns, 'path'); path.setAttribute('d', 'M12 3 2 20h20L12 3Zm0 6v5m0 3v.5');
+  svg.append(path);
+  return svg;
+}
 function searchIcon() {
   const ns = 'http://www.w3.org/2000/svg';
   const svg = document.createElementNS(ns, 'svg');
@@ -183,15 +193,17 @@ function sorted(players) {
     return (typeof x === 'string' ? x.localeCompare(y, 'ru') : x - y) * dir || byNumber(a, b);
   });
 }
+const missText = count => `часть бросков без видео (${count})`;
 function teamTable(team, stats, redraw) {
   const best = Math.max(0, ...team.players.map(p => num(p.points) ?? 0));
   const cols = stats ? COLUMNS : COLUMNS.slice(0, 2);
   const head = h('tr', {}, ...cols.map(col => h('th', { scope: 'col', class: col.key === 'name' ? 'sticky p l' : col.key === 'number' ? 'sticky n' : '', 'aria-sort': state.sort.key === col.key ? (state.sort.dir > 0 ? 'ascending' : 'descending') : null },
     h('button', { type: 'button', on: { click: () => { state.sort = { key: col.key, dir: state.sort.key === col.key ? -state.sort.dir : col.key === 'name' || col.key === 'number' ? 1 : -1 }; redraw(); } } }, col.label))), h('th', { scope: 'col', class: 'vid' }, 'Видео'));
   const rows = sorted(team.players).map(p => h('tr', { class: stats && best > 0 && num(p.points) === best ? 'top' : '' },
-    h('td', { class: 'num sticky n' }, p.number || '—'), h('td', { class: 'name l sticky p' }, p.name),
+    h('td', { class: 'num sticky n' }, p.number || '—'), h('td', { class: 'name l sticky p' }, h('span', { class: 'nm' }, p.name), p.missing > 0 ? h('small', { class: 'miss', title: missText(p.missing) }, warnIcon(), missText(p.missing)) : null),
     ...(stats ? cells(p).map(([content, cls]) => h('td', { class: cls }, content)) : []),
-    h('td', { class: 'vid' }, safeUrl(p.url) ? h('a', { class: 'play', href: p.url, target: '_blank', rel: 'noopener', 'aria-label': `Смотреть хайлайты: ${p.name}` }, '▶', h('span', {}, 'Смотреть')) : null)));
+    h('td', { class: 'vid' }, safeUrl(p.url) ? h('a', { class: 'play', href: p.url, target: '_blank', rel: 'noopener', 'aria-label': `Смотреть хайлайты: ${p.name}` }, '▶', h('span', {}, 'Смотреть'))
+      : p.missing > 0 ? h('span', { class: 'nov', title: missText(p.missing), 'aria-label': missText(p.missing) }, warnIcon(), String(p.missing)) : null)));
   const all = team.players;
   const total = stats ? h('tfoot', {}, h('tr', {}, h('td', { class: 'sticky n' }), h('td', { class: 'l sticky p' }, 'Итого'),
     h('td', {}, String(sum(all, p => num(p.points)))),
@@ -219,6 +231,8 @@ function renderGame(game) {
       h('div', { class: 'meta' }, h('span', { class: 'badge' }, h('i'), divOf(game.division).name), h('span', {}, dayTitle(game.date))),
       a && b ? h('div', { class: 'versus' }, side(a, b), h('div', { class: 'colon' }, ':'), side(b, a)) : h('h2', { class: 'title' }, game.title),
       scorer && scorer.points > 0 ? h('p', { class: 'best' }, 'Лучший скорер: ', h('b', {}, `${scorer.name} (${scorer.team})`), `, ${scorer.points} очк.`) : null),
+    game.missing > 0 ? h('aside', { class: 'warn', role: 'note' }, warnIcon(), h('p', {}, h('b', {}, 'Части хайлайтов в этом матче нет: '),
+      `в первом периоде были проблемы со статистикой, и таймкоды бросков не совпадают с видео. Бросков без видео: ${game.missing}`)) : null,
     tables);
   window.scrollTo(0, 0);
 }

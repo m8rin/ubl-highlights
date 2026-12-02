@@ -2,18 +2,20 @@
 <html lang="ru">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Хайлайты УБЛ</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1b33">
+  <meta name="description" content="Хайлайты игроков Уфимской баскетбольной лиги: счёт, статистика и клипы по каждому матчу.">
+  <title>УБЛ · Хайлайты</title>
+  <link rel="icon" href="logo.png" type="image/png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
-    <h1>Хайлайты УБЛ</h1>
-    <label for="game">Матч</label>
-    <select id="game" disabled><option>Загрузка…</option></select>
-    <p id="message" role="status"></p>
-    <div id="teams"></div>
-  </main>
+  <header class="top">
+    <a class="brand" href="#/"><img src="logo.png" alt="" width="40" height="44"><span><b>УБЛ</b> · Хайлайты</span></a>
+  </header>
+  <main id="app" aria-live="polite"></main>
+  <footer class="foot">Уфимская баскетбольная лига · #уфабаскетбольная</footer>
+  <noscript><p class="note">Для работы страницы нужен JavaScript.</p></noscript>
   <script src="app.js"></script>
 </body>
 </html>

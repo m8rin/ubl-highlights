@@ -1,0 +1,33 @@
+'use strict';
+/* ID счётчика задаётся в meta yandex-metrica-id. До настройки запросов к Метрике нет. */
+(() => {
+  const id = Number(document.querySelector('meta[name="yandex-metrica-id"]')?.content);
+  const enabled = Number.isSafeInteger(id) && id > 0 && location.hostname === 'm8rin.github.io';
+  let previous;
+  if (enabled) {
+    window.ym = window.ym || function () { (window.ym.a = window.ym.a || []).push(arguments); };
+    window.ym.l = Date.now();
+    const script = document.createElement('script');
+    script.async = true;
+    script.src = `https://mc.yandex.ru/metrika/tag.js?id=${id}`;
+    document.head.append(script);
+    // Все просмотры SPA отправляем сами, без двойного учёта первого открытия.
+    window.ym(id, 'init', { defer: true, trackHash: false, trackLinks: true, accurateTrackBounce: true, webvisor: false, clickmap: false });
+  }
+  function send(method, ...args) {
+    if (!enabled) return;
+    try { window.ym(id, method, ...args); } catch { /* аналитика не мешает навигации */ }
+  }
+  window.hlAnalytics = {
+    page(game) {
+      const url = location.href;
+      if (url === previous) return;
+      send('hit', url, { title: document.title, referer: previous || document.referrer });
+      previous = url;
+      if (game) send('reachGoal', 'game_open', { match: { gameId: game.gameId, title: game.title, division: game.division || 'none' } });
+    },
+    video(game, team, player) {
+      send('reachGoal', 'video_open', { clip: { gameId: game.gameId, match: game.title, team: team.name, player: player.name, number: player.number } });
+    },
+  };
+})();

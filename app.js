@@ -194,7 +194,7 @@ function sorted(players) {
   });
 }
 const missText = count => `часть бросков без видео (${count})`;
-function teamTable(team, stats, redraw) {
+function teamTable(team, stats, redraw, game) {
   const best = Math.max(0, ...team.players.map(p => num(p.points) ?? 0));
   const cols = stats ? COLUMNS : COLUMNS.slice(0, 2);
   const head = h('tr', {}, ...cols.map(col => h('th', { scope: 'col', class: col.key === 'name' ? 'sticky p l' : col.key === 'number' ? 'sticky n' : '', 'aria-sort': state.sort.key === col.key ? (state.sort.dir > 0 ? 'ascending' : 'descending') : null },
@@ -202,7 +202,7 @@ function teamTable(team, stats, redraw) {
   const rows = sorted(team.players).map(p => h('tr', { class: stats && best > 0 && num(p.points) === best ? 'top' : '' },
     h('td', { class: 'num sticky n' }, p.number || '—'), h('td', { class: 'name l sticky p' }, h('span', { class: 'nm' }, p.name), p.missing > 0 ? h('small', { class: 'miss', title: missText(p.missing) }, warnIcon(), missText(p.missing)) : null),
     ...(stats ? cells(p).map(([content, cls]) => h('td', { class: cls }, content)) : []),
-    h('td', { class: 'vid' }, safeUrl(p.url) ? h('a', { class: 'play', href: p.url, target: '_blank', rel: 'noopener', 'aria-label': `Смотреть хайлайты: ${p.name}` }, '▶', h('span', {}, 'Смотреть'))
+    h('td', { class: 'vid' }, safeUrl(p.url) ? h('a', { class: 'play', href: p.url, target: '_blank', rel: 'noopener', 'aria-label': `Смотреть хайлайты: ${p.name}`, on: { click: () => window.hlAnalytics?.video(game, team, p), auxclick: event => { if (event.button === 1) window.hlAnalytics?.video(game, team, p); } } }, '▶', h('span', {}, 'Смотреть'))
       : p.missing > 0 ? h('span', { class: 'nov', title: missText(p.missing), 'aria-label': missText(p.missing) }, warnIcon(), String(p.missing)) : null)));
   const all = team.players;
   const total = stats ? h('tfoot', {}, h('tr', {}, h('td', { class: 'sticky n' }), h('td', { class: 'l sticky p' }, 'Итого'),
@@ -221,7 +221,7 @@ function renderGame(game) {
   const side = (team, other) => h('div', { class: `side${scored && team.score > other.score ? ' win' : ''}` }, h('h2', {}, team.name), h('div', { class: 'big' }, scored ? String(team.score) : '—'));
   const scorer = stats ? game.teams.flatMap(team => team.players.map(p => ({ ...p, team: team.name }))).sort((x, y) => (y.points ?? 0) - (x.points ?? 0))[0] : null;
   const tables = h('div', {});
-  const draw = () => tables.replaceChildren(...game.teams.map(team => teamTable(team, stats, draw)));
+  const draw = () => tables.replaceChildren(...game.teams.map(team => teamTable(team, stats, draw, game)));
   draw();
   document.title = `${game.title || 'Матч'} · УБЛ · Highlights`;
   state.back = true;
@@ -245,11 +245,14 @@ async function render() {
   try {
     if (kind === 'game' && arg) {
       view(h('a', { class: 'back', href: state.listRoute }, '← Все игры'), h('div', { class: 'skel tall' }));
-      renderGame(await loadGame(decodeURIComponent(arg)));
+      const game = await loadGame(decodeURIComponent(arg));
+      renderGame(game);
+      window.hlAnalytics?.page(game);
       return;
     }
     if (!state.index) view(skeleton(6));
     renderList(await loadIndex(), kind === 'division' && arg ? decodeURIComponent(arg) : 'all');
+    window.hlAnalytics?.page();
   } catch (error) {
     if (kind === 'game') view(stateBox('Матч не найден', 'Возможно, ссылка устарела.', h('a', { class: 'back', href: '#/' }, '← Все игры')));
     else failure(error);

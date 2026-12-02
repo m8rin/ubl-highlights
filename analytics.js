@@ -18,16 +18,17 @@
     if (!enabled) return;
     try { window.ym(id, method, ...args); } catch { /* аналитика не мешает навигации */ }
   }
+  const matchName = game => `${game.date || ''} · ${game.title || 'Матч'} (#${game.gameId})`;
   window.hlAnalytics = {
     page(game) {
       const url = location.href;
       if (url === previous) return;
       send('hit', url, { title: document.title, referer: previous || document.referrer });
       previous = url;
-      if (game) send('reachGoal', 'game_open', { match: { gameId: game.gameId, title: game.title, division: game.division || 'none' } });
+      if (game) send('reachGoal', 'game_open', { match_name: matchName(game) });
     },
     video(game, team, player) {
-      send('reachGoal', 'video_open', { clip: { gameId: game.gameId, match: game.title, team: team.name, player: player.name, number: player.number } });
+      send('reachGoal', 'video_open', { video_name: `${matchName(game)} · ${team.name} · №${player.number || '—'} ${player.name}` });
     },
   };
 })();

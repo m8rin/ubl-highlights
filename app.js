@@ -1,5 +1,5 @@
 'use strict';
-/* Хайлайты УБЛ: список игр по дивизионам и датам, страница матча со статистикой. Данные: games/index.json и games/<id>.json (формат в README). */
+/* Highlights УБЛ: список игр по дивизионам и датам, страница матча со статистикой. Данные: games/index.json и games/<id>.json (формат в README). */
 
 /** Дивизионы УБЛ: цвет плашки и цвет текста на ней. */
 const DIVS = {
@@ -223,7 +223,7 @@ function renderGame(game) {
   const tables = h('div', {});
   const draw = () => tables.replaceChildren(...game.teams.map(team => teamTable(team, stats, draw)));
   draw();
-  document.title = `${game.title || 'Матч'} · УБЛ · Хайлайты`;
+  document.title = `${game.title || 'Матч'} · УБЛ · Highlights`;
   state.back = true;
   view(
     h('a', { class: 'back', href: state.listRoute }, '← Все игры'),
@@ -241,7 +241,7 @@ function renderGame(game) {
 
 async function render() {
   const [, kind, arg] = location.hash.split('/');
-  document.title = 'УБЛ · Хайлайты';
+  document.title = 'УБЛ · Highlights';
   try {
     if (kind === 'game' && arg) {
       view(h('a', { class: 'back', href: state.listRoute }, '← Все игры'), h('div', { class: 'skel tall' }));

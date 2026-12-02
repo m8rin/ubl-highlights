@@ -1,0 +1,292 @@
+{
+  "date": "2026-11-29",
+  "gameId": 1125846,
+  "title": "Молодость – Динамо-юниор",
+  "teams": [
+    {
+      "name": "Молодость",
+      "score": 97,
+      "players": [
+        {
+          "number": "7",
+          "name": "Токарь Никита",
+          "points": 20,
+          "fg2": 5,
+          "fg2a": 7,
+          "fg3": 1,
+          "fg3a": 2,
+          "ft": 7,
+          "fta": 13,
+          "url": "https://yadi.sk/i/zTk2mqxw8Ye5kg"
+        },
+        {
+          "number": "9",
+          "name": "Ахметшин Артур",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "10",
+          "name": "Степанов Максим",
+          "points": 17,
+          "fg2": 2,
+          "fg2a": 9,
+          "fg3": 3,
+          "fg3a": 7,
+          "ft": 4,
+          "fta": 8,
+          "url": "https://yadi.sk/i/zoKR31iXQ_ExgQ"
+        },
+        {
+          "number": "11",
+          "name": "Хафизов Данил",
+          "points": 10,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 1,
+          "fg3a": 2,
+          "ft": 7,
+          "fta": 7,
+          "url": "https://yadi.sk/i/1sZHlPIFRN1W-w"
+        },
+        {
+          "number": "12",
+          "name": "Манайчев Роман",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/zZHDpVq-lx0ofA"
+        },
+        {
+          "number": "17",
+          "name": "Кондратенко Виктор",
+          "points": 19,
+          "fg2": 6,
+          "fg2a": 11,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 7,
+          "fta": 11,
+          "url": "https://yadi.sk/i/4ueijlPpLZKHZA"
+        },
+        {
+          "number": "21",
+          "name": "Севостьянов Вячеслав",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/2086rKSB3DcDsg"
+        },
+        {
+          "number": "52",
+          "name": "Петренко Игорь",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/0nEezuJVRGMhHA"
+        },
+        {
+          "number": "55",
+          "name": "Гилев Валентин",
+          "points": 6,
+          "fg2": 3,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/MwpWPjCnNcYObw"
+        },
+        {
+          "number": "66",
+          "name": "Динисов Роберт",
+          "points": 11,
+          "fg2": 4,
+          "fg2a": 7,
+          "fg3": 1,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/6a0Pob_VRG4Bqw"
+        },
+        {
+          "number": "77",
+          "name": "Гафуров Самир",
+          "points": 6,
+          "fg2": 3,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 1,
+          "url": "https://yadi.sk/i/l8-PgWNSPn7WzQ"
+        }
+      ]
+    },
+    {
+      "name": "Динамо-юниор",
+      "score": 96,
+      "players": [
+        {
+          "number": "3",
+          "name": "Сизов Илья",
+          "points": 11,
+          "fg2": 4,
+          "fg2a": 4,
+          "fg3": 1,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/t0pELrwK5O1xXg"
+        },
+        {
+          "number": "4",
+          "name": "Коновалов Егор",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/Tska7u3AHzNqsQ"
+        },
+        {
+          "number": "9",
+          "name": "Лебедич Ярослав",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/mwQuE7VJ68EJIA"
+        },
+        {
+          "number": "12",
+          "name": "Осокин Степан",
+          "points": 22,
+          "fg2": 6,
+          "fg2a": 13,
+          "fg3": 2,
+          "fg3a": 7,
+          "ft": 4,
+          "fta": 7,
+          "url": "https://yadi.sk/i/pcIbKTrIyK4LeQ"
+        },
+        {
+          "number": "15",
+          "name": "Зыкин Никита",
+          "points": 13,
+          "fg2": 1,
+          "fg2a": 5,
+          "fg3": 3,
+          "fg3a": 8,
+          "ft": 2,
+          "fta": 5,
+          "url": "https://yadi.sk/i/RY-SWmeEdZ7GEw"
+        },
+        {
+          "number": "19",
+          "name": "Бураков Александр",
+          "points": 5,
+          "fg2": 2,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/4nLk1nNWnFpLdQ"
+        },
+        {
+          "number": "21",
+          "name": "Климин Герман",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "31",
+          "name": "Яковлев Яков",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "32",
+          "name": "Валиахметов Урал",
+          "points": 25,
+          "fg2": 9,
+          "fg2a": 17,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 7,
+          "fta": 15,
+          "url": "https://yadi.sk/i/fI1F9JmHZIWG0w"
+        },
+        {
+          "number": "45",
+          "name": "Казаков Никита",
+          "points": 6,
+          "fg2": 3,
+          "fg2a": 5,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/RWHGL0Cq7RcG6A"
+        },
+        {
+          "number": "69",
+          "name": "Абдрафиков Данир",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "99",
+          "name": "Лялин Айгиз",
+          "points": 8,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 2,
+          "fg3a": 3,
+          "ft": 2,
+          "fta": 4,
+          "url": "https://yadi.sk/i/rdMIYYd2xSKTAA"
+        }
+      ]
+    }
+  ],
+  "division": "razvitie"
+}

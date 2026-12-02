@@ -31,5 +31,21 @@
         "score": 52
       }
     ]
+  },
+  {
+    "gameId": 1125839,
+    "date": "2026-11-22",
+    "title": "Юрматы – LEO",
+    "division": "razvitie",
+    "teams": [
+      {
+        "name": "Юрматы",
+        "score": 114
+      },
+      {
+        "name": "LEO",
+        "score": 65
+      }
+    ]
   }
 ]

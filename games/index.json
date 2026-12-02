@@ -2,6 +2,17 @@
   {
     "gameId": 1125844,
     "date": "2026-11-29",
-    "title": "M1GOS – Юрматы"
+    "title": "M1GOS – Юрматы",
+    "division": "razvitie",
+    "teams": [
+      {
+        "name": "M1GOS",
+        "score": 56
+      },
+      {
+        "name": "Юрматы",
+        "score": 87
+      }
+    ]
   }
 ]

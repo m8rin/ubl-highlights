@@ -4,99 +4,276 @@
   "title": "M1GOS – Юрматы",
   "teams": [
     {
-      "name": "Юрматы",
-      "players": [
-        {
-          "number": "1",
-          "name": "Сизов Даниил",
-          "url": "https://yadi.sk/i/9m6iTj8zBsaz8A"
-        },
-        {
-          "number": "3",
-          "name": "Мухутдинов Раушан",
-          "url": "https://yadi.sk/i/JWf7Eu5bWhl1-g"
-        },
-        {
-          "number": "5",
-          "name": "Ермаков Александр",
-          "url": "https://yadi.sk/i/gK2lwl6g1ThEqg"
-        },
-        {
-          "number": "7",
-          "name": "Ермаков Артем",
-          "url": "https://yadi.sk/i/MEi1PpuZbOstsg"
-        },
-        {
-          "number": "8",
-          "name": "Исангулов Ринат",
-          "url": "https://yadi.sk/i/VoQ8dFYAD-_Bcg"
-        },
-        {
-          "number": "10",
-          "name": "Русламханов Рустам",
-          "url": "https://yadi.sk/i/IFNkxjzTFcsN7Q"
-        },
-        {
-          "number": "21",
-          "name": "Бобров Михаил",
-          "url": "https://yadi.sk/i/zxUjsMh1mDtDqQ"
-        },
-        {
-          "number": "22",
-          "name": "Ахметшин Динислам",
-          "url": "https://yadi.sk/i/gRTy0oETgddcqg"
-        },
-        {
-          "number": "69",
-          "name": "Ситников Иван",
-          "url": "https://yadi.sk/i/eSEJGkcup6weSg"
-        },
-        {
-          "number": "00",
-          "name": "Фархутдинов Денис",
-          "url": "https://yadi.sk/i/h--6KvqL6toqzw"
-        }
-      ]
-    },
-    {
       "name": "M1GOS",
+      "score": 56,
       "players": [
         {
           "number": "4",
           "name": "Файрушин Ильяс",
+          "points": 8,
+          "fg2": 2,
+          "fg2a": 12,
+          "fg3": 1,
+          "fg3a": 5,
+          "ft": 1,
+          "fta": 1,
           "url": "https://yadi.sk/i/_zhdz85_rk6aKw"
+        },
+        {
+          "number": "5",
+          "name": "Голозубов Андрей",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
         },
         {
           "number": "7",
           "name": "Туктаров Вадим",
+          "points": 6,
+          "fg2": 3,
+          "fg2a": 6,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
           "url": "https://yadi.sk/i/Yo4ga9GGajt_Ng"
+        },
+        {
+          "number": "9",
+          "name": "Балакишиев Эмиль",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
         },
         {
           "number": "10",
           "name": "Сабиров Азамат",
+          "points": 16,
+          "fg2": 6,
+          "fg2a": 8,
+          "fg3": 1,
+          "fg3a": 5,
+          "ft": 1,
+          "fta": 2,
           "url": "https://yadi.sk/i/-wQ2kprCA_Pc_g"
+        },
+        {
+          "number": "11",
+          "name": "Шишкин Данила",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0
         },
         {
           "number": "14",
           "name": "Тюмбаров Егор",
+          "points": 6,
+          "fg2": 3,
+          "fg2a": 5,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0,
           "url": "https://yadi.sk/i/J5B4z5euBZhlNg"
         },
         {
           "number": "15",
           "name": "Фоминых Егор",
+          "points": 10,
+          "fg2": 5,
+          "fg2a": 6,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 2,
           "url": "https://yadi.sk/i/dm4D3s-MygOujQ"
         },
         {
           "number": "23",
           "name": "Аскаров Марсель",
+          "points": 6,
+          "fg2": 2,
+          "fg2a": 6,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 2,
+          "fta": 6,
           "url": "https://yadi.sk/i/IT2nLEVVtL1NOQ"
         },
         {
           "number": "24",
           "name": "Нухов Илья",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 8,
+          "fg3": 0,
+          "fg3a": 8,
+          "ft": 0,
+          "fta": 0,
           "url": "https://yadi.sk/i/NpDU5OQw4wbUFA"
+        },
+        {
+          "number": "32",
+          "name": "Ярмухаметов Ильнар",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0
+        }
+      ]
+    },
+    {
+      "name": "Юрматы",
+      "score": 87,
+      "players": [
+        {
+          "number": "1",
+          "name": "Сизов Даниил",
+          "points": 6,
+          "fg2": 0,
+          "fg2a": 4,
+          "fg3": 2,
+          "fg3a": 4,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/9m6iTj8zBsaz8A"
+        },
+        {
+          "number": "3",
+          "name": "Мухутдинов Раушан",
+          "points": 4,
+          "fg2": 1,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 2,
+          "fta": 3,
+          "url": "https://yadi.sk/i/JWf7Eu5bWhl1-g"
+        },
+        {
+          "number": "4",
+          "name": "Гайнуллин Руслан",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "5",
+          "name": "Ермаков Александр",
+          "points": 12,
+          "fg2": 6,
+          "fg2a": 11,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/gK2lwl6g1ThEqg"
+        },
+        {
+          "number": "7",
+          "name": "Ермаков Артем",
+          "points": 21,
+          "fg2": 9,
+          "fg2a": 12,
+          "fg3": 1,
+          "fg3a": 4,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/MEi1PpuZbOstsg"
+        },
+        {
+          "number": "8",
+          "name": "Исангулов Ринат",
+          "points": 7,
+          "fg2": 2,
+          "fg2a": 4,
+          "fg3": 1,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 2,
+          "url": "https://yadi.sk/i/VoQ8dFYAD-_Bcg"
+        },
+        {
+          "number": "10",
+          "name": "Русламханов Рустам",
+          "points": 6,
+          "fg2": 2,
+          "fg2a": 6,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 2,
+          "fta": 4,
+          "url": "https://yadi.sk/i/IFNkxjzTFcsN7Q"
+        },
+        {
+          "number": "21",
+          "name": "Бобров Михаил",
+          "points": 4,
+          "fg2": 1,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 2,
+          "fta": 4,
+          "url": "https://yadi.sk/i/zxUjsMh1mDtDqQ"
+        },
+        {
+          "number": "22",
+          "name": "Ахметшин Динислам",
+          "points": 7,
+          "fg2": 3,
+          "fg2a": 6,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 1,
+          "fta": 1,
+          "url": "https://yadi.sk/i/gRTy0oETgddcqg"
+        },
+        {
+          "number": "69",
+          "name": "Ситников Иван",
+          "points": 7,
+          "fg2": 3,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/eSEJGkcup6weSg"
+        },
+        {
+          "number": "00",
+          "name": "Фархутдинов Денис",
+          "points": 13,
+          "fg2": 5,
+          "fg2a": 8,
+          "fg3": 1,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 1,
+          "url": "https://yadi.sk/i/h--6KvqL6toqzw"
         }
       ]
     }
-  ]
+  ],
+  "division": "razvitie"
 }

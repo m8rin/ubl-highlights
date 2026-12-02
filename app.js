@@ -36,6 +36,11 @@ const gameTime = value => {
 };
 const compareGames = (a, b) => b.date.localeCompare(a.date) || (a.time ?? '99:99').localeCompare(b.time ?? '99:99') || Number(a.gameId) - Number(b.gameId);
 const shortDate = date => /^\d{4}-\d{2}-\d{2}$/.test(date) ? date.split('-').reverse().join('.') : 'Без даты';
+function matchDateTime({ date, time }) {
+  const dateLabel = time ? `${shortDate(date)} ${time}` : shortDate(date);
+  const dateTime = date && time ? `${date}T${time}:00+05:00` : date;
+  return h('time', { datetime: dateTime || null }, dateLabel);
+}
 const teamLogoUrl = id => Number.isSafeInteger(Number(id)) && Number(id) > 0 ? `https://ufa.ilovebasket.ru/team-logo/${Number(id)}?apiUrl=https%3A%2F%2Freg.infobasket.su` : null;
 
 /** Неизвестная или недоступная эмблема оставляет аккуратную плашку с инициалами. */
@@ -132,9 +137,8 @@ function gameCard(game, found) {
   const scored = a && b && a.score !== null && b.score !== null;
   const side = (team, other) => h('div', { class: `row${scored && team.score > other.score ? ' win' : ''}` }, teamName(team), scored ? h('b', {}, String(team.score)) : null);
   return h('a', { class: 'card', href: `#/game/${game.gameId}`, vars: colorVars(game.division) },
-    h('div', { class: 'card-head' }, h('span', {}, divOf(game.division).name), h('time', { datetime: game.date || null }, shortDate(game.date))),
+    h('div', { class: 'card-head' }, h('span', {}, divOf(game.division).name), matchDateTime(game)),
     h('div', { class: 'card-body' },
-      h('div', { class: 'card-meta' }, h('span', {}, 'Начало игры · Уфа'), h('time', { datetime: game.time ? `${game.date}T${game.time}:00+05:00` : null, title: 'Время по Уфе (UTC+5)' }, game.time ?? 'Не указано')),
       a && b ? [side(a, b), side(b, a)] : h('p', { class: 'title' }, game.title || `Матч ${game.gameId}`),
       found ? h('p', { class: 'found' }, `Игрок: ${found}`) : null,
       game.missing > 0 ? h('p', { class: 'warn-tag' }, warnIcon(), 'часть хайлайтов отсутствует') : null));
@@ -281,7 +285,7 @@ function teamTable(team, stats, redraw, game) {
   const rows = sorted(team.players).map(p => h('tr', {},
     h('td', { class: 'num sticky n' }, p.number || '—'), h('td', { class: 'name l sticky p' }, h('span', { class: 'nm' }, p.name), p.missing > 0 ? h('small', { class: 'miss', title: missText(p.missing) }, warnIcon(), missText(p.missing)) : null),
     ...(stats ? cells(p).map(([content, cls]) => h('td', { class: cls }, content)) : []),
-    h('td', { class: 'vid' }, safeUrl(p.url) ? h('a', { class: 'play', href: p.url, target: '_blank', rel: 'noopener', 'aria-label': `Смотреть хайлайты: ${p.name}`, on: { click: () => window.hlAnalytics?.video(game, team, p), auxclick: event => { if (event.button === 1) window.hlAnalytics?.video(game, team, p); } } }, '▶', h('span', {}, 'Смотреть'))
+    h('td', { class: 'vid' }, safeUrl(p.url) ? h('a', { class: 'play', href: p.url, target: '_blank', rel: 'noopener', 'aria-label': `Смотреть хайлайты: ${p.name}`, on: { click: () => window.hlAnalytics?.video(game, team, p), auxclick: event => { if (event.button === 1) window.hlAnalytics?.video(game, team, p); } } }, h('span', { 'aria-hidden': 'true' }, '▶'), 'Смотреть')
       : p.missing > 0 ? h('span', { class: 'nov', title: missText(p.missing), 'aria-label': missText(p.missing) }, warnIcon(), String(p.missing)) : null)));
   const all = team.players;
   const total = stats ? h('tfoot', {}, h('tr', {}, h('td', { class: 'sticky n' }), h('td', { class: 'l sticky p' }, 'Итого'),
@@ -290,7 +294,7 @@ function teamTable(team, stats, redraw, game) {
     h('td', {}, made(sum(all, p => COLUMNS[5].get(p)), all.some(p => attempts(p, 'fg2a', 'fg3a') !== null) ? sum(all, p => attempts(p, 'fg2a', 'fg3a')) : null)),
     h('td', {}, made(sum(all, p => num(p.ft)), all.some(p => num(p.fta) !== null) ? sum(all, p => num(p.fta)) : null)), h('td', { class: 'vid' }))) : null;
   return h('section', { class: 'team' },
-    h('h3', {}, teamName(team), team.score === null ? null : h('span', { class: 'team-score' }, String(team.score))),
+    h('h3', {}, teamName(team)),
     h('div', { class: 'scroll' }, h('table', {}, h('thead', {}, head), h('tbody', {}, ...rows), total)));
 }
 function renderGame(game) {
@@ -306,8 +310,7 @@ function renderGame(game) {
   view(
     h('a', { class: 'back', href: state.listRoute }, '← Все игры'),
     h('section', { class: 'hero', vars: colorVars(game.division) },
-      h('div', { class: 'hero-head' }, h('span', { class: 'badge' }, h('i'), divOf(game.division).name), h('time', { datetime: game.date || null }, shortDate(game.date))),
-      h('div', { class: 'meta' }, h('span', {}, dayTitle(game.date)), h('span', {}, game.time ? `${game.time} · время по Уфе` : 'Время начала не указано')),
+      h('div', { class: 'hero-head' }, h('span', { class: 'badge' }, h('i'), divOf(game.division).name), matchDateTime(game)),
       a && b ? h('div', { class: 'versus' }, side(a, b), h('div', { class: 'colon' }, ':'), side(b, a)) : h('h2', { class: 'title' }, game.title)),
     game.missing > 0 ? h('aside', { class: 'warn', role: 'note' }, warnIcon(), h('p', {}, h('b', {}, 'Часть хайлайтов отсутсвует: '),
       'обнаружены проблемы со статистикой, таймкоды бросков не совпадают с трансляцией')) : null,

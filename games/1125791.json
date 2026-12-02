@@ -17,6 +17,7 @@
           "fg3a": 3,
           "ft": 0,
           "fta": 0,
+          "missing": 2,
           "url": "https://yadi.sk/i/pjjweRWi1FHlBg"
         },
         {
@@ -76,6 +77,7 @@
           "fg3a": 0,
           "ft": 0,
           "fta": 0,
+          "missing": 2,
           "url": "https://yadi.sk/i/nqFzx2bfXbgNNQ"
         },
         {
@@ -123,6 +125,7 @@
           "fg3a": 3,
           "ft": 1,
           "fta": 1,
+          "missing": 2,
           "url": "https://yadi.sk/i/1YNMQDBKWhvzKw"
         }
       ]
@@ -141,6 +144,7 @@
           "fg3a": 16,
           "ft": 0,
           "fta": 0,
+          "missing": 1,
           "url": "https://yadi.sk/i/11AolOkQvv5WWA"
         },
         {
@@ -188,6 +192,7 @@
           "fg3a": 2,
           "ft": 0,
           "fta": 0,
+          "missing": 1,
           "url": "https://yadi.sk/i/pRhy2mScEAWWNQ"
         },
         {
@@ -200,6 +205,7 @@
           "fg3a": 5,
           "ft": 0,
           "fta": 0,
+          "missing": 1,
           "url": "https://yadi.sk/i/I-km-keVA2itnQ"
         },
         {
@@ -212,6 +218,7 @@
           "fg3a": 6,
           "ft": 1,
           "fta": 1,
+          "missing": 1,
           "url": "https://yadi.sk/i/tGe8KoVDKz6EVQ"
         },
         {
@@ -251,5 +258,6 @@
       ]
     }
   ],
-  "division": "start"
+  "division": "start",
+  "missing": 10
 }

@@ -20,6 +20,7 @@
     "date": "2026-11-28",
     "title": "Минздрав РБ – Юрматы NEXT",
     "division": "start",
+    "missing": 10,
     "teams": [
       {
         "name": "Минздрав РБ",

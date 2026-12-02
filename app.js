@@ -10,7 +10,7 @@ const DIVS = {
 const NO_DIV = { name: 'Без дивизиона', color: '#8aa0bd', on: '#062033' };
 const divOf = key => DIVS[key] ?? (key ? { ...NO_DIV, name: key } : NO_DIV);
 const app = document.getElementById('app');
-const state = { index: null, games: new Map(), query: '', sort: { key: 'points', dir: -1 }, listRoute: '#/', scroll: 0, all: null };
+const state = { index: null, games: new Map(), metadata: new Map(), date: null, query: '', sort: { key: 'points', dir: -1 }, listRoute: '#/', scroll: 0, all: null };
 
 /** Создаёт элемент: `attrs` — атрибуты, `vars` — CSS-переменные, `on` — обработчики; строки-дети вставляются как текст. */
 function h(tag, attrs = {}, ...kids) {
@@ -30,6 +30,22 @@ const safeUrl = url => typeof url === 'string' && /^https:\/\//i.test(url);
 const num = value => (typeof value === 'number' && Number.isFinite(value) ? value : null);
 const sum = (rows, pick) => rows.reduce((total, row) => total + (pick(row) ?? 0), 0);
 const fold = text => String(text ?? '').toLowerCase().replace(/ё/g, 'е');
+const gameTime = value => {
+  const time = String(value ?? '').trim().replace('.', ':');
+  return /^(?:[01]\d|2[0-3]):[0-5]\d$/.test(time) ? time : null;
+};
+const compareGames = (a, b) => b.date.localeCompare(a.date) || (a.time ?? '99:99').localeCompare(b.time ?? '99:99') || Number(a.gameId) - Number(b.gameId);
+const shortDate = date => /^\d{4}-\d{2}-\d{2}$/.test(date) ? date.split('-').reverse().join('.') : 'Без даты';
+const teamLogoUrl = id => Number.isSafeInteger(Number(id)) && Number(id) > 0 ? `https://ufa.ilovebasket.ru/team-logo/${Number(id)}?apiUrl=https%3A%2F%2Freg.infobasket.su` : null;
+
+/** Неизвестная или недоступная эмблема оставляет аккуратную плашку с инициалами. */
+function teamName(team, tag = 'span') {
+  const initials = team.name.split(/[\s-]+/).filter(Boolean).map(word => [...word][0]).slice(0, 2).join('').toUpperCase();
+  const logo = h('span', { class: 'team-logo', 'aria-hidden': 'true' }, h('span', { class: 'team-initials' }, initials));
+  const src = safeUrl(team.logo) ? team.logo : teamLogoUrl(team.teamId);
+  if (src) logo.append(h('img', { src, alt: '', width: 28, height: 28, loading: 'lazy', decoding: 'async', referrerpolicy: 'no-referrer', on: { error: event => event.currentTarget.remove() } }));
+  return h(tag, { class: 'team-name' }, logo, h('span', {}, team.name));
+}
 
 async function load(path) {
   const response = await fetch(path, { cache: 'no-cache' });
@@ -39,10 +55,38 @@ async function load(path) {
 /** Приводит JSON игры к безопасному виду: старые файлы (без счёта и статистики) допустимы. */
 function normalize(raw, gameId) {
   const teams = (Array.isArray(raw?.teams) ? raw.teams : []).map(team => ({
-    name: String(team?.name ?? ''), score: num(team?.score),
+    name: String(team?.name ?? ''), score: num(team?.score), teamId: team?.teamId, logo: team?.logo,
     players: (Array.isArray(team?.players) ? team.players : []).map(p => ({ ...p, number: String(p?.number ?? ''), name: String(p?.name ?? ''), missing: num(p?.missing) ?? 0 })),
   }));
-  return { gameId: raw?.gameId ?? gameId, date: String(raw?.date ?? ''), title: String(raw?.title ?? ''), division: raw?.division || '', missing: num(raw?.missing) ?? 0, teams };
+  return { gameId: raw?.gameId ?? gameId, date: String(raw?.date ?? ''), time: gameTime(raw?.time), title: String(raw?.title ?? ''), division: raw?.division || '', missing: num(raw?.missing) ?? 0, teams };
+}
+/** Дополняет старые публикации временем по Уфе и эмблемами, не меняя счёт и статистику. */
+async function enrichGame(game) {
+  if (game.time && game.teams.length && game.teams.every(team => safeUrl(team.logo) || teamLogoUrl(team.teamId))) return;
+  const key = String(game.gameId);
+  if (!state.metadata.has(key)) state.metadata.set(key, (async () => {
+    try {
+      const response = await fetch(`https://reg.infobasket.su/Widget/GetOnline/${encodeURIComponent(key)}?format=json&lang=ru`, { signal: AbortSignal.timeout(6000) });
+      if (!response.ok) return null;
+      const raw = await response.json();
+      // Не прикрепляем сведения от чужой игры при ошибке источника.
+      if (String(raw.Online?.GameID) !== key || shortDate(game.date) !== raw.GameDate) return null;
+      return { time: raw.HasTime ? gameTime(raw.GameTime) : null, teams: Array.isArray(raw.GameTeams) ? raw.GameTeams : [] };
+    } catch { return null; }
+  })());
+  const metadata = await state.metadata.get(key);
+  if (!metadata) return;
+  game.time ??= metadata.time;
+  for (const team of game.teams) {
+    const source = metadata.teams.find(item => fold(item.TeamName?.CompTeamNameRu).trim() === fold(team.name).trim());
+    if (source) team.teamId ??= source.TeamID;
+  }
+}
+async function enrichGames(games) {
+  let next = 0;
+  await Promise.all(Array.from({ length: Math.min(4, games.length) }, async () => {
+    while (next < games.length) await enrichGame(games[next++]);
+  }));
 }
 async function loadGame(id) {
   const key = String(id);
@@ -52,10 +96,7 @@ async function loadGame(id) {
 async function loadIndex() {
   if (state.index) return state.index;
   const rows = await load('games/index.json');
-  state.index = (Array.isArray(rows) ? rows : []).map(row => ({
-    gameId: row.gameId, date: String(row.date ?? ''), title: String(row.title ?? ''), division: row.division || '', missing: num(row.missing) ?? 0,
-    teams: Array.isArray(row.teams) ? row.teams.map(t => ({ name: String(t.name ?? ''), score: num(t.score) })) : [],
-  })).sort((a, b) => b.date.localeCompare(a.date) || b.gameId - a.gameId);
+  state.index = (Array.isArray(rows) ? rows : []).map(row => normalize(row, row.gameId)).sort(compareGames);
   return state.index;
 }
 
@@ -89,13 +130,14 @@ function tabsFor(index) {
 function gameCard(game, found) {
   const [a, b] = game.teams;
   const scored = a && b && a.score !== null && b.score !== null;
-  const side = (team, other) => h('div', { class: `row${scored && team.score > other.score ? ' win' : ''}` }, h('span', {}, team.name), scored ? h('b', {}, String(team.score)) : null);
+  const side = (team, other) => h('div', { class: `row${scored && team.score > other.score ? ' win' : ''}` }, teamName(team), scored ? h('b', {}, String(team.score)) : null);
   return h('a', { class: 'card', href: `#/game/${game.gameId}`, vars: colorVars(game.division) },
-    h('span', { class: 'badge' }, h('i'), divOf(game.division).name),
-    a && b ? [side(a, b), side(b, a)] : h('p', { class: 'title' }, game.title || `Матч ${game.gameId}`),
-    found ? h('p', { class: 'found' }, `Игрок: ${found}`) : null,
-    game.missing > 0 ? h('p', { class: 'warn-tag' }, warnIcon(), 'часть хайлайтов отсутствует') : null,
-    h('span', { class: 'go' }, 'Смотреть хайлайты ›'));
+    h('div', { class: 'card-head' }, h('span', {}, divOf(game.division).name), h('time', { datetime: game.date || null }, shortDate(game.date))),
+    h('div', { class: 'card-body' },
+      h('div', { class: 'card-meta' }, h('span', {}, 'Начало игры · Уфа'), h('time', { datetime: game.time ? `${game.date}T${game.time}:00+05:00` : null, title: 'Время по Уфе (UTC+5)' }, game.time ?? 'Не указано')),
+      a && b ? [side(a, b), side(b, a)] : h('p', { class: 'title' }, game.title || `Матч ${game.gameId}`),
+      found ? h('p', { class: 'found' }, `Игрок: ${found}`) : null,
+      game.missing > 0 ? h('p', { class: 'warn-tag' }, warnIcon(), 'часть хайлайтов отсутствует') : null));
 }
 /** Совпадение запроса с командой/названием или (если игры уже загружены) с игроком; возвращает `true` или имя игрока. */
 function matches(game, query) {
@@ -103,9 +145,31 @@ function matches(game, query) {
   if ([game.title, ...game.teams.map(team => team.name)].some(text => fold(text).includes(query))) return true;
   return state.games.get(String(game.gameId))?.teams.flatMap(team => team.players).find(p => fold(p.name).includes(query))?.name ?? false;
 }
-function renderResults(box, index, divKey) {
+function inDivision(game, divKey) {
+  return divKey === 'all' || game.division === (divKey === 'none' ? '' : divKey);
+}
+function calendarFor(index, divKey, select) {
+  const dates = [...new Set(index.filter(game => inDivision(game, divKey)).map(game => game.date))].filter(date => /^\d{4}-\d{2}-\d{2}$/.test(date)).sort();
+  if (state.date !== 'all' && !dates.includes(state.date)) state.date = dates.at(-1) ?? 'all';
+  const position = dates.indexOf(state.date);
+  const calendar = h('nav', { class: 'calendar', 'aria-label': 'Игровые даты' });
+  const rail = h('div', { class: 'calendar-dates' }, ...dates.map(date => {
+    const d = new Date(`${date}T00:00:00Z`);
+    const fmt = options => d.toLocaleDateString('ru-RU', { timeZone: 'UTC', ...options });
+    return h('button', { type: 'button', class: 'calendar-date', 'aria-pressed': state.date === date ? 'true' : 'false', 'aria-label': dayTitle(date), title: shortDate(date), on: { click: () => select(date) } },
+      h('span', { class: 'calendar-weekday' }, fmt({ weekday: 'short' })), h('b', {}, fmt({ day: 'numeric' })), h('span', {}, fmt({ month: 'short' }).replace('.', '')), h('small', {}, String(d.getUTCFullYear())));
+  }));
+  calendar.append(
+    h('button', { type: 'button', class: 'calendar-all', 'aria-pressed': state.date === 'all' ? 'true' : 'false', on: { click: () => select('all') } }, 'Все даты'),
+    h('button', { type: 'button', class: 'calendar-arrow', 'aria-label': 'Предыдущая игровая дата', disabled: !dates.length || position === 0, on: { click: () => select(dates[position < 0 ? dates.length - 1 : position - 1]) } }, '‹'), rail,
+    h('button', { type: 'button', class: 'calendar-arrow', 'aria-label': 'Следующая игровая дата', disabled: position < 0 || position === dates.length - 1, on: { click: () => select(dates[position + 1]) } }, '›'));
+  return calendar;
+}
+function renderResults(box, index, divKey, hydrate = true) {
   const query = fold(state.query.trim());
-  const rows = index.filter(game => divKey === 'all' || game.division === (divKey === 'none' ? '' : divKey)).map(game => ({ game, found: matches(game, query) })).filter(row => row.found);
+  const available = index.filter(game => inDivision(game, divKey) && (state.date === 'all' || game.date === state.date)).sort(compareGames);
+  const rows = available.map(game => ({ game, found: matches(game, query) })).filter(row => row.found);
+  if (hydrate) void enrichGames(available).then(() => { if (box.isConnected) renderResults(box, index, divKey, false); });
   if (!rows.length) { box.replaceChildren(h('p', { class: 'note' }, query ? 'Ничего не найдено.' : 'В этом дивизионе пока нет игр.')); return; }
   const days = new Map();
   for (const row of rows) days.set(row.game.date, [...days.get(row.game.date) ?? [], row]);
@@ -124,6 +188,21 @@ function renderList(index, divKey) {
   if (!known.some(tab => tab.key === divKey)) divKey = 'all';
   state.listRoute = divKey === 'all' ? '#/' : `#/division/${divKey}`;
   const results = h('div', {});
+  const calendarBox = h('div', {});
+  const drawCalendar = (focus = false) => {
+    calendarBox.replaceChildren(calendarFor(index, divKey, date => {
+      state.date = date;
+      drawCalendar(true);
+      renderResults(results, index, divKey);
+    }));
+    requestAnimationFrame(() => {
+      const rail = calendarBox.querySelector('.calendar-dates');
+      const selected = rail?.querySelector('[aria-pressed="true"]');
+      if (selected) rail.scrollLeft = selected.offsetLeft - (rail.clientWidth - selected.clientWidth) / 2;
+      if (focus) calendarBox.querySelector('[aria-pressed="true"]')?.focus({ preventScroll: true });
+    });
+  };
+  drawCalendar();
   const input = h('input', { type: 'search', placeholder: 'Команда или игрок', 'aria-label': 'Поиск по команде или игроку', autocomplete: 'off', value: state.query });
   input.addEventListener('input', async () => {
     state.query = input.value;
@@ -131,8 +210,9 @@ function renderList(index, divKey) {
     if (fold(state.query.trim()).length >= 2 && !state.all) { await ensureAllGames(); if (input.isConnected) renderResults(results, index, divKey); }
   });
   view(
-    h('nav', { class: 'tabs', 'aria-label': 'Дивизионы' }, ...known.map(tab => h('a', { class: 'tab', href: tab.key === 'all' ? '#/' : `#/division/${tab.key}`, vars: tab.key === 'all' ? { '--c': '#ff7a2f', '--on': '#062033' } : colorVars(tab.div), 'aria-current': tab.key === divKey ? 'page' : null },
+    h('nav', { class: 'tabs', 'aria-label': 'Дивизионы' }, ...known.map(tab => h('a', { class: 'tab', href: tab.key === 'all' ? '#/' : `#/division/${tab.key}`, vars: tab.key === 'all' ? { '--c': '#ffffff', '--on': '#00244d' } : colorVars(tab.div), 'aria-current': tab.key === divKey ? 'page' : null },
       tab.key === 'all' ? null : h('i'), tab.label, h('em', {}, String(tab.count))))),
+    calendarBox,
     h('label', { class: 'search' }, searchIcon(), input),
     results);
   renderResults(results, index, divKey);
@@ -195,11 +275,10 @@ function sorted(players) {
 }
 const missText = count => `часть бросков без видео (${count})`;
 function teamTable(team, stats, redraw, game) {
-  const best = Math.max(0, ...team.players.map(p => num(p.points) ?? 0));
   const cols = stats ? COLUMNS : COLUMNS.slice(0, 2);
   const head = h('tr', {}, ...cols.map(col => h('th', { scope: 'col', class: col.key === 'name' ? 'sticky p l' : col.key === 'number' ? 'sticky n' : '', 'aria-sort': state.sort.key === col.key ? (state.sort.dir > 0 ? 'ascending' : 'descending') : null },
     h('button', { type: 'button', on: { click: () => { state.sort = { key: col.key, dir: state.sort.key === col.key ? -state.sort.dir : col.key === 'name' || col.key === 'number' ? 1 : -1 }; redraw(); } } }, col.label))), h('th', { scope: 'col', class: 'vid' }, 'Видео'));
-  const rows = sorted(team.players).map(p => h('tr', { class: stats && best > 0 && num(p.points) === best ? 'top' : '' },
+  const rows = sorted(team.players).map(p => h('tr', {},
     h('td', { class: 'num sticky n' }, p.number || '—'), h('td', { class: 'name l sticky p' }, h('span', { class: 'nm' }, p.name), p.missing > 0 ? h('small', { class: 'miss', title: missText(p.missing) }, warnIcon(), missText(p.missing)) : null),
     ...(stats ? cells(p).map(([content, cls]) => h('td', { class: cls }, content)) : []),
     h('td', { class: 'vid' }, safeUrl(p.url) ? h('a', { class: 'play', href: p.url, target: '_blank', rel: 'noopener', 'aria-label': `Смотреть хайлайты: ${p.name}`, on: { click: () => window.hlAnalytics?.video(game, team, p), auxclick: event => { if (event.button === 1) window.hlAnalytics?.video(game, team, p); } } }, '▶', h('span', {}, 'Смотреть'))
@@ -211,15 +290,14 @@ function teamTable(team, stats, redraw, game) {
     h('td', {}, made(sum(all, p => COLUMNS[5].get(p)), all.some(p => attempts(p, 'fg2a', 'fg3a') !== null) ? sum(all, p => attempts(p, 'fg2a', 'fg3a')) : null)),
     h('td', {}, made(sum(all, p => num(p.ft)), all.some(p => num(p.fta) !== null) ? sum(all, p => num(p.fta)) : null)), h('td', { class: 'vid' }))) : null;
   return h('section', { class: 'team' },
-    h('h3', {}, team.name, team.score === null ? null : h('span', {}, String(team.score))),
+    h('h3', {}, teamName(team), team.score === null ? null : h('span', { class: 'team-score' }, String(team.score))),
     h('div', { class: 'scroll' }, h('table', {}, h('thead', {}, head), h('tbody', {}, ...rows), total)));
 }
 function renderGame(game) {
   const stats = game.teams.some(team => team.players.some(p => num(p.points) !== null));
   const [a, b] = game.teams;
   const scored = a && b && a.score !== null && b.score !== null;
-  const side = (team, other) => h('div', { class: `side${scored && team.score > other.score ? ' win' : ''}` }, h('h2', {}, team.name), h('div', { class: 'big' }, scored ? String(team.score) : '—'));
-  const scorer = stats ? game.teams.flatMap(team => team.players.map(p => ({ ...p, team: team.name }))).sort((x, y) => (y.points ?? 0) - (x.points ?? 0))[0] : null;
+  const side = (team, other) => h('div', { class: `side${scored && team.score > other.score ? ' win' : ''}` }, teamName(team, 'h2'), h('div', { class: 'big' }, scored ? String(team.score) : '—'));
   const tables = h('div', {});
   const draw = () => tables.replaceChildren(...game.teams.map(team => teamTable(team, stats, draw, game)));
   draw();
@@ -228,32 +306,39 @@ function renderGame(game) {
   view(
     h('a', { class: 'back', href: state.listRoute }, '← Все игры'),
     h('section', { class: 'hero', vars: colorVars(game.division) },
-      h('div', { class: 'meta' }, h('span', { class: 'badge' }, h('i'), divOf(game.division).name), h('span', {}, dayTitle(game.date))),
-      a && b ? h('div', { class: 'versus' }, side(a, b), h('div', { class: 'colon' }, ':'), side(b, a)) : h('h2', { class: 'title' }, game.title),
-      scorer && scorer.points > 0 ? h('p', { class: 'best' }, 'Лучший скорер: ', h('b', {}, `${scorer.name} (${scorer.team})`), `, ${scorer.points} очк.`) : null),
-    game.missing > 0 ? h('aside', { class: 'warn', role: 'note' }, warnIcon(), h('p', {}, h('b', {}, 'Части хайлайтов в этом матче нет: '),
-      `в первом периоде были проблемы со статистикой, и таймкоды бросков не совпадают с видео. Бросков без видео: ${game.missing}`)) : null,
+      h('div', { class: 'hero-head' }, h('span', { class: 'badge' }, h('i'), divOf(game.division).name), h('time', { datetime: game.date || null }, shortDate(game.date))),
+      h('div', { class: 'meta' }, h('span', {}, dayTitle(game.date)), h('span', {}, game.time ? `${game.time} · время по Уфе` : 'Время начала не указано')),
+      a && b ? h('div', { class: 'versus' }, side(a, b), h('div', { class: 'colon' }, ':'), side(b, a)) : h('h2', { class: 'title' }, game.title)),
+    game.missing > 0 ? h('aside', { class: 'warn', role: 'note' }, warnIcon(), h('p', {}, h('b', {}, 'Часть хайлайтов отсутсвует: '),
+      'обнаружены проблемы со статистикой, таймкоды бросков не совпадают с трансляцией')) : null,
     tables);
   window.scrollTo(0, 0);
 }
 
 /* ---------- Маршруты ---------- */
 
+let renderVersion = 0;
 async function render() {
+  const version = ++renderVersion;
   const [, kind, arg] = location.hash.split('/');
   document.title = 'УБЛ · Highlights';
   try {
     if (kind === 'game' && arg) {
       view(h('a', { class: 'back', href: state.listRoute }, '← Все игры'), h('div', { class: 'skel tall' }));
       const game = await loadGame(decodeURIComponent(arg));
+      await enrichGame(game);
+      if (version !== renderVersion) return;
       renderGame(game);
       window.hlAnalytics?.page(game);
       return;
     }
     if (!state.index) view(skeleton(6));
-    renderList(await loadIndex(), kind === 'division' && arg ? decodeURIComponent(arg) : 'all');
+    const index = await loadIndex();
+    if (version !== renderVersion) return;
+    renderList(index, kind === 'division' && arg ? decodeURIComponent(arg) : 'all');
     window.hlAnalytics?.page();
   } catch (error) {
+    if (version !== renderVersion) return;
     if (kind === 'game') view(stateBox('Матч не найден', 'Возможно, ссылка устарела.', h('a', { class: 'back', href: '#/' }, '← Все игры')));
     else failure(error);
   }

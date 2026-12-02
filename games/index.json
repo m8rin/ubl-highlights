@@ -32,6 +32,22 @@
     ]
   },
   {
+    "gameId": 1125845,
+    "date": "2026-11-29",
+    "title": "LEO – Феникс",
+    "division": "razvitie",
+    "teams": [
+      {
+        "name": "LEO",
+        "score": 44
+      },
+      {
+        "name": "Феникс",
+        "score": 72
+      }
+    ]
+  },
+  {
     "gameId": 1125844,
     "date": "2026-11-29",
     "title": "M1GOS – Юрматы",

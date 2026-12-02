@@ -14,5 +14,21 @@
         "score": 87
       }
     ]
+  },
+  {
+    "gameId": 1125791,
+    "date": "2026-11-28",
+    "title": "Минздрав РБ – Юрматы NEXT",
+    "division": "start",
+    "teams": [
+      {
+        "name": "Минздрав РБ",
+        "score": 58
+      },
+      {
+        "name": "Юрматы NEXT",
+        "score": 52
+      }
+    ]
   }
 ]

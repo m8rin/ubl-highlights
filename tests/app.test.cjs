@@ -12,11 +12,11 @@ class Element {
   setAttribute(key, value) { this.attrs[key] = value; }
   addEventListener(key, callback) { this.events[key] = callback; }
 }
-function app(fetch = async () => { throw new Error('offline'); }) {
+function app(fetch = async () => { throw new Error('offline'); }, browser = {}) {
   const root = new Element('main');
   const context = vm.createContext({
     document: { getElementById: () => root, createElement: tag => new Element(tag), createElementNS: (_, tag) => new Element(tag) },
-    window: { addEventListener() {}, scrollTo() {} }, location: { hash: '#/' }, requestAnimationFrame() {}, fetch, AbortSignal, console,
+    window: { addEventListener() {}, scrollTo() {} }, location: { hash: '#/' }, requestAnimationFrame() {}, fetch, AbortSignal, console, ...browser,
   });
   vm.runInContext(source, context);
   return { ...vm.runInContext('({ state, normalize, gameTime, compareGames, enrichGame, enrichGames, calendarFor, renderList, renderResults, renderGame, sorted, render })', context), root };
@@ -63,6 +63,38 @@ test('метаданные кэшируются между списком и м�
   assert.equal(list.time, '13:00');
   assert.equal(detail.time, '14:00');
   assert.deepEqual(plain(list.teams.map(team => [team.teamId, team.score])), [[11, 56], [22, 87]]);
+});
+
+test('ID команд и время сохраняются после перезагрузки; просроченный кэш обновляется', async () => {
+  const entries = new Map();
+  const browser = { localStorage: { getItem: key => entries.get(key) ?? null, setItem: (key, value) => entries.set(key, value) } };
+  let requests = 0;
+  const fetch = async () => { requests++; return json(online()); };
+  for (let reload = 0; reload < 2; reload++) {
+    const api = app(fetch, browser);
+    const row = api.normalize(game(), 1);
+    await api.enrichGame(row);
+    assert.equal(row.time, '13:00');
+    assert.equal(row.teams[0].teamId, 11);
+  }
+  assert.equal(requests, 1);
+  const entry = JSON.parse(entries.get('ubl-metadata-v1:1'));
+  entries.set('ubl-metadata-v1:1', JSON.stringify({ ...entry, savedAt: 0 }));
+  const api = app(fetch, browser);
+  await api.enrichGame(api.normalize(game(), 1));
+  assert.equal(requests, 2);
+});
+
+test('повреждённое или запрещённое хранилище не мешает загрузке метаданных', async () => {
+  for (const localStorage of [
+    { getItem: () => '{broken', setItem() {} },
+    { getItem() { throw new Error('denied'); }, setItem() { throw new Error('denied'); } },
+  ]) {
+    const api = app(async () => json(online()), { localStorage });
+    const row = api.normalize(game(), 1);
+    await api.enrichGame(row);
+    assert.equal(row.teams[0].teamId, 11);
+  }
 });
 
 test('чужая игра/дата, отсутствие времени и недоступный источник не подставляют ложные данные', async () => {

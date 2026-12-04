@@ -43,12 +43,52 @@ function matchDateTime({ date, time }) {
 }
 const teamLogoUrl = id => Number.isSafeInteger(Number(id)) && Number(id) > 0 ? `https://ufa.ilovebasket.ru/team-logo/${Number(id)}?apiUrl=https%3A%2F%2Freg.infobasket.su` : null;
 
+// На первом открытии дожидаемся управления страницей, чтобы первая эмблема тоже попала в кэш.
+const logoCacheReady = (async () => {
+  if (typeof navigator === 'undefined' || !navigator.serviceWorker) return false;
+  let timer, onController;
+  try {
+    const controlled = new Promise(resolve => {
+      onController = () => { if (navigator.serviceWorker.controller) resolve(true); };
+      navigator.serviceWorker.addEventListener('controllerchange', onController);
+      timer = setTimeout(() => resolve(false), 2000);
+    });
+    void navigator.serviceWorker.register('logo-sw.js').catch(() => {});
+    return navigator.serviceWorker.controller ? true : await controlled;
+  } catch { return false; }
+  finally {
+    clearTimeout(timer);
+    if (onController) navigator.serviceWorker.removeEventListener('controllerchange', onController);
+  }
+})();
+
+const METADATA_TTL = 7 * 24 * 60 * 60 * 1000;
+function readMetadata(key, date) {
+  try {
+    const entry = JSON.parse(localStorage.getItem(`ubl-metadata-v1:${key}`));
+    if (entry?.date === date && Date.now() - entry.savedAt < METADATA_TTL && Array.isArray(entry.value?.teams)) return entry.value;
+  } catch { /* Хранилище может быть недоступно или очищено. */ }
+  return null;
+}
+function saveMetadata(key, date, value) {
+  try { localStorage.setItem(`ubl-metadata-v1:${key}`, JSON.stringify({ date, savedAt: Date.now(), value })); }
+  catch { /* При запрете хранения продолжаем работать без постоянного кэша. */ }
+}
+
 /** Неизвестная или недоступная эмблема оставляет аккуратную плашку с инициалами. */
 function teamName(team, tag = 'span') {
   const initials = team.name.split(/[\s-]+/).filter(Boolean).map(word => [...word][0]).slice(0, 2).join('').toUpperCase();
   const logo = h('span', { class: 'team-logo', 'aria-hidden': 'true' }, h('span', { class: 'team-initials' }, initials));
   const src = safeUrl(team.logo) ? team.logo : teamLogoUrl(team.teamId);
-  if (src) logo.append(h('img', { src, alt: '', width: 28, height: 28, loading: 'lazy', decoding: 'async', referrerpolicy: 'no-referrer', on: { error: event => event.currentTarget.remove() } }));
+  if (src) {
+    const image = h('img', { alt: '', width: 28, height: 28, decoding: 'async', referrerpolicy: 'no-referrer', on: { error: event => {
+      // Ответы стороннего сервера непрозрачны для worker: битую картинку определяет браузер.
+      if (typeof navigator !== 'undefined') navigator.serviceWorker?.controller?.postMessage({ type: 'forget-team-logo', url: src });
+      event.currentTarget.remove();
+    } } });
+    logo.append(image);
+    void logoCacheReady.then(cached => image.setAttribute('src', cached ? `__team-logo__?url=${encodeURIComponent(src)}` : src));
+  }
   return h(tag, { class: 'team-name' }, logo, h('span', {}, team.name));
 }
 
@@ -70,13 +110,17 @@ async function enrichGame(game) {
   if (game.time && game.teams.length && game.teams.every(team => safeUrl(team.logo) || teamLogoUrl(team.teamId))) return;
   const key = String(game.gameId);
   if (!state.metadata.has(key)) state.metadata.set(key, (async () => {
+    const cached = readMetadata(key, game.date);
+    if (cached) return cached;
     try {
       const response = await fetch(`https://reg.infobasket.su/Widget/GetOnline/${encodeURIComponent(key)}?format=json&lang=ru`, { signal: AbortSignal.timeout(6000) });
       if (!response.ok) return null;
       const raw = await response.json();
       // Не прикрепляем сведения от чужой игры при ошибке источника.
       if (String(raw.Online?.GameID) !== key || shortDate(game.date) !== raw.GameDate) return null;
-      return { time: raw.HasTime ? gameTime(raw.GameTime) : null, teams: Array.isArray(raw.GameTeams) ? raw.GameTeams : [] };
+      const value = { time: raw.HasTime ? gameTime(raw.GameTime) : null, teams: Array.isArray(raw.GameTeams) ? raw.GameTeams : [] };
+      saveMetadata(key, game.date, value);
+      return value;
     } catch { return null; }
   })());
   const metadata = await state.metadata.get(key);

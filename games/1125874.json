@@ -1,0 +1,210 @@
+{
+  "date": "2026-11-08",
+  "gameId": 1125874,
+  "title": "Киты – БГАУ",
+  "teams": [
+    {
+      "name": "Киты",
+      "score": 73,
+      "players": [
+        {
+          "number": "6",
+          "name": "Матушкин Максим",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 3,
+          "fta": 4
+        },
+        {
+          "number": "8",
+          "name": "Мальцев Александр",
+          "points": 18,
+          "fg2": 3,
+          "fg2a": 10,
+          "fg3": 2,
+          "fg3a": 7,
+          "ft": 6,
+          "fta": 8,
+          "url": "https://yadi.sk/i/dMLyOonEK2uFnQ"
+        },
+        {
+          "number": "11",
+          "name": "Каримов Артур",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/FUHff5Mpu4p80Q"
+        },
+        {
+          "number": "21",
+          "name": "Алексеенко Михаил",
+          "points": 17,
+          "fg2": 5,
+          "fg2a": 9,
+          "fg3": 2,
+          "fg3a": 6,
+          "ft": 1,
+          "fta": 1,
+          "url": "https://yadi.sk/i/JDhOxRLwkGDaXw"
+        },
+        {
+          "number": "23",
+          "name": "Кофонов Дмитрий",
+          "points": 5,
+          "fg2": 2,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 4,
+          "ft": 1,
+          "fta": 3,
+          "url": "https://yadi.sk/i/0ICUYwkfR3i4wg"
+        },
+        {
+          "number": "24",
+          "name": "Салаватов Артур",
+          "points": 22,
+          "fg2": 11,
+          "fg2a": 14,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/bSAfCDWSkvW3TA"
+        },
+        {
+          "number": "45",
+          "name": "Якупов Шамиль",
+          "points": 6,
+          "fg2": 3,
+          "fg2a": 7,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/yYiO4gIE9d7MMA"
+        }
+      ]
+    },
+    {
+      "name": "БГАУ",
+      "score": 51,
+      "players": [
+        {
+          "number": "7",
+          "name": "Кагарманов Никита",
+          "points": 2,
+          "fg2": 0,
+          "fg2a": 10,
+          "fg3": 0,
+          "fg3a": 5,
+          "ft": 2,
+          "fta": 7
+        },
+        {
+          "number": "23",
+          "name": "Муллабаев Радель",
+          "points": 8,
+          "fg2": 3,
+          "fg2a": 7,
+          "fg3": 0,
+          "fg3a": 5,
+          "ft": 2,
+          "fta": 4,
+          "url": "https://yadi.sk/i/VyZFDTA10BRElg"
+        },
+        {
+          "number": "32",
+          "name": "Гумеров Тагир",
+          "points": 5,
+          "fg2": 2,
+          "fg2a": 8,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/EnfPNbEZHRU82g"
+        },
+        {
+          "number": "33",
+          "name": "Аубакиров Гайсар",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/Ero4fiUJvCW8UQ"
+        },
+        {
+          "number": "47",
+          "name": "Завьялов Илья",
+          "points": 6,
+          "fg2": 3,
+          "fg2a": 7,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 2,
+          "url": "https://yadi.sk/i/irPEHqfwLysQmQ"
+        },
+        {
+          "number": "55",
+          "name": "Безматерных Матвей",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/QIninJLuA7QJWw"
+        },
+        {
+          "number": "77",
+          "name": "Ха Тиен Зунг",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 1,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/jsWwYRT6CS1bIw"
+        },
+        {
+          "number": "91",
+          "name": "Кригер Кирилл",
+          "points": 16,
+          "fg2": 6,
+          "fg2a": 13,
+          "fg3": 1,
+          "fg3a": 4,
+          "ft": 1,
+          "fta": 3,
+          "url": "https://yadi.sk/i/MFLwXQohQGFH-g"
+        },
+        {
+          "number": "99",
+          "name": "Воронин Артур",
+          "points": 7,
+          "fg2": 3,
+          "fg2a": 6,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/-z3UWt3OTL4U_Q"
+        }
+      ]
+    }
+  ],
+  "division": "pretend"
+}

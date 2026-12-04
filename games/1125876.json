@@ -1,0 +1,278 @@
+{
+  "date": "2026-11-08",
+  "gameId": 1125876,
+  "title": "Витязь-УАПО – Транснефть-Урал",
+  "teams": [
+    {
+      "name": "Витязь-УАПО",
+      "score": 65,
+      "players": [
+        {
+          "number": "1",
+          "name": "Гафаров Ильгиз",
+          "points": 4,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 1,
+          "fg3a": 1,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/YFeXW4gwwSnNuw"
+        },
+        {
+          "number": "4",
+          "name": "Салимов Павел",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "5",
+          "name": "Овчинников Егор",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "6",
+          "name": "Трушкин Андрей",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "7",
+          "name": "Ахмедин Рамазан",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 1,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/5sLVzttszjMdaw"
+        },
+        {
+          "number": "9",
+          "name": "Мухамадеев Артем",
+          "points": 6,
+          "fg2": 2,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 2,
+          "fta": 2,
+          "url": "https://yadi.sk/i/boz-5TadDx26NQ"
+        },
+        {
+          "number": "10",
+          "name": "Шамсутдинов Салават",
+          "points": 13,
+          "fg2": 2,
+          "fg2a": 4,
+          "fg3": 3,
+          "fg3a": 7,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/D88h_wzTw_0SVA"
+        },
+        {
+          "number": "15",
+          "name": "Галимов Азат",
+          "points": 10,
+          "fg2": 5,
+          "fg2a": 6,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "missing": 1,
+          "url": "https://yadi.sk/i/NJ93VGVX1LoMWw"
+        },
+        {
+          "number": "30",
+          "name": "Чернов Денис",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "44",
+          "name": "Иванов Дмитрий",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/DkTMj-Qxe8QEtg"
+        },
+        {
+          "number": "71",
+          "name": "Рамазанов Денис",
+          "points": 12,
+          "fg2": 3,
+          "fg2a": 4,
+          "fg3": 1,
+          "fg3a": 4,
+          "ft": 3,
+          "fta": 4,
+          "url": "https://yadi.sk/i/KZF2qFlNZX_bBg"
+        },
+        {
+          "number": "99",
+          "name": "Остапенко Даниил",
+          "points": 15,
+          "fg2": 4,
+          "fg2a": 8,
+          "fg3": 1,
+          "fg3a": 2,
+          "ft": 4,
+          "fta": 5,
+          "url": "https://yadi.sk/i/eiRsjVUsk7wHWQ"
+        }
+      ]
+    },
+    {
+      "name": "Транснефть-Урал",
+      "score": 48,
+      "players": [
+        {
+          "number": "1",
+          "name": "Простов Иван",
+          "points": 15,
+          "fg2": 3,
+          "fg2a": 8,
+          "fg3": 2,
+          "fg3a": 6,
+          "ft": 3,
+          "fta": 4,
+          "missing": 1,
+          "url": "https://yadi.sk/i/pQ5MbwHgFAB1cg"
+        },
+        {
+          "number": "3",
+          "name": "Азнабаев Данис",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 2,
+          "url": "https://yadi.sk/i/f3O5VshIJYY1PQ"
+        },
+        {
+          "number": "4",
+          "name": "Габдулхаков Шамиль",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "5",
+          "name": "Кутлиахметов Тимур",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "7",
+          "name": "Сагадатов Донат",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "missing": 1
+        },
+        {
+          "number": "8",
+          "name": "Рафиков Рузиль",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 9,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/PJIcKmG4rFSdTQ"
+        },
+        {
+          "number": "9",
+          "name": "Гайнетдинов Дмитрий",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "10",
+          "name": "Воропаев Егор",
+          "points": 24,
+          "fg2": 3,
+          "fg2a": 8,
+          "fg3": 5,
+          "fg3a": 11,
+          "ft": 3,
+          "fta": 6,
+          "url": "https://yadi.sk/i/2_htG1tYSC7P9Q"
+        },
+        {
+          "number": "11",
+          "name": "Аплеснин Александр",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "21",
+          "name": "Лукманов Ринат",
+          "points": 1,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 1,
+          "fta": 2
+        }
+      ]
+    }
+  ],
+  "division": "pretend",
+  "missing": 3
+}

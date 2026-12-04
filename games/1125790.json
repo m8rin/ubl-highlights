@@ -1,0 +1,232 @@
+{
+  "date": "2026-11-28",
+  "gameId": 1125790,
+  "title": "Уфанет – Ghetto Basket",
+  "teams": [
+    {
+      "name": "Уфанет",
+      "score": 45,
+      "players": [
+        {
+          "number": "3",
+          "name": "Аюпов Рубин",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/yiUMaT7l5-Kfeg"
+        },
+        {
+          "number": "4",
+          "name": "Бахтиев Ильгиз",
+          "points": 12,
+          "fg2": 6,
+          "fg2a": 12,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/FklIZckUvna3CA"
+        },
+        {
+          "number": "7",
+          "name": "Тарасов Богдан",
+          "points": 3,
+          "fg2": 1,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/1lIEsdKd4W7-sA"
+        },
+        {
+          "number": "8",
+          "name": "Ощепков Кирилл",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/IaTrMW0lmYAf0g"
+        },
+        {
+          "number": "25",
+          "name": "Макаров Иван",
+          "points": 5,
+          "fg2": 1,
+          "fg2a": 4,
+          "fg3": 1,
+          "fg3a": 4,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/phdN_WTBd7htNw"
+        },
+        {
+          "number": "27",
+          "name": "Назаров Валинур",
+          "points": 3,
+          "fg2": 1,
+          "fg2a": 6,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/zc4E-u_93K6gjQ"
+        },
+        {
+          "number": "29",
+          "name": "Садретдинов Артур",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "30",
+          "name": "Индейкин Александр",
+          "points": 18,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 6,
+          "fg3a": 11,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/eoJKd5x_CEPaxg"
+        }
+      ]
+    },
+    {
+      "name": "Ghetto Basket",
+      "score": 56,
+      "players": [
+        {
+          "number": "2",
+          "name": "Ахметханов Ильмир",
+          "points": 8,
+          "fg2": 1,
+          "fg2a": 6,
+          "fg3": 2,
+          "fg3a": 5,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/2s8LSCNgOwtD2Q"
+        },
+        {
+          "number": "4",
+          "name": "Фатихов Данияр",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "5",
+          "name": "Гизатуллин Саид",
+          "points": 2,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 2,
+          "fta": 2
+        },
+        {
+          "number": "6",
+          "name": "Сирубаев Дияз",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "7",
+          "name": "Давтян Вааг",
+          "points": 15,
+          "fg2": 3,
+          "fg2a": 7,
+          "fg3": 2,
+          "fg3a": 6,
+          "ft": 3,
+          "fta": 4,
+          "url": "https://yadi.sk/i/gfG-iw5AUve32w"
+        },
+        {
+          "number": "11",
+          "name": "Файрушин Тимур",
+          "points": 3,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/pxZCHSYeCFS6Fg"
+        },
+        {
+          "number": "12",
+          "name": "Назмутдинов Эмиль",
+          "points": 6,
+          "fg2": 3,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/q6voXo7cJP9jCg"
+        },
+        {
+          "number": "13",
+          "name": "Красноперов Даниил",
+          "points": 8,
+          "fg2": 0,
+          "fg2a": 6,
+          "fg3": 2,
+          "fg3a": 6,
+          "ft": 2,
+          "fta": 2,
+          "url": "https://yadi.sk/i/kFivlMAlavj3lQ"
+        },
+        {
+          "number": "14",
+          "name": "Муссинга Луис",
+          "points": 6,
+          "fg2": 1,
+          "fg2a": 5,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 4,
+          "fta": 8,
+          "url": "https://yadi.sk/i/9O75dKFJu23r_g"
+        },
+        {
+          "number": "15",
+          "name": "Стрельский Даниил",
+          "points": 8,
+          "fg2": 2,
+          "fg2a": 5,
+          "fg3": 1,
+          "fg3a": 3,
+          "ft": 1,
+          "fta": 4,
+          "url": "https://yadi.sk/i/qpPSzVJ_o77t7w"
+        }
+      ]
+    }
+  ],
+  "division": "start"
+}

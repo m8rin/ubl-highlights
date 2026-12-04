@@ -113,6 +113,22 @@
     ]
   },
   {
+    "gameId": 1125790,
+    "date": "2026-11-28",
+    "title": "Уфанет – Ghetto Basket",
+    "division": "start",
+    "teams": [
+      {
+        "name": "Уфанет",
+        "score": 45
+      },
+      {
+        "name": "Ghetto Basket",
+        "score": 56
+      }
+    ]
+  },
+  {
     "gameId": 1125789,
     "date": "2026-11-28",
     "title": "Арслан - БГПУ – RILI Basket",

@@ -96,6 +96,22 @@
     ]
   },
   {
+    "gameId": 1125792,
+    "date": "2026-11-28",
+    "title": "Kumpan Terra – Double shot",
+    "division": "start",
+    "teams": [
+      {
+        "name": "Kumpan Terra",
+        "score": 46
+      },
+      {
+        "name": "Double shot",
+        "score": 86
+      }
+    ]
+  },
+  {
     "gameId": 1125791,
     "date": "2026-11-28",
     "title": "Минздрав РБ – Юрматы NEXT",

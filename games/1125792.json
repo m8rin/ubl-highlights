@@ -1,0 +1,278 @@
+{
+  "date": "2026-11-28",
+  "gameId": 1125792,
+  "title": "Kumpan Terra – Double shot",
+  "teams": [
+    {
+      "name": "Kumpan Terra",
+      "score": 46,
+      "players": [
+        {
+          "number": "1",
+          "name": "Шендер Вячеслав",
+          "points": 9,
+          "fg2": 4,
+          "fg2a": 8,
+          "fg3": 0,
+          "fg3a": 6,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/aZglmnYgHnliNQ"
+        },
+        {
+          "number": "2",
+          "name": "Абдрахманов Тимур",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 5,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/C-zTOiZV7MShvg"
+        },
+        {
+          "number": "3",
+          "name": "Шишкин Иван",
+          "points": 10,
+          "fg2": 4,
+          "fg2a": 12,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 2,
+          "fta": 4,
+          "url": "https://yadi.sk/i/wCt1UR2hSpwqHw"
+        },
+        {
+          "number": "5",
+          "name": "Васильев Никита",
+          "points": 1,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 1,
+          "fta": 2
+        },
+        {
+          "number": "9",
+          "name": "Кириллов Константин",
+          "points": 5,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 3,
+          "fta": 3,
+          "url": "https://yadi.sk/i/f7uNjZrQvKoO9g"
+        },
+        {
+          "number": "14",
+          "name": "Кожевников Богдан",
+          "points": 8,
+          "fg2": 1,
+          "fg2a": 3,
+          "fg3": 2,
+          "fg3a": 6,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/L3nDpc20JnROxQ"
+        },
+        {
+          "number": "15",
+          "name": "Наширбанов Денис",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/BeVnxpGjTu1qww"
+        },
+        {
+          "number": "24",
+          "name": "Салоу Абдул",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "28",
+          "name": "Шакиров Дамир",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "30",
+          "name": "Власов Михаил",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/b2Ds1yKGgrz8vg"
+        },
+        {
+          "number": "0",
+          "name": "Владимиров Андрей",
+          "points": 5,
+          "fg2": 2,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 4,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/SI1Q1124TX21pw"
+        }
+      ]
+    },
+    {
+      "name": "Double shot",
+      "score": 86,
+      "players": [
+        {
+          "number": "3",
+          "name": "Юсупов Данил",
+          "points": 6,
+          "fg2": 3,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/6ZaSGodnY_zlpQ"
+        },
+        {
+          "number": "6",
+          "name": "Сайфуллин Аскар",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/cEGD6Tp47WKf5A"
+        },
+        {
+          "number": "9",
+          "name": "Зиангиров Амир",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/GzgZ3lEcLdQztg"
+        },
+        {
+          "number": "11",
+          "name": "Мясников Макар",
+          "points": 9,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 3,
+          "fg3a": 6,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/rYzKSG7BlKooNw"
+        },
+        {
+          "number": "12",
+          "name": "Лагутин Егор",
+          "points": 6,
+          "fg2": 2,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 2,
+          "fta": 2,
+          "url": "https://yadi.sk/i/DhkBEEglrcp5RA"
+        },
+        {
+          "number": "15",
+          "name": "Файзуллин Равиль",
+          "points": 19,
+          "fg2": 0,
+          "fg2a": 5,
+          "fg3": 6,
+          "fg3a": 12,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/U7M_JSbjuWahRA"
+        },
+        {
+          "number": "19",
+          "name": "Бадретдинов Ильдар",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "20",
+          "name": "Курапов Валерий",
+          "points": 19,
+          "fg2": 2,
+          "fg2a": 6,
+          "fg3": 4,
+          "fg3a": 6,
+          "ft": 3,
+          "fta": 7,
+          "url": "https://yadi.sk/i/fxKLt5oAPuSgqQ"
+        },
+        {
+          "number": "23",
+          "name": "Вафин Булат",
+          "points": 1,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 1,
+          "fta": 2
+        },
+        {
+          "number": "33",
+          "name": "Синявский Тимофей",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "69",
+          "name": "Костицин Кирилл",
+          "points": 20,
+          "fg2": 4,
+          "fg2a": 8,
+          "fg3": 4,
+          "fg3a": 13,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/7Q7jx7wXaK-haQ"
+        }
+      ]
+    }
+  ],
+  "division": "start"
+}

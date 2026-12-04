@@ -1,0 +1,279 @@
+{
+  "date": "2026-11-04",
+  "gameId": 1125873,
+  "title": "УКРТБ – Уфаоргсинтез",
+  "teams": [
+    {
+      "name": "УКРТБ",
+      "score": 34,
+      "players": [
+        {
+          "number": "1",
+          "name": "Горбатиков Елисей",
+          "points": 6,
+          "fg2": 3,
+          "fg2a": 5,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/sWOa8P9jVWZ7BQ"
+        },
+        {
+          "number": "3",
+          "name": "Глушков Михаил",
+          "points": 9,
+          "fg2": 1,
+          "fg2a": 5,
+          "fg3": 2,
+          "fg3a": 7,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/HiCiCp8au0xfoA"
+        },
+        {
+          "number": "4",
+          "name": "Губачев Михаил",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "5",
+          "name": "Князев Тимофей",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 1,
+          "fg3a": 4,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/5nKO6CQ1z_b1PA"
+        },
+        {
+          "number": "7",
+          "name": "Губачев Матвей",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/ypLoKqliKb7MWw"
+        },
+        {
+          "number": "8",
+          "name": "Халимов Тимур",
+          "points": 5,
+          "fg2": 2,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/itE7OzQbPmnYHQ"
+        },
+        {
+          "number": "9",
+          "name": "Гафутдинов Дмитрий",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 2
+        },
+        {
+          "number": "10",
+          "name": "Стром Владимир",
+          "points": 1,
+          "fg2": 0,
+          "fg2a": 8,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 1,
+          "fta": 2
+        },
+        {
+          "number": "11",
+          "name": "Волков Прохор",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "12",
+          "name": "Насыров Дамир",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "13",
+          "name": "Федоров Иван",
+          "points": 4,
+          "fg2": 1,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 10,
+          "ft": 2,
+          "fta": 2,
+          "url": "https://yadi.sk/i/DE4tz94FCe-41A"
+        },
+        {
+          "number": "55",
+          "name": "Прикот Карен",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 10,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/WRZO1Kq9A6_ffg"
+        }
+      ]
+    },
+    {
+      "name": "Уфаоргсинтез",
+      "score": 102,
+      "players": [
+        {
+          "number": "3",
+          "name": "Галяутдинов Тимур",
+          "points": 6,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 2,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/tltkRfXR8kKjHg"
+        },
+        {
+          "number": "10",
+          "name": "Сайфуллин Инсаф",
+          "points": 20,
+          "fg2": 4,
+          "fg2a": 5,
+          "fg3": 4,
+          "fg3a": 4,
+          "ft": 0,
+          "fta": 3,
+          "url": "https://yadi.sk/i/5mnZW4vXuBqlZA"
+        },
+        {
+          "number": "11",
+          "name": "Слепеньков Тимофей",
+          "points": 8,
+          "fg2": 1,
+          "fg2a": 4,
+          "fg3": 2,
+          "fg3a": 5,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/MZiLO9phJK33mA"
+        },
+        {
+          "number": "12",
+          "name": "Сурин Вячеслав",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/Hz0Rx29Ew8BCKA"
+        },
+        {
+          "number": "15",
+          "name": "Гаврилов Денис",
+          "points": 16,
+          "fg2": 2,
+          "fg2a": 2,
+          "fg3": 4,
+          "fg3a": 7,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/tjykZUybtsqbNA"
+        },
+        {
+          "number": "21",
+          "name": "Ишмухаметов Эмиль",
+          "points": 13,
+          "fg2": 6,
+          "fg2a": 8,
+          "fg3": 0,
+          "fg3a": 4,
+          "ft": 1,
+          "fta": 3,
+          "url": "https://yadi.sk/i/JBVXVEdtB4UKbQ"
+        },
+        {
+          "number": "23",
+          "name": "Закиров Тимур",
+          "points": 12,
+          "fg2": 1,
+          "fg2a": 3,
+          "fg3": 3,
+          "fg3a": 7,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/qb9oFaTlEfxH7Q"
+        },
+        {
+          "number": "24",
+          "name": "Варнавский Данил",
+          "points": 6,
+          "fg2": 2,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 2,
+          "fta": 3,
+          "url": "https://yadi.sk/i/P_lRYFtuzDmF7Q"
+        },
+        {
+          "number": "34",
+          "name": "Байтимиров Радмил",
+          "points": 9,
+          "fg2": 3,
+          "fg2a": 3,
+          "fg3": 1,
+          "fg3a": 6,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/Ve-EA2OcyT1mNQ"
+        },
+        {
+          "number": "50",
+          "name": "Галиев Камиль",
+          "points": 8,
+          "fg2": 4,
+          "fg2a": 6,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 2,
+          "url": "https://yadi.sk/i/JA9hGVaDe9nLSA"
+        }
+      ]
+    }
+  ],
+  "division": "pretend"
+}

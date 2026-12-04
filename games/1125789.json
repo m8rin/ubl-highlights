@@ -1,0 +1,199 @@
+{
+  "date": "2026-11-28",
+  "gameId": 1125789,
+  "title": "Арслан - БГПУ – RILI Basket",
+  "teams": [
+    {
+      "name": "Арслан - БГПУ",
+      "score": 66,
+      "players": [
+        {
+          "number": "1",
+          "name": "Заболотный Тимофей",
+          "points": 1,
+          "fg2": 0,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 1,
+          "fta": 1
+        },
+        {
+          "number": "4",
+          "name": "Фазлиахметов Кирилл",
+          "points": 8,
+          "fg2": 4,
+          "fg2a": 9,
+          "fg3": 0,
+          "fg3a": 4,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/GgKgTi8LR4rYPA"
+        },
+        {
+          "number": "7",
+          "name": "Козырев Матвей",
+          "points": 8,
+          "fg2": 4,
+          "fg2a": 7,
+          "fg3": 0,
+          "fg3a": 11,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/y3Xd9-vXvoXHrQ"
+        },
+        {
+          "number": "11",
+          "name": "Щербаков Петр",
+          "points": 25,
+          "fg2": 11,
+          "fg2a": 25,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 3,
+          "fta": 4,
+          "url": "https://yadi.sk/i/7-mqw9hyNiIS_A"
+        },
+        {
+          "number": "13",
+          "name": "Трофимов Роман",
+          "points": 5,
+          "fg2": 2,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/lt2v3wL5wAKALA"
+        },
+        {
+          "number": "14",
+          "name": "Горбатиков Архип",
+          "points": 7,
+          "fg2": 3,
+          "fg2a": 5,
+          "fg3": 0,
+          "fg3a": 4,
+          "ft": 1,
+          "fta": 4,
+          "url": "https://yadi.sk/i/EpZHS3IcwxoSVw"
+        },
+        {
+          "number": "15",
+          "name": "Фаткулин Алан",
+          "points": 12,
+          "fg2": 5,
+          "fg2a": 13,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 2,
+          "fta": 2,
+          "url": "https://yadi.sk/i/Wi6N8L_3FlwOVg"
+        }
+      ]
+    },
+    {
+      "name": "RILI Basket",
+      "score": 73,
+      "players": [
+        {
+          "number": "1",
+          "name": "Рыскулов Сынгиз",
+          "points": 14,
+          "fg2": 4,
+          "fg2a": 7,
+          "fg3": 2,
+          "fg3a": 13,
+          "ft": 0,
+          "fta": 1,
+          "url": "https://yadi.sk/i/8gSEr7DVAo3UQw"
+        },
+        {
+          "number": "4",
+          "name": "Мухарямов Динар",
+          "points": 8,
+          "fg2": 3,
+          "fg2a": 7,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 2,
+          "fta": 2,
+          "url": "https://yadi.sk/i/VCHCovqRh4520A"
+        },
+        {
+          "number": "7",
+          "name": "Алентьев Николай",
+          "points": 7,
+          "fg2": 1,
+          "fg2a": 2,
+          "fg3": 1,
+          "fg3a": 3,
+          "ft": 2,
+          "fta": 6,
+          "url": "https://yadi.sk/i/r_19qZNneYmtUg"
+        },
+        {
+          "number": "9",
+          "name": "Исангулов Мират",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 2,
+          "url": "https://yadi.sk/i/kJzkbKsuG68K9w"
+        },
+        {
+          "number": "10",
+          "name": "Абдуллин Булат",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/BS7ESqZ4whtWQg"
+        },
+        {
+          "number": "11",
+          "name": "Байгускаров Данил",
+          "points": 17,
+          "fg2": 6,
+          "fg2a": 10,
+          "fg3": 1,
+          "fg3a": 4,
+          "ft": 2,
+          "fta": 2,
+          "url": "https://yadi.sk/i/mkoY0sFYA_KSjw"
+        },
+        {
+          "number": "13",
+          "name": "Баймурзин Эмиль",
+          "points": 18,
+          "fg2": 6,
+          "fg2a": 12,
+          "fg3": 1,
+          "fg3a": 5,
+          "ft": 3,
+          "fta": 4,
+          "url": "https://yadi.sk/i/Hmo_ZbVTodNABw"
+        },
+        {
+          "number": "0",
+          "name": "Каримов Ильнар",
+          "points": 5,
+          "fg2": 0,
+          "fg2a": 3,
+          "fg3": 1,
+          "fg3a": 1,
+          "ft": 2,
+          "fta": 2,
+          "url": "https://yadi.sk/i/HtTJlpM5kdXr9g"
+        }
+      ]
+    }
+  ],
+  "division": "start"
+}

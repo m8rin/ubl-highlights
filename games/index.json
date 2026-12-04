@@ -97,6 +97,22 @@
     ]
   },
   {
+    "gameId": 1125789,
+    "date": "2026-11-28",
+    "title": "Арслан - БГПУ – RILI Basket",
+    "division": "start",
+    "teams": [
+      {
+        "name": "Арслан - БГПУ",
+        "score": 66
+      },
+      {
+        "name": "RILI Basket",
+        "score": 73
+      }
+    ]
+  },
+  {
     "gameId": 1125839,
     "date": "2026-11-22",
     "title": "Юрматы – LEO",

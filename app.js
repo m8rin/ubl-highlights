@@ -139,7 +139,14 @@ async function enrichGames(games) {
 }
 async function loadGame(id) {
   const key = String(id);
-  if (!state.games.has(key)) state.games.set(key, normalize(await load(`games/${encodeURIComponent(key)}.json`), key));
+  if (!state.games.has(key)) {
+    state.loading ??= new Map();
+    if (!state.loading.has(key)) state.loading.set(key, (async () => {
+      try { state.games.set(key, normalize(await load(`games/${encodeURIComponent(key)}.json`), key)); }
+      finally { state.loading.delete(key); }
+    })());
+    await state.loading.get(key);
+  }
   return state.games.get(key);
 }
 async function loadIndex() {
@@ -224,7 +231,18 @@ function renderResults(box, index, divKey, hydrate = true) {
   box.replaceChildren(...[...days].flatMap(([date, items]) => [h('h2', { class: 'day' }, dayTitle(date)), h('div', { class: 'games' }, ...items.map(({ game, found }) => gameCard(game, typeof found === 'string' ? found : '')))]));
 }
 async function ensureAllGames() {
-  state.all ??= Promise.allSettled(state.index.map(game => loadGame(game.gameId)));
+  await loadIndex();
+  state.all ??= (async () => {
+    state.allSettled = false;
+    const remaining = state.index.filter(game => !state.games.has(String(game.gameId)));
+    let next = 0;
+    await Promise.all(Array.from({ length: Math.min(4, remaining.length) }, async () => {
+      while (next < remaining.length) {
+        try { await loadGame(remaining[next++].gameId); }
+        catch { /* Показываем доступные матчи и предлагаем повторить загрузку. */ }
+      }
+    }));
+  })().finally(() => { state.allSettled = true; });
   await state.all;
 }
 function renderList(index, divKey) {
@@ -260,6 +278,7 @@ function renderList(index, divKey) {
     if (fold(state.query.trim()).length >= 2 && !state.all) { await ensureAllGames(); if (input.isConnected) renderResults(results, index, divKey); }
   });
   view(
+    sectionNav('games'),
     h('nav', { class: 'tabs', 'aria-label': 'Дивизионы' }, ...known.map(tab => h('a', { class: 'tab', href: tab.key === 'all' ? '#/' : `#/division/${tab.key}`, vars: tab.key === 'all' ? { '--c': '#ffffff', '--on': '#00244d' } : colorVars(tab.div), 'aria-current': tab.key === divKey ? 'page' : null },
       tab.key === 'all' ? null : h('i'), tab.label, h('em', {}, String(tab.count))))),
     calendarBox,
@@ -329,7 +348,7 @@ function teamTable(team, stats, redraw, game) {
   const head = h('tr', {}, ...cols.map(col => h('th', { scope: 'col', class: col.key === 'name' ? 'sticky p l' : col.key === 'number' ? 'sticky n' : '', 'aria-sort': state.sort.key === col.key ? (state.sort.dir > 0 ? 'ascending' : 'descending') : null },
     h('button', { type: 'button', on: { click: () => { state.sort = { key: col.key, dir: state.sort.key === col.key ? -state.sort.dir : col.key === 'name' || col.key === 'number' ? 1 : -1 }; redraw(); } } }, col.label))), h('th', { scope: 'col', class: 'vid' }, 'Видео'));
   const rows = sorted(team.players).map(p => h('tr', {},
-    h('td', { class: 'num sticky n' }, p.number || '—'), h('td', { class: 'name l sticky p' }, h('span', { class: 'nm' }, p.name), p.missing > 0 ? h('small', { class: 'miss', title: missText(p.missing) }, warnIcon(), missText(p.missing)) : null),
+    h('td', { class: 'num sticky n' }, p.number || '—'), h('td', { class: 'name l sticky p' }, profileLink('player', p.name), p.missing > 0 ? h('small', { class: 'miss', title: missText(p.missing) }, warnIcon(), missText(p.missing)) : null),
     ...(stats ? cells(p).map(([content, cls]) => h('td', { class: cls }, content)) : []),
     h('td', { class: 'vid' }, safeUrl(p.url) ? h('a', { class: 'play', href: p.url, target: '_blank', rel: 'noopener', 'aria-label': `Смотреть хайлайты: ${p.name}`, on: { click: () => window.hlAnalytics?.video(game, team, p), auxclick: event => { if (event.button === 1) window.hlAnalytics?.video(game, team, p); } } }, h('span', { 'aria-hidden': 'true' }, '▶'), 'Смотреть')
       : p.missing > 0 ? h('span', { class: 'nov', title: missText(p.missing), 'aria-label': missText(p.missing) }, warnIcon(), String(p.missing)) : null)));
@@ -340,20 +359,21 @@ function teamTable(team, stats, redraw, game) {
     h('td', {}, made(sum(all, p => COLUMNS[5].get(p)), all.some(p => attempts(p, 'fg2a', 'fg3a') !== null) ? sum(all, p => attempts(p, 'fg2a', 'fg3a')) : null)),
     h('td', {}, made(sum(all, p => num(p.ft)), all.some(p => num(p.fta) !== null) ? sum(all, p => num(p.fta)) : null)), h('td', { class: 'vid' }))) : null;
   return h('section', { class: 'team' },
-    h('h3', {}, teamName(team)),
+    h('h3', {}, h('a', { class: 'profile-link', href: profileRoute('team', team.name) }, teamName(team))),
     h('div', { class: 'scroll' }, h('table', {}, h('thead', {}, head), h('tbody', {}, ...rows), total)));
 }
 function renderGame(game) {
   const stats = game.teams.some(team => team.players.some(p => num(p.points) !== null));
   const [a, b] = game.teams;
   const scored = a && b && a.score !== null && b.score !== null;
-  const side = (team, other) => h('div', { class: `side${scored && team.score > other.score ? ' win' : ''}` }, teamName(team, 'h2'), h('div', { class: 'big' }, scored ? String(team.score) : '—'));
+  const side = (team, other) => h('div', { class: `side${scored && team.score > other.score ? ' win' : ''}` }, h('h2', {}, h('a', { class: 'profile-link', href: profileRoute('team', team.name) }, teamName(team))), h('div', { class: 'big' }, scored ? String(team.score) : '—'));
   const tables = h('div', {});
   const draw = () => tables.replaceChildren(...game.teams.map(team => teamTable(team, stats, draw, game)));
   draw();
   document.title = `${game.title || 'Матч'} · УБЛ · Highlights`;
   state.back = true;
   view(
+    sectionNav('games'),
     h('a', { class: 'back', href: state.listRoute }, '← Все игры'),
     h('section', { class: 'hero', vars: colorVars(game.division) },
       h('div', { class: 'hero-head' }, h('span', { class: 'badge' }, h('i'), divOf(game.division).name), matchDateTime(game)),
@@ -361,6 +381,193 @@ function renderGame(game) {
     game.missing > 0 ? h('aside', { class: 'warn', role: 'note' }, warnIcon(), h('p', {}, h('b', {}, 'Часть хайлайтов отсутствует или нарезана неточно: '),
       'обнаружены проблемы со статистикой, таймкоды бросков не совпадают с трансляцией')) : null,
     tables);
+  window.scrollTo(0, 0);
+}
+
+/* ---------- Игроки и команды ---------- */
+
+const profileKey = name => fold(name).trim().replace(/\s+/g, ' ');
+const profileRoute = (kind, name) => `#/${kind}/${encodeURIComponent(profileKey(name))}`;
+const profileLink = (kind, name) => h('a', { class: 'profile-link', href: profileRoute(kind, name) }, name);
+const formatStat = value => value == null ? '—' : value.toLocaleString('ru-RU', { maximumFractionDigits: 1 });
+function sectionNav(active) {
+  return h('nav', { class: 'section-nav', 'aria-label': 'Разделы сайта' },
+    ...[['games', '#/', 'Матчи'], ['teams', '#/teams', 'Команды'], ['players', '#/players', 'Игроки']].map(([key, href, label]) =>
+      h('a', { href, 'aria-current': key === active ? 'page' : null }, label)));
+}
+
+/** Имена — единственный общий идентификатор в текущих выгрузках. Номер игрока может меняться. */
+function collectProfiles() {
+  const players = new Map(), teams = new Map();
+  for (const summary of state.index ?? []) {
+    const detail = state.games.get(String(summary.gameId));
+    const game = detail ? { ...detail, division: detail.division || summary.division } : summary;
+    game.teams.forEach((team, index) => {
+      const source = summary.teams.find(item => profileKey(item.name) === profileKey(team.name));
+      team = { ...team, teamId: team.teamId ?? source?.teamId, logo: team.logo ?? source?.logo };
+      const key = profileKey(team.name);
+      if (!key) return;
+      if (!teams.has(key)) teams.set(key, { key, name: team.name, team, entries: [], players: new Map() });
+      const club = teams.get(key);
+      if (!club.team.teamId && team.teamId) club.team = team;
+      const entry = { game, team, opponent: game.teams.find((_, other) => other !== index), loaded: !!detail };
+      club.entries.push(entry);
+      for (const player of detail ? team.players : []) {
+        const id = profileKey(player.name);
+        if (!id) continue;
+        if (!players.has(id)) players.set(id, { key: id, name: player.name, entries: [] });
+        const row = { ...entry, player };
+        players.get(id).entries.push(row);
+        if (!club.players.has(id)) club.players.set(id, { key: id, name: player.name, entries: [] });
+        club.players.get(id).entries.push(row);
+      }
+    });
+  }
+  for (const collection of [players, teams]) for (const item of collection.values()) item.entries.sort((a, b) => compareGames(a.game, b.game));
+  return { players, teams };
+}
+
+function playerTotals(entries) {
+  const rows = entries.map(entry => entry.player);
+  const keys = ['points', 'fg2', 'fg2a', 'fg3', 'fg3a', 'ft', 'fta'];
+  const total = Object.fromEntries(keys.map(key => {
+    const values = rows.map(row => num(row[key])).filter(value => value !== null);
+    return [key, values.length ? values.reduce((a, b) => a + b, 0) : null];
+  }));
+  const knownPoints = rows.map(row => num(row.points)).filter(value => value !== null);
+  const percent = pairs => {
+    const complete = rows.filter(row => pairs.every(([made, attempts]) => num(row[made]) !== null && num(row[attempts]) !== null));
+    const made = sum(complete, row => sum(pairs, pair => row[pair[0]]));
+    const attempts = sum(complete, row => sum(pairs, pair => row[pair[1]]));
+    return attempts > 0 ? made / attempts * 100 : null;
+  };
+  return { total, games: new Set(entries.map(entry => String(entry.game.gameId))).size,
+    average: knownPoints.length ? total.points / knownPoints.length : null,
+    best: knownPoints.length ? Math.max(...knownPoints) : null,
+    videos: rows.filter(row => safeUrl(row.url)).length,
+    percentages: [percent([['fg2', 'fg2a']]), percent([['fg3', 'fg3a']]), percent([['fg2', 'fg2a'], ['fg3', 'fg3a']]), percent([['ft', 'fta']])] };
+}
+
+function metric(label, value) { return h('div', { class: 'metric' }, h('strong', {}, formatStat(value)), h('span', {}, label)); }
+function metrics(...items) { return h('div', { class: 'metrics' }, ...items.map(([label, value]) => metric(label, value))); }
+function shareProfile(route) {
+  const status = h('span', { class: 'share-status', role: 'status' });
+  const manual = h('div', { class: 'share-manual' });
+  const button = h('button', { type: 'button', class: 'profile-button', on: { click: async () => {
+    const url = new URL(route, location.href).href;
+    try {
+      await navigator.clipboard.writeText(url);
+      status.replaceChildren('Ссылка скопирована');
+    } catch {
+      status.replaceChildren('Скопируйте ссылку:');
+      const input = h('input', { type: 'text', readonly: true, value: url, 'aria-label': 'Ссылка на профиль' });
+      manual.replaceChildren(input);
+      input.focus(); input.select();
+    }
+  } } }, 'Поделиться профилем');
+  return h('div', { class: 'share' }, button, status, manual);
+}
+
+function coverageNotice() {
+  const missing = (state.index ?? []).filter(game => !state.games.has(String(game.gameId))).length;
+  if (!missing) return null;
+  return h('aside', { class: 'warn', role: 'status' }, h('div', {},
+    h('p', {}, `Не удалось загрузить матчи: ${missing}. Статистика и список игроков могут быть неполными.`),
+    h('button', { type: 'button', class: 'profile-button', on: { click: () => { state.all = null; void render(); } } }, 'Повторить загрузку')));
+}
+
+function profileHeader(kind, profile, ...content) {
+  return h('section', { class: 'profile-hero' }, h('p', { class: 'eyebrow' }, kind === 'player' ? 'Профиль игрока' : 'Профиль команды'),
+    h('h1', {}, kind === 'team' ? teamName(profile.team) : profile.name), ...content,
+    shareProfile(profileRoute(kind, profile.name)));
+}
+function videoLink(entry) {
+  const { game, team, player } = entry;
+  return safeUrl(player.url) ? h('a', { class: 'play', href: player.url, target: '_blank', rel: 'noopener', 'aria-label': `Смотреть хайлайты: ${player.name}, ${shortDate(game.date)}`,
+    on: { click: () => window.hlAnalytics?.video(game, team, player), auxclick: event => { if (event.button === 1) window.hlAnalytics?.video(game, team, player); } } }, '▶ Смотреть')
+    : h('span', { class: 'dim' }, 'Нет видео');
+}
+function historyTable(entries, total, percentages) {
+  const headers = ['Матч / команда', 'Очки', '2-очк.', '3-очк.', 'С игры', 'Штр.', 'Хайлайты'];
+  return h('div', { class: 'scroll' }, h('table', { class: 'profile-history' },
+    h('thead', {}, h('tr', {}, ...headers.map((label, index) => h('th', { scope: 'col', class: index === 0 ? 'l' : '' }, label)))),
+    h('tbody', {}, ...entries.map(entry => h('tr', {},
+      h('td', { class: 'l match-cell' }, h('a', { class: 'profile-link', href: `#/game/${encodeURIComponent(entry.game.gameId)}` }, shortDate(entry.game.date), ' · ', entry.opponent?.name || 'Матч'),
+        h('div', { class: 'history-team' }, profileLink('team', entry.team.name), ` · №${entry.player.number || '—'}`)),
+      ...cells(entry.player).map(([content, cls]) => h('td', { class: cls }, content)),
+      h('td', {}, videoLink(entry), entry.player.missing > 0 || entry.game.missing > 0 ? h('small', { class: 'miss' }, warnIcon(), 'Часть хайлайтов отсутствует или нарезана неточно') : null)))),
+    h('tfoot', {}, h('tr', {}, h('td', { class: 'l', scope: 'row' }, 'Итого'), ...cells(total).map(([content, cls]) => h('td', { class: cls }, content)), h('td')),
+      h('tr', {}, h('td', { class: 'l' }, 'Попадания, %'), h('td', {}, '—'), ...percentages.map(value => h('td', {}, value === null ? '—' : `${formatStat(value)}%`)), h('td')))));
+}
+
+function renderPlayer(profile) {
+  const stats = playerTotals(profile.entries);
+  const teams = [...new Map(profile.entries.map(entry => [profileKey(entry.team.name), entry.team])).values()];
+  document.title = `${profile.name} · Игрок · УБЛ Highlights`;
+  const videos = profile.entries.filter(entry => safeUrl(entry.player.url));
+  view(sectionNav('players'), h('a', { class: 'back', href: '#/players' }, '← Все игроки'), coverageNotice(),
+    profileHeader('player', profile, h('div', { class: 'profile-teams' }, ...teams.map(team => profileLink('team', team.name)))),
+    metrics(['Матчи', stats.games], ['Видео', stats.videos]),
+    h('section', { class: 'profile-section' }, h('h2', {}, 'Статистика по матчам'),
+      h('p', { class: 'profile-note table-hint' }, 'Таблицу можно прокручивать вправо →'), historyTable(profile.entries, stats.total, stats.percentages)),
+    h('section', { class: 'profile-section' }, h('h2', {}, 'Все хайлайты'), videos.length ? h('div', { class: 'profile-grid' }, ...videos.map(entry =>
+      h('article', { class: 'profile-card' }, h('p', { class: 'eyebrow' }, shortDate(entry.game.date)),
+        h('h3', {}, `${entry.team.name} — ${entry.opponent?.name || 'Соперник'}`),
+        h('p', { class: 'profile-note' }, `${formatStat(num(entry.player.points))} очков`),
+        entry.player.missing > 0 || entry.game.missing > 0 ? h('p', { class: 'warn-tag' }, warnIcon(), 'Часть хайлайтов отсутствует или нарезана неточно') : null,
+        videoLink(entry)))) : h('p', { class: 'note' }, 'Хайлайты игрока пока не опубликованы.')));
+  window.scrollTo(0, 0);
+}
+
+function renderTeam(profile) {
+  const members = [...profile.players.values()].map(player => ({ ...player, stats: playerTotals(player.entries) }))
+    .sort((a, b) => (b.stats.total.points ?? -1) - (a.stats.total.points ?? -1) || a.name.localeCompare(b.name, 'ru'));
+  document.title = `${profile.name} · Команда · УБЛ Highlights`;
+  view(sectionNav('teams'), h('a', { class: 'back', href: state.teamListRoute || '#/teams' }, '← Все команды'), coverageNotice(), profileHeader('team', profile),
+    metrics(['Матчи', profile.entries.length]),
+    h('section', { class: 'profile-section' }, h('h2', {}, 'Игроки команды'),
+      members.length ? h('div', { class: 'profile-grid' }, ...members.map(player => directoryCard('player', player))) : h('p', { class: 'note' }, 'Состав в опубликованных матчах пока не указан.')),
+    h('section', { class: 'profile-section' }, h('h2', {}, 'Все матчи и хайлайты'), h('div', { class: 'games' }, ...profile.entries.map(entry => gameCard(entry.game)))));
+  window.scrollTo(0, 0);
+}
+
+function directoryCard(kind, profile) {
+  const stats = kind === 'player' ? profile.stats ?? playerTotals(profile.entries) : null;
+  return h('a', { class: 'profile-card directory-card', href: profileRoute(kind, profile.name) },
+    h('h2', {}, kind === 'team' ? teamName(profile.team) : profile.name),
+    kind === 'player' ? h('p', { class: 'profile-note' }, [...new Set(profile.entries.map(entry => entry.team.name))].join(' · ')) : null,
+    h('div', { class: 'directory-stats' }, h('span', {}, `Матчи: ${stats ? stats.games : profile.entries.length}`),
+      stats ? h('span', {}, `Видео: ${stats.videos}`) : null));
+}
+function renderDirectory(kind, profiles, divKey = 'all') {
+  const players = kind === 'player';
+  const title = players ? 'Игроки' : 'Команды';
+  const tabs = players ? [] : tabsFor(state.index ?? []).map(tab => ({ ...tab,
+    count: [...profiles.values()].filter(profile => profile.entries.some(entry => inDivision(entry.game, tab.key))).length }));
+  if (!players && !tabs.some(tab => tab.key === divKey)) divKey = 'all';
+  if (!players) state.teamListRoute = divKey === 'all' ? '#/teams' : `#/teams/${encodeURIComponent(divKey)}`;
+  document.title = `${title} · УБЛ Highlights`;
+  const box = h('div', { class: 'profile-grid' });
+  const count = h('p', { class: 'profile-note', role: 'status' });
+  const input = h('input', { type: 'search', placeholder: players ? 'Найти игрока или его команду' : 'Найти команду', 'aria-label': players ? 'Поиск игроков' : 'Поиск команд' });
+  const draw = () => {
+    const query = profileKey(input.value ?? '');
+    const rows = [...profiles.values()].filter(profile => (players || profile.entries.some(entry => inDivision(entry.game, divKey))) &&
+      (profileKey(profile.name).includes(query) || (players && profile.entries.some(entry => profileKey(entry.team.name).includes(query)))))
+      .sort((a, b) => a.name.localeCompare(b.name, 'ru'));
+    count.replaceChildren(`Найдено: ${rows.length}`);
+    box.replaceChildren(...(rows.length ? rows.map(profile => directoryCard(kind, players ? profile : { ...profile,
+      entries: profile.entries.filter(entry => inDivision(entry.game, divKey)) })) : [h('p', { class: 'note' }, 'Ничего не найдено.')]));
+  };
+  input.addEventListener('input', draw);
+  view(sectionNav(players ? 'players' : 'teams'), h('div', { class: 'directory-heading' }, h('h1', {}, title),
+    h('p', { class: 'profile-note' }, players ? 'Статистика и хайлайты за все опубликованные матчи' : 'Игроки, результаты и история опубликованных матчей')),
+    coverageNotice(), players ? null : h('nav', { class: 'tabs', 'aria-label': 'Дивизионы команд' }, ...tabs.map(tab =>
+      h('a', { class: 'tab', href: tab.key === 'all' ? '#/teams' : `#/teams/${encodeURIComponent(tab.key)}`,
+        vars: tab.key === 'all' ? { '--c': '#ffffff', '--on': '#00244d' } : colorVars(tab.div), 'aria-current': tab.key === divKey ? 'page' : null },
+      tab.key === 'all' ? null : h('i'), tab.label, h('em', {}, String(tab.count))))),
+    h('label', { class: 'search' }, searchIcon(), input), count, box);
+  draw();
   window.scrollTo(0, 0);
 }
 
@@ -372,6 +579,23 @@ async function render() {
   const [, kind, arg] = location.hash.split('/');
   document.title = 'УБЛ · Highlights';
   try {
+    if (['player', 'team', 'players', 'teams'].includes(kind)) {
+      const isPlayer = kind === 'player' || kind === 'players';
+      view(sectionNav(isPlayer ? 'players' : 'teams'), h('p', { class: 'note', role: 'status' }, 'Загружаем статистику опубликованных матчей…'), skeleton(3));
+      // При неполной прошлой загрузке повторяем только недоступные файлы.
+      if (state.allSettled && state.index?.some(game => !state.games.has(String(game.gameId)))) state.all = null;
+      await ensureAllGames();
+      if (version !== renderVersion) return;
+      const profiles = collectProfiles()[isPlayer ? 'players' : 'teams'];
+      if (kind === 'players' || kind === 'teams') renderDirectory(isPlayer ? 'player' : 'team', profiles, kind === 'teams' && arg ? decodeURIComponent(arg) : 'all');
+      else {
+        const profile = profiles.get(profileKey(decodeURIComponent(arg ?? '')));
+        if (profile) isPlayer ? renderPlayer(profile) : renderTeam(profile);
+        else view(sectionNav(isPlayer ? 'players' : 'teams'), coverageNotice(), stateBox('Профиль не найден', 'Проверьте ссылку или найдите профиль в общем списке.', h('a', { class: 'back', href: isPlayer ? '#/players' : '#/teams' }, isPlayer ? '← Все игроки' : '← Все команды')));
+      }
+      window.hlAnalytics?.page();
+      return;
+    }
     if (kind === 'game' && arg) {
       view(h('a', { class: 'back', href: state.listRoute }, '← Все игры'), h('div', { class: 'skel tall' }));
       const game = await loadGame(decodeURIComponent(arg));
@@ -392,6 +616,6 @@ async function render() {
     else failure(error);
   }
 }
-window.addEventListener('scroll', () => { if (!location.hash.startsWith('#/game')) state.scroll = window.scrollY; }, { passive: true });
+window.addEventListener('scroll', () => { if (!location.hash || location.hash === '#/' || location.hash.startsWith('#/division/')) state.scroll = window.scrollY; }, { passive: true });
 window.addEventListener('hashchange', () => void render());
 void render();

@@ -11,6 +11,8 @@ class Element {
   replaceChildren(...children) { this.children = children; }
   setAttribute(key, value) { this.attrs[key] = value; }
   addEventListener(key, callback) { this.events[key] = callback; }
+  focus() { this.focused = true; }
+  select() { this.selected = true; }
 }
 function app(fetch = async () => { throw new Error('offline'); }, browser = {}) {
   const root = new Element('main');
@@ -19,7 +21,7 @@ function app(fetch = async () => { throw new Error('offline'); }, browser = {}) 
     window: { addEventListener() {}, scrollTo() {} }, location: { hash: '#/' }, requestAnimationFrame() {}, fetch, AbortSignal, console, ...browser,
   });
   vm.runInContext(source, context);
-  return { ...vm.runInContext('({ state, normalize, gameTime, compareGames, enrichGame, enrichGames, calendarFor, renderList, renderResults, renderGame, sorted, render })', context), root };
+  return { ...vm.runInContext('({ state, normalize, gameTime, compareGames, enrichGame, enrichGames, calendarFor, renderList, renderResults, renderGame, sorted, render, profileKey, profileRoute, collectProfiles, playerTotals, renderPlayer, renderTeam, renderDirectory, ensureAllGames, loadGame, shareProfile })', context), root };
 }
 const json = value => ({ ok: true, json: async () => value });
 const game = (gameId = 1, extra = {}) => ({ gameId, date: '2026-11-29', teams: [{ name: 'Дом', score: 56 }, { name: 'Гости', score: 87 }], ...extra });
@@ -189,4 +191,207 @@ test('предупреждение содержит новый текст, лу�
   assert.ok(!text.includes('Лучший скорер'));
   assert.ok(!text.includes('Бросков без видео:'));
   assert.ok(nodes.filter(node => node.tag === 'tr').every(node => !node.className));
+});
+
+const nodesIn = root => {
+  const result = [];
+  const visit = node => { if (!node || typeof node === 'string') return; result.push(node); node.children.forEach(visit); };
+  visit(root);
+  return result;
+};
+const textIn = node => typeof node === 'string' ? node : node.children.map(textIn).join('');
+function profileFixture(api) {
+  const rows = [
+    game(1, { division: 'start', teams: [{ name: 'Дом', score: 20, players: [{ name: 'Фёдор Иванов', number: '1', points: 10, fg2: 2, fg2a: 4, fg3: 2, fg3a: 5, ft: 0, fta: 0, url: 'https://disk.yandex.ru/i/one' }] }, { name: 'Гости', score: 10 }] }),
+    game(2, { date: '2026-11-28', teams: [{ name: 'Гости', score: 40, players: [{ name: '  федор   иванов ', number: '99', points: 20, fg2: 7, fg2a: 8, fg3: 2, fg3a: 4, ft: 0, fta: 0, url: 'javascript:alert(1)' }] }, { name: 'Дом', score: 30, players: [{ name: 'Другой Игрок', points: 30 }] }] }),
+    game(3, { date: '2026-11-27', teams: [{ name: 'Дом', score: null, players: [{ name: 'Фёдор Иванов', number: '2' }] }, { name: 'Гости', score: null }] }),
+  ];
+  api.state.index = rows.map(row => api.normalize({ ...row, teams: row.teams.map(({ players, ...team }) => team) }, row.gameId));
+  rows.forEach(row => api.state.games.set(String(row.gameId), api.normalize(row, row.gameId)));
+  return api.collectProfiles();
+}
+
+test('профиль объединяет полное имя с разными номерами и командами, не завися от регистра и ё', () => {
+  const api = app();
+  const { players, teams } = profileFixture(api);
+  assert.equal(players.size, 2);
+  assert.equal(players.get('федор иванов').entries.length, 3);
+  assert.deepEqual(plain(players.get('федор иванов').entries.map(entry => entry.game.gameId)), [1, 2, 3]);
+  assert.equal(teams.get('дом').players.get('федор иванов').entries.length, 2);
+  assert.equal(teams.get('гости').players.get('федор иванов').entries.length, 1);
+  assert.equal(teams.get('дом').entries.length, 3);
+  const route = api.profileRoute('player', '  Фёдор / Иванов & <x>  ');
+  assert.equal(route.split('/').length, 3);
+  assert.equal(decodeURIComponent(route.split('/')[2]), 'федор / иванов & <x>');
+});
+
+test('суммы, среднее, рекорд и процент считаются по доступным данным; нули не теряются', () => {
+  const api = app();
+  const profile = profileFixture(api).players.get('федор иванов');
+  const stats = api.playerTotals(profile.entries);
+  assert.equal(stats.games, 3);
+  assert.equal(stats.total.points, 30);
+  assert.equal(stats.average, 15, 'матч без статистики не считается нулевым');
+  assert.equal(stats.best, 20);
+  assert.equal(stats.videos, 1, 'опасные URL не становятся хайлайтами');
+  assert.equal(stats.percentages[0], 75, '9 из 12, а не среднее процентов отдельных матчей');
+  assert.equal(stats.percentages[3], null, 'ноль попыток — отсутствие процента');
+  const empty = api.playerTotals([{ game: { gameId: 1 }, player: {} }]);
+  assert.equal(empty.total.points, null);
+  assert.equal(empty.average, null);
+  const zero = api.playerTotals([{ game: { gameId: 1 }, player: { points: 0 } }]);
+  assert.equal(zero.average, 0);
+});
+
+test('проценты используют только полные пары попаданий и попыток', () => {
+  const api = app();
+  const stats = api.playerTotals([
+    { game: { gameId: 1 }, player: { fg2: 2, fg2a: 4 } },
+    { game: { gameId: 2 }, player: { fg2: 20 } },
+  ]);
+  assert.equal(stats.percentages[0], 50);
+  assert.equal(stats.percentages[2], null, 'без данных трёхочковых общий процент неизвестен');
+});
+
+test('профиль показывает все матчи и видео, ссылки на команды и предупреждения', () => {
+  const api = app();
+  const profile = profileFixture(api).players.get('федор иванов');
+  profile.entries[0].player.missing = 2;
+  api.renderPlayer(profile);
+  const nodes = nodesIn(api.root);
+  assert.ok(textIn(api.root).includes('Статистика по матчам'));
+  assert.ok(textIn(api.root).includes('Все хайлайты'));
+  assert.ok(textIn(api.root).includes('Часть хайлайтов отсутствует или нарезана неточно'));
+  assert.ok(nodes.some(node => node.attrs.href === api.profileRoute('team', 'Дом')));
+  assert.ok(nodes.some(node => node.attrs.href === '#/game/3'));
+  assert.ok(nodes.every(node => !String(node.attrs.href).startsWith('javascript:')));
+  assert.deepEqual(nodes.filter(node => node.className === 'metric').map(textIn), ['3Матчи', '1Видео']);
+  assert.deepEqual(nodes.find(node => node.className === 'section-nav').children.map(textIn), ['Матчи', 'Команды', 'Игроки']);
+});
+
+test('профиль команды показывает только количество матчей в сводке', () => {
+  const api = app();
+  const profile = profileFixture(api).teams.get('дом');
+  api.renderTeam(profile);
+  const metrics = nodesIn(api.root).filter(node => node.className === 'metric');
+  assert.deepEqual(metrics.map(textIn), ['3Матчи']);
+  assert.ok(nodesIn(api.root).some(node => node.attrs.href === api.profileRoute('player', 'Фёдор Иванов')));
+  assert.ok(textIn(api.root).includes('Все матчи и хайлайты'));
+});
+
+test('команды фильтруются по дивизиону и поиску, счётчики учитывают уникальные команды', () => {
+  const api = app();
+  const rows = [
+    game(1, { division: 'start', teams: [{ name: 'Дом' }, { name: 'Гости' }] }),
+    game(2, { division: 'start', teams: [{ name: 'Дом' }, { name: 'Гости' }] }),
+    game(3, { division: 'razvitie', teams: [{ name: 'Дом' }, { name: 'Новая' }] }),
+    game(4, { teams: [{ name: 'Без дивизиона' }] }),
+  ];
+  api.state.index = rows.map(row => api.normalize(row, row.gameId));
+  const { teams } = api.collectProfiles();
+  api.renderDirectory('team', teams, 'start');
+  let nodes = nodesIn(api.root);
+  const tabs = nodes.find(node => node.attrs['aria-label'] === 'Дивизионы команд');
+  assert.deepEqual(tabs.children.map(textIn), ['Все4', 'Развитие2', 'Старт2', 'Без дивизиона1']);
+  assert.equal(tabs.children.find(node => node.attrs['aria-current'] === 'page').attrs.href, '#/teams/start');
+  const box = nodes.find(node => node.className === 'profile-grid');
+  assert.equal(box.children.length, 2);
+  assert.ok(box.children.every(node => textIn(node).includes('Матчи: 2')));
+  assert.ok(box.children.every(node => !textIn(node).includes('игроков')));
+  const input = nodes.find(node => node.tag === 'input');
+  input.value = 'новая'; input.events.input();
+  assert.equal(textIn(box), 'Ничего не найдено.');
+  input.value = 'дом'; input.events.input();
+  assert.equal(box.children.length, 1);
+  api.renderTeam(teams.get('дом'));
+  assert.ok(nodesIn(api.root).some(node => node.className === 'back' && node.attrs.href === '#/teams/start'));
+  api.renderDirectory('team', teams, 'none');
+  assert.equal(nodesIn(api.root).find(node => node.className === 'profile-grid').children.length, 1);
+  api.renderDirectory('team', teams, 'unknown');
+  assert.equal(nodesIn(api.root).find(node => node.className === 'profile-grid').children.length, 4);
+});
+
+test('список игроков ищет по имени и команде, пустой поиск возвращает всех', () => {
+  const api = app();
+  const { players } = profileFixture(api);
+  api.renderDirectory('player', players);
+  const nodes = nodesIn(api.root);
+  const input = nodes.find(node => node.tag === 'input');
+  const box = nodes.find(node => node.className === 'profile-grid');
+  input.value = ' Федор ';
+  input.events.input();
+  assert.equal(box.children.length, 1);
+  input.value = 'гости';
+  input.events.input();
+  assert.equal(box.children.length, 1);
+  input.value = 'нет такого';
+  input.events.input();
+  assert.equal(textIn(box), 'Ничего не найдено.');
+  input.value = '';
+  input.events.input();
+  assert.equal(box.children.length, 2);
+});
+
+test('прямая ссылка открывает профиль при холодной загрузке, неизвестный профиль показывает понятное состояние', async () => {
+  const route = '#/player/' + encodeURIComponent('федор иванов');
+  const api = app(async path => json(path === 'games/index.json'
+    ? [game()]
+    : game(1, { teams: [{ name: 'Дом', players: [{ name: 'Фёдор Иванов', points: 5 }] }] })), { location: { hash: route } });
+  await api.render();
+  assert.ok(textIn(api.root).includes('Профиль игрока'));
+  const missing = app(async () => json([]), { location: { hash: '#/player/unknown' } });
+  await missing.render();
+  assert.ok(textIn(missing.root).includes('Профиль не найден'));
+});
+
+test('неполная загрузка видна пользователю; повторный запрос загружает только пропущенные матчи', async () => {
+  let unavailable = true;
+  const requests = [];
+  const api = app(async path => {
+    requests.push(path);
+    if (path === 'games/index.json') return json([game(1), game(2)]);
+    if (path === 'games/2.json' && unavailable) throw new Error('offline');
+    return json(game(path.includes('/2.') ? 2 : 1, { teams: [{ name: 'Дом', players: [{ name: 'Игрок', points: 0 }] }] }));
+  }, { location: { hash: '#/players' } });
+  await api.render();
+  assert.ok(textIn(api.root).includes('Не удалось загрузить матчи: 1'));
+  unavailable = false;
+  await api.render();
+  assert.ok(!textIn(api.root).includes('Не удалось загрузить матчи'));
+  assert.equal(requests.filter(path => path === 'games/1.json').length, 1);
+  assert.equal(requests.filter(path => path === 'games/2.json').length, 2);
+});
+
+test('общая загрузка ограничена четырьмя запросами и не дублирует одновременно открытый матч', async () => {
+  let active = 0, peak = 0;
+  const requests = [];
+  const api = app(async path => {
+    requests.push(path);
+    peak = Math.max(peak, ++active);
+    await new Promise(resolve => setImmediate(resolve));
+    active--;
+    return json(game());
+  });
+  api.state.index = Array.from({ length: 12 }, (_, i) => api.normalize(game(i + 1), i + 1));
+  await Promise.all([api.ensureAllGames(), api.loadGame(1)]);
+  assert.ok(peak <= 4);
+  assert.equal(requests.filter(path => path === 'games/1.json').length, 1);
+  assert.equal(api.state.games.size, 12);
+});
+
+test('кнопка профиля копирует постоянную ссылку, при отказе даёт выделенное поле', async () => {
+  let copied;
+  const route = '#/player/' + encodeURIComponent('федор иванов');
+  const browser = { location: { href: 'https://example.com/highlights/#/players', hash: '#/players' }, URL,
+    navigator: { clipboard: { writeText: async value => { copied = value; } } } };
+  const api = app(undefined, browser);
+  const share = api.shareProfile(route);
+  await share.children[0].events.click();
+  assert.equal(copied, `https://example.com/highlights/${route}`);
+  assert.ok(textIn(share).includes('Ссылка скопирована'));
+  browser.navigator.clipboard.writeText = async () => { throw new Error('denied'); };
+  await share.children[0].events.click();
+  const input = nodesIn(share).find(node => node.tag === 'input');
+  assert.equal(input.attrs.value, copied);
+  assert.ok(input.selected && input.focused);
 });

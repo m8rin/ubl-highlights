@@ -10,7 +10,7 @@ const DIVS = {
 const NO_DIV = { name: 'Без дивизиона', color: '#8aa0bd', on: '#062033' };
 const divOf = key => DIVS[key] ?? (key ? { ...NO_DIV, name: key } : NO_DIV);
 const app = document.getElementById('app');
-const state = { index: null, games: new Map(), metadata: new Map(), date: null, query: '', sort: { key: 'points', dir: -1 }, listRoute: '#/', scroll: 0, all: null };
+const state = { index: null, games: new Map(), metadata: new Map(), date: 'all', division: null, query: '', sort: { key: 'points', dir: -1 }, listRoute: '#/', scroll: 0, all: null };
 
 /** Создаёт элемент: `attrs` — атрибуты, `vars` — CSS-переменные, `on` — обработчики; строки-дети вставляются как текст. */
 function h(tag, attrs = {}, ...kids) {
@@ -154,7 +154,7 @@ function inDivision(game, divKey) {
 }
 function calendarFor(index, divKey, select) {
   const dates = [...new Set(index.filter(game => inDivision(game, divKey)).map(game => game.date))].filter(date => /^\d{4}-\d{2}-\d{2}$/.test(date)).sort();
-  if (state.date !== 'all' && !dates.includes(state.date)) state.date = dates.at(-1) ?? 'all';
+  if (state.date !== 'all' && !dates.includes(state.date)) state.date = 'all';
   const position = dates.indexOf(state.date);
   const calendar = h('nav', { class: 'calendar', 'aria-label': 'Игровые даты' });
   const rail = h('div', { class: 'calendar-dates' }, ...dates.map(date => {
@@ -190,6 +190,8 @@ function renderList(index, divKey) {
   }
   const known = tabsFor(index);
   if (!known.some(tab => tab.key === divKey)) divKey = 'all';
+  if (state.division !== divKey) state.date = 'all';
+  state.division = divKey;
   state.listRoute = divKey === 'all' ? '#/' : `#/division/${divKey}`;
   const results = h('div', {});
   const calendarBox = h('div', {});
@@ -312,7 +314,7 @@ function renderGame(game) {
     h('section', { class: 'hero', vars: colorVars(game.division) },
       h('div', { class: 'hero-head' }, h('span', { class: 'badge' }, h('i'), divOf(game.division).name), matchDateTime(game)),
       a && b ? h('div', { class: 'versus' }, side(a, b), h('div', { class: 'colon' }, ':'), side(b, a)) : h('h2', { class: 'title' }, game.title)),
-    game.missing > 0 ? h('aside', { class: 'warn', role: 'note' }, warnIcon(), h('p', {}, h('b', {}, 'Часть хайлайтов отсутсвует: '),
+    game.missing > 0 ? h('aside', { class: 'warn', role: 'note' }, warnIcon(), h('p', {}, h('b', {}, 'Часть хайлайтов отсутствует или нарезана неточно: '),
       'обнаружены проблемы со статистикой, таймкоды бросков не совпадают с трансляцией')) : null,
     tables);
   window.scrollTo(0, 0);

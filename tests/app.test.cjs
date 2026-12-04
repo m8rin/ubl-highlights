@@ -19,7 +19,7 @@ function app(fetch = async () => { throw new Error('offline'); }) {
     window: { addEventListener() {}, scrollTo() {} }, location: { hash: '#/' }, requestAnimationFrame() {}, fetch, AbortSignal, console,
   });
   vm.runInContext(source, context);
-  return { ...vm.runInContext('({ state, normalize, gameTime, compareGames, enrichGame, enrichGames, calendarFor, renderResults, renderGame, sorted, render })', context), root };
+  return { ...vm.runInContext('({ state, normalize, gameTime, compareGames, enrichGame, enrichGames, calendarFor, renderList, renderResults, renderGame, sorted, render })', context), root };
 }
 const json = value => ({ ok: true, json: async () => value });
 const game = (gameId = 1, extra = {}) => ({ gameId, date: '2026-11-29', teams: [{ name: 'Дом', score: 56 }, { name: 'Гости', score: 87 }], ...extra });
@@ -97,17 +97,32 @@ test('календарь содержит только игровые даты �
   const index = [game(1, { date: '2026-12-01', division: 'start' }), game(2, { date: '2026-12-05', division: 'start' }), game(3, { date: '2026-12-05', division: 'start' }), game(4, { date: '2026-12-03', division: 'razvitie' })];
   let selected;
   let calendar = api.calendarFor(index, 'start', date => { selected = date; });
-  assert.equal(api.state.date, '2026-12-05');
+  assert.equal(api.state.date, 'all');
   assert.deepEqual(calendar.children[2].children.map(button => button.attrs.title), ['01.12.2026', '05.12.2026']);
+  assert.equal(calendar.children[0].attrs['aria-pressed'], 'true');
   assert.equal(calendar.children[3].attrs.disabled, '');
   calendar.children[1].events.click();
+  assert.equal(selected, '2026-12-05');
+  calendar.children[2].children[0].events.click();
   assert.equal(selected, '2026-12-01');
   api.state.date = selected;
   calendar = api.calendarFor(index, 'start', () => {});
   assert.equal(api.state.date, '2026-12-01');
   assert.equal(calendar.children[1].attrs.disabled, '');
   api.calendarFor(index, 'razvitie', () => {});
-  assert.equal(api.state.date, '2026-12-03');
+  assert.equal(api.state.date, 'all');
+});
+
+test('выбор дивизиона сбрасывает дату на все, возврат к тому же дивизиону сохраняет дату', () => {
+  const api = app();
+  const index = [api.normalize(game(1, { division: 'start' }), 1), api.normalize(game(2, { division: 'razvitie' }), 2)];
+  api.renderList(index, 'start');
+  assert.equal(api.state.date, 'all');
+  api.state.date = '2026-11-29';
+  api.renderList(index, 'start');
+  assert.equal(api.state.date, '2026-11-29');
+  api.renderList(index, 'razvitie');
+  assert.equal(api.state.date, 'all', 'даже общая для двух дивизионов дата сбрасывается');
 });
 
 test('фильтры даты, дивизиона и поиска применяются вместе; все даты возвращают оба дня', () => {
@@ -138,7 +153,7 @@ test('предупреждение содержит новый текст, лу�
   const nodes = [];
   const walk = node => { if (typeof node === 'string') return node; nodes.push(node); return node.children.map(walk).join(''); };
   const text = walk(api.root);
-  assert.ok(text.includes('Часть хайлайтов отсутсвует: обнаружены проблемы со статистикой, таймкоды бросков не совпадают с трансляцией'));
+  assert.ok(text.includes('Часть хайлайтов отсутствует или нарезана неточно: обнаружены проблемы со статистикой, таймкоды бросков не совпадают с трансляцией'));
   assert.ok(!text.includes('Лучший скорер'));
   assert.ok(!text.includes('Бросков без видео:'));
   assert.ok(nodes.filter(node => node.tag === 'tr').every(node => !node.className));

@@ -194,6 +194,22 @@
     ]
   },
   {
+    "gameId": 1125877,
+    "date": "2026-11-04",
+    "title": "Башнефть-Переработка – Avers Stones",
+    "division": "pretend",
+    "teams": [
+      {
+        "name": "Башнефть-Переработка",
+        "score": 55
+      },
+      {
+        "name": "Avers Stones",
+        "score": 80
+      }
+    ]
+  },
+  {
     "gameId": 1125873,
     "date": "2026-11-04",
     "title": "УКРТБ – Уфаоргсинтез",

@@ -1,0 +1,280 @@
+{
+  "date": "2026-11-04",
+  "gameId": 1125877,
+  "title": "Башнефть-Переработка – Avers Stones",
+  "teams": [
+    {
+      "name": "Башнефть-Переработка",
+      "score": 55,
+      "players": [
+        {
+          "number": "5",
+          "name": "Балдин Данила Андреевич",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "8",
+          "name": "Фатхуллин Денис",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "9",
+          "name": "Сафаргалин Айбулат",
+          "points": 5,
+          "fg2": 1,
+          "fg2a": 8,
+          "fg3": 1,
+          "fg3a": 6,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/f8633lZ8A1Vumg"
+        },
+        {
+          "number": "10",
+          "name": "Антипин Михаил",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 5,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "11",
+          "name": "Ялилов Азат",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 6,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/r-HqVW8xfWkvYA"
+        },
+        {
+          "number": "15",
+          "name": "Арсланов Альберт",
+          "points": 6,
+          "fg2": 2,
+          "fg2a": 8,
+          "fg3": 0,
+          "fg3a": 6,
+          "ft": 2,
+          "fta": 2,
+          "url": "https://yadi.sk/i/Y1VKglJiCS_CVg"
+        },
+        {
+          "number": "23",
+          "name": "Мишкин Владимир",
+          "points": 6,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 2,
+          "fg3a": 5,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/5vYyFirvH4toBw"
+        },
+        {
+          "number": "24",
+          "name": "Бадыкшанов Азат",
+          "points": 5,
+          "fg2": 1,
+          "fg2a": 7,
+          "fg3": 1,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 2,
+          "url": "https://yadi.sk/i/PTJB_PHy4d1FPw"
+        },
+        {
+          "number": "88",
+          "name": "Яковлев Дмитрий",
+          "points": 16,
+          "fg2": 2,
+          "fg2a": 10,
+          "fg3": 4,
+          "fg3a": 8,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/_IVoIEy0ECj-4g"
+        },
+        {
+          "number": "99",
+          "name": "Игнатов Егор",
+          "points": 15,
+          "fg2": 3,
+          "fg2a": 7,
+          "fg3": 1,
+          "fg3a": 4,
+          "ft": 6,
+          "fta": 12,
+          "url": "https://yadi.sk/i/bgUn2AEGgTItwQ"
+        }
+      ]
+    },
+    {
+      "name": "Avers Stones",
+      "score": 80,
+      "players": [
+        {
+          "number": "6",
+          "name": "Яковлев Дмитрий",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "7",
+          "name": "Новиков Николай",
+          "points": 6,
+          "fg2": 1,
+          "fg2a": 4,
+          "fg3": 1,
+          "fg3a": 4,
+          "ft": 1,
+          "fta": 4,
+          "url": "https://yadi.sk/i/d1Qi9C2d50u4Qg"
+        },
+        {
+          "number": "8",
+          "name": "Косульников Ярослав",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/eBqFW_9fk5naCA"
+        },
+        {
+          "number": "9",
+          "name": "Фокин Дмитрий",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 1,
+          "fg3a": 5,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/QjcmcgejTYfUuA"
+        },
+        {
+          "number": "10",
+          "name": "Имашев Айдар",
+          "points": 15,
+          "fg2": 3,
+          "fg2a": 5,
+          "fg3": 3,
+          "fg3a": 5,
+          "ft": 0,
+          "fta": 1,
+          "url": "https://yadi.sk/i/pf5p29UHihwN-Q"
+        },
+        {
+          "number": "11",
+          "name": "Манайчев Вадим",
+          "points": 5,
+          "fg2": 2,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/DPQ88T3hHug-cg"
+        },
+        {
+          "number": "12",
+          "name": "Ульмаскулов Тамерлан",
+          "points": 16,
+          "fg2": 0,
+          "fg2a": 6,
+          "fg3": 5,
+          "fg3a": 5,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/k8vfKKq5vW8_MQ"
+        },
+        {
+          "number": "17",
+          "name": "Хохлов Никита",
+          "points": 3,
+          "fg2": 1,
+          "fg2a": 6,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/58nlBQyUormtJQ"
+        },
+        {
+          "number": "18",
+          "name": "Федотов Илья",
+          "points": 7,
+          "fg2": 2,
+          "fg2a": 2,
+          "fg3": 1,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/OqYYhnYJxfitig"
+        },
+        {
+          "number": "23",
+          "name": "Лаврухин Максим",
+          "points": 16,
+          "fg2": 8,
+          "fg2a": 8,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/tPSBmEm5vs1dSw"
+        },
+        {
+          "number": "24",
+          "name": "Ильяшенко Семён",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/6UKJzK2Wz8decQ"
+        },
+        {
+          "number": "44",
+          "name": "Шапошников Егор",
+          "points": 5,
+          "fg2": 2,
+          "fg2a": 5,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/fqSMRgM1ohrkYQ"
+        }
+      ]
+    }
+  ],
+  "division": "pretend"
+}

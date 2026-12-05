@@ -1,0 +1,266 @@
+{
+  "date": "2026-12-05",
+  "gameId": 1125883,
+  "title": "Уфабаскет – Уфаоргсинтез",
+  "teams": [
+    {
+      "name": "Уфабаскет",
+      "score": 70,
+      "players": [
+        {
+          "number": "2",
+          "name": "Сарваев Алмаз",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "3",
+          "name": "Нигматуллин Радмир",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "6",
+          "name": "Томилин Игнат",
+          "points": 10,
+          "fg2": 1,
+          "fg2a": 6,
+          "fg3": 2,
+          "fg3a": 6,
+          "ft": 2,
+          "fta": 3,
+          "url": "https://yadi.sk/i/uYg5oMflKqPU4Q"
+        },
+        {
+          "number": "7",
+          "name": "Гиззатуллин Филюс",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "8",
+          "name": "Бардаков Василий",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/VqgV2J_7SoSv-g"
+        },
+        {
+          "number": "10",
+          "name": "Кочнев Игорь",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 6,
+          "ft": 3,
+          "fta": 3
+        },
+        {
+          "number": "11",
+          "name": "Огнев Артем",
+          "points": 20,
+          "fg2": 2,
+          "fg2a": 8,
+          "fg3": 4,
+          "fg3a": 9,
+          "ft": 4,
+          "fta": 5,
+          "url": "https://yadi.sk/i/mwFa662K0Aa7Bg"
+        },
+        {
+          "number": "12",
+          "name": "Родионов Илья",
+          "points": 16,
+          "fg2": 3,
+          "fg2a": 7,
+          "fg3": 2,
+          "fg3a": 12,
+          "ft": 4,
+          "fta": 8,
+          "url": "https://yadi.sk/i/N2AG3Gvd-rKlyA"
+        },
+        {
+          "number": "15",
+          "name": "Голиков Никита",
+          "points": 9,
+          "fg2": 2,
+          "fg2a": 7,
+          "fg3": 1,
+          "fg3a": 4,
+          "ft": 2,
+          "fta": 2,
+          "url": "https://yadi.sk/i/eBpUa6y_xeBXOg"
+        },
+        {
+          "number": "16",
+          "name": "Скробот Дмитрий",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 5,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/qZECyfZA_k5RFQ"
+        },
+        {
+          "number": "19",
+          "name": "Тихонов Артур",
+          "points": 6,
+          "fg2": 1,
+          "fg2a": 5,
+          "fg3": 1,
+          "fg3a": 2,
+          "ft": 1,
+          "fta": 3,
+          "url": "https://yadi.sk/i/WjzjAUdLjMI4KQ"
+        },
+        {
+          "number": "0",
+          "name": "Аббазов Руслан",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        }
+      ]
+    },
+    {
+      "name": "Уфаоргсинтез",
+      "score": 78,
+      "players": [
+        {
+          "number": "3",
+          "name": "Галяутдинов Тимур",
+          "points": 12,
+          "fg2": 3,
+          "fg2a": 6,
+          "fg3": 2,
+          "fg3a": 6,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/UPkobMyw1_7RXA"
+        },
+        {
+          "number": "10",
+          "name": "Сайфуллин Инсаф",
+          "points": 17,
+          "fg2": 5,
+          "fg2a": 11,
+          "fg3": 2,
+          "fg3a": 5,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/rEQm61_lmj8RqQ"
+        },
+        {
+          "number": "11",
+          "name": "Слепеньков Тимофей",
+          "points": 21,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 5,
+          "fg3a": 10,
+          "ft": 6,
+          "fta": 6,
+          "url": "https://yadi.sk/i/q7fIa1tJ-9zkmw"
+        },
+        {
+          "number": "13",
+          "name": "Мухин Дмитрий",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 1,
+          "fg3a": 4,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/GOVmVagKgf31Ig"
+        },
+        {
+          "number": "15",
+          "name": "Гаврилов Денис",
+          "points": 5,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 1,
+          "fg3a": 6,
+          "ft": 2,
+          "fta": 3,
+          "url": "https://yadi.sk/i/ID4IIZB1QG5elA"
+        },
+        {
+          "number": "21",
+          "name": "Ишмухаметов Эмиль",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 1,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/UhUHDRmPeyhIgg"
+        },
+        {
+          "number": "23",
+          "name": "Закиров Тимур",
+          "points": 12,
+          "fg2": 3,
+          "fg2a": 11,
+          "fg3": 2,
+          "fg3a": 4,
+          "ft": 0,
+          "fta": 2,
+          "url": "https://yadi.sk/i/NLLOeboaW72YlQ"
+        },
+        {
+          "number": "34",
+          "name": "Байтимиров Радмил",
+          "points": 2,
+          "fg2": 0,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 2,
+          "fta": 4
+        },
+        {
+          "number": "50",
+          "name": "Абдрашитов Егор",
+          "points": 3,
+          "fg2": 1,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/N7sUMLnMUAMbDw"
+        }
+      ]
+    }
+  ],
+  "division": "pretend"
+}

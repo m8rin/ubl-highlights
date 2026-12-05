@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-05",
+  "gameId": 1125797,
+  "title": "Юрматы NEXT – Джентльмены",
+  "teams": [
+    {
+      "name": "Юрматы NEXT",
+      "score": 80,
+      "players": [
+        {
+          "number": "7",
+          "name": "Ермаков Артем",
+          "points": 21,
+          "fg2": 3,
+          "fg2a": 4,
+          "fg3": 5,
+          "fg3a": 5,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/58gqAxuowY_8VA"
+        },
+        {
+          "number": "9",
+          "name": "Гадельяров Айназ",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 3,
+          "fg3": 1,
+          "fg3a": 4,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/o0YWHdbuf6jnew"
+        },
+        {
+          "number": "11",
+          "name": "Бураншин Салават",
+          "points": 8,
+          "fg2": 1,
+          "fg2a": 2,
+          "fg3": 2,
+          "fg3a": 5,
+          "ft": 0,
+          "fta": 2,
+          "url": "https://yadi.sk/i/hbE0rPszK88afg"
+        },
+        {
+          "number": "13",
+          "name": "Халилов Тагир",
+          "points": 9,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 2,
+          "fg3a": 10,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/qXgKHSabyqNgBA"
+        },
+        {
+          "number": "17",
+          "name": "Янбаев Жасур",
+          "points": 6,
+          "fg2": 3,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/HuYD4lzQkUB30w"
+        },
+        {
+          "number": "26",
+          "name": "Селиверстов Савелий",
+          "points": 15,
+          "fg2": 4,
+          "fg2a": 4,
+          "fg3": 1,
+          "fg3a": 5,
+          "ft": 4,
+          "fta": 4,
+          "url": "https://yadi.sk/i/EBPdjpVYlAf5ig"
+        },
+        {
+          "number": "33",
+          "name": "Квашук Климент",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 1,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/DEH6Ua0oBempsg"
+        },
+        {
+          "number": "44",
+          "name": "Васильев Роман",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 1,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/_1qBflc6_feazQ"
+        },
+        {
+          "number": "66",
+          "name": "Бараев Тагир",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "67",
+          "name": "Салимов Рустам",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "71",
+          "name": "Еремин Кирилл",
+          "points": 6,
+          "fg2": 3,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/ef2j05vaEUazMA"
+        },
+        {
+          "number": "91",
+          "name": "Сайфуллин Ильсур",
+          "points": 6,
+          "fg2": 3,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/oQOs7s7uf1LmDQ"
+        }
+      ]
+    },
+    {
+      "name": "Джентльмены",
+      "score": 78,
+      "players": [
+        {
+          "number": "1",
+          "name": "Галяутдинов Идель",
+          "points": 18,
+          "fg2": 3,
+          "fg2a": 5,
+          "fg3": 4,
+          "fg3a": 10,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/iUSA8wsiFzPCyg"
+        },
+        {
+          "number": "3",
+          "name": "Гиндуллин Булат",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "6",
+          "name": "Шагапов Айнур",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/sZ2TOB3Buhiq3w"
+        },
+        {
+          "number": "7",
+          "name": "Галлямов Жан",
+          "points": 3,
+          "fg2": 1,
+          "fg2a": 6,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/M9FNSWd7Ks14iw"
+        },
+        {
+          "number": "8",
+          "name": "Шарабаров Вячеслав",
+          "points": 5,
+          "fg2": 2,
+          "fg2a": 7,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/XrZbdfz1l-n_cA"
+        },
+        {
+          "number": "13",
+          "name": "Макаров Максим",
+          "points": 16,
+          "fg2": 8,
+          "fg2a": 14,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 3,
+          "url": "https://yadi.sk/i/M5jOo5L5NjqwtQ"
+        },
+        {
+          "number": "47",
+          "name": "Ахмадуллин Булат",
+          "points": 16,
+          "fg2": 5,
+          "fg2a": 6,
+          "fg3": 2,
+          "fg3a": 4,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/7-164H7MA8pe7Q"
+        },
+        {
+          "number": "77",
+          "name": "Камалетдинов Венер",
+          "points": 16,
+          "fg2": 5,
+          "fg2a": 7,
+          "fg3": 2,
+          "fg3a": 4,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/SHP3gYQRNsNONw"
+        }
+      ]
+    }
+  ],
+  "division": "start"
+}

@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-05",
+  "gameId": 1125885,
+  "title": "Башнефть-Переработка – УКРТБ",
+  "teams": [
+    {
+      "name": "Башнефть-Переработка",
+      "score": 72,
+      "players": [
+        {
+          "number": "5",
+          "name": "Балдин Данила Андреевич",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "7",
+          "name": "Мякишев Владислав",
+          "points": 14,
+          "fg2": 4,
+          "fg2a": 13,
+          "fg3": 1,
+          "fg3a": 5,
+          "ft": 3,
+          "fta": 4,
+          "url": "https://yadi.sk/i/rRiFbLGKrfpaBQ"
+        },
+        {
+          "number": "8",
+          "name": "Фатхуллин Денис",
+          "points": 9,
+          "fg2": 3,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 3,
+          "fta": 5,
+          "url": "https://yadi.sk/i/AFKsKVjdl8OTeg"
+        },
+        {
+          "number": "9",
+          "name": "Сафаргалин Самат",
+          "points": 12,
+          "fg2": 3,
+          "fg2a": 5,
+          "fg3": 1,
+          "fg3a": 5,
+          "ft": 3,
+          "fta": 3,
+          "url": "https://yadi.sk/i/qntdXI_cAgoNpg"
+        },
+        {
+          "number": "10",
+          "name": "Антипин Михаил",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/E7uf3NaL0pN3cg"
+        },
+        {
+          "number": "15",
+          "name": "Арсланов Альберт",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 1,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/HQrNksDrqMjR0g"
+        },
+        {
+          "number": "29",
+          "name": "Кирсанов Константин",
+          "points": 5,
+          "fg2": 1,
+          "fg2a": 2,
+          "fg3": 1,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/7UHt39ZhzRTmvg"
+        },
+        {
+          "number": "88",
+          "name": "Яковлев Дмитрий",
+          "points": 25,
+          "fg2": 3,
+          "fg2a": 9,
+          "fg3": 5,
+          "fg3a": 8,
+          "ft": 4,
+          "fta": 7,
+          "url": "https://yadi.sk/i/xzfoB7saIQbI9A"
+        }
+      ]
+    },
+    {
+      "name": "УКРТБ",
+      "score": 76,
+      "players": [
+        {
+          "number": "1",
+          "name": "Горбатиков Елисей",
+          "points": 21,
+          "fg2": 5,
+          "fg2a": 10,
+          "fg3": 2,
+          "fg3a": 10,
+          "ft": 5,
+          "fta": 12,
+          "url": "https://yadi.sk/i/xFqWbyWxUJMIgg"
+        },
+        {
+          "number": "7",
+          "name": "Губачев Матвей",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "8",
+          "name": "Халимов Тимур",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 7,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 2,
+          "url": "https://yadi.sk/i/Qny1aRBIRCYv-w"
+        },
+        {
+          "number": "10",
+          "name": "Стром Владимир",
+          "points": 28,
+          "fg2": 14,
+          "fg2a": 25,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 1,
+          "url": "https://yadi.sk/i/TReltF_hAJ8IZQ"
+        },
+        {
+          "number": "11",
+          "name": "Волков Прохор",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "12",
+          "name": "Насыров Дамир",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 5,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/O2oYqWJRBw0xDw"
+        },
+        {
+          "number": "13",
+          "name": "Федоров Иван",
+          "points": 19,
+          "fg2": 6,
+          "fg2a": 13,
+          "fg3": 2,
+          "fg3a": 6,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/RrgOxuDBExpb4Q"
+        },
+        {
+          "number": "55",
+          "name": "Прикот Карен",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 4,
+          "url": "https://yadi.sk/i/A3xoaZzy89T03Q"
+        }
+      ]
+    }
+  ],
+  "division": "pretend"
+}

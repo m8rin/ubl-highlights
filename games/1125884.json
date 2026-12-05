@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-05",
+  "gameId": 1125884,
+  "title": "БГАУ – Транснефть-Урал",
+  "teams": [
+    {
+      "name": "БГАУ",
+      "score": 67,
+      "players": [
+        {
+          "number": "1",
+          "name": "Чарльз Мбоне",
+          "points": 2,
+          "fg2": 0,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 2,
+          "fta": 4
+        },
+        {
+          "number": "7",
+          "name": "Кагарманов Никита",
+          "points": 8,
+          "fg2": 0,
+          "fg2a": 5,
+          "fg3": 2,
+          "fg3a": 8,
+          "ft": 2,
+          "fta": 2,
+          "url": "https://yadi.sk/i/XongHjE2QmdLqw"
+        },
+        {
+          "number": "8",
+          "name": "Молоух Мефире Рамадан Омар",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 6,
+          "fg3": 0,
+          "fg3a": 5,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/fIX9v-V-tc_7vA"
+        },
+        {
+          "number": "13",
+          "name": "Талонгонг Лончи Тресор Самуель",
+          "points": 30,
+          "fg2": 9,
+          "fg2a": 17,
+          "fg3": 1,
+          "fg3a": 6,
+          "ft": 9,
+          "fta": 9,
+          "url": "https://yadi.sk/i/63RZw7PZubZeVA"
+        },
+        {
+          "number": "23",
+          "name": "Муллабаев Радель",
+          "points": 6,
+          "fg2": 2,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 2,
+          "fta": 2,
+          "url": "https://yadi.sk/i/-5leoXyCsf3EIg"
+        },
+        {
+          "number": "32",
+          "name": "Гумеров Тагир",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "77",
+          "name": "Ха Тиен Зунг",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/beYfOEQ9paigIw"
+        },
+        {
+          "number": "88",
+          "name": "Позолотин Михаил",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 5,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/MZVVa4SQVs2xmg"
+        },
+        {
+          "number": "91",
+          "name": "Кригер Кирилл",
+          "points": 9,
+          "fg2": 3,
+          "fg2a": 5,
+          "fg3": 1,
+          "fg3a": 4,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/r-vQhru3P7ebkQ"
+        },
+        {
+          "number": "99",
+          "name": "Воронин Артур",
+          "points": 4,
+          "fg2": 1,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 2,
+          "fta": 2,
+          "url": "https://yadi.sk/i/y0n4zlnHNKyIOA"
+        }
+      ]
+    },
+    {
+      "name": "Транснефть-Урал",
+      "score": 59,
+      "players": [
+        {
+          "number": "1",
+          "name": "Простов Иван",
+          "points": 22,
+          "fg2": 8,
+          "fg2a": 14,
+          "fg3": 2,
+          "fg3a": 8,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/Ms8YFvW7EzRgNA"
+        },
+        {
+          "number": "3",
+          "name": "Азнабаев Данис",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 5,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/NWfBh-bqwTloKw"
+        },
+        {
+          "number": "5",
+          "name": "Кутлиахметов Тимур",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 4,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "7",
+          "name": "Сагадатов Донат",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "8",
+          "name": "Рафиков Рузиль",
+          "points": 13,
+          "fg2": 2,
+          "fg2a": 4,
+          "fg3": 2,
+          "fg3a": 5,
+          "ft": 3,
+          "fta": 4,
+          "url": "https://yadi.sk/i/CTlJ8Yenbcp8lw"
+        },
+        {
+          "number": "10",
+          "name": "Воропаев Егор",
+          "points": 18,
+          "fg2": 3,
+          "fg2a": 6,
+          "fg3": 3,
+          "fg3a": 10,
+          "ft": 3,
+          "fta": 3,
+          "url": "https://yadi.sk/i/vlJ_8VEzJg8-vA"
+        },
+        {
+          "number": "21",
+          "name": "Лукманов Ринат",
+          "points": 2,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 2,
+          "fta": 2
+        }
+      ]
+    }
+  ],
+  "division": "pretend"
+}

@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-05",
+  "gameId": 1125887,
+  "title": "Витязь-УАПО – Динамо-М",
+  "teams": [
+    {
+      "name": "Витязь-УАПО",
+      "score": 57,
+      "players": [
+        {
+          "number": "4",
+          "name": "Салимов Павел",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "5",
+          "name": "Овчинников Егор",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 4,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "6",
+          "name": "Трушкин Андрей",
+          "points": 9,
+          "fg2": 4,
+          "fg2a": 7,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 1,
+          "fta": 4,
+          "url": "https://yadi.sk/i/ImZMbbCOJW1HqA"
+        },
+        {
+          "number": "15",
+          "name": "Галимов Азат",
+          "points": 19,
+          "fg2": 9,
+          "fg2a": 11,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/ni3WmXYJxMTgHw"
+        },
+        {
+          "number": "24",
+          "name": "Трубин Юрий",
+          "points": 8,
+          "fg2": 4,
+          "fg2a": 6,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/G6JJSIwQld1ptQ"
+        },
+        {
+          "number": "30",
+          "name": "Чернов Денис",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 1,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/kFsEZXd38Nh80Q"
+        },
+        {
+          "number": "44",
+          "name": "Иванов Дмитрий",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "65",
+          "name": "Ерков Арсений",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "71",
+          "name": "Рамазанов Денис",
+          "points": 5,
+          "fg2": 2,
+          "fg2a": 7,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/ZDGjnWF_zC16uw"
+        },
+        {
+          "number": "99",
+          "name": "Остапенко Даниил",
+          "points": 13,
+          "fg2": 4,
+          "fg2a": 10,
+          "fg3": 1,
+          "fg3a": 2,
+          "ft": 2,
+          "fta": 6,
+          "url": "https://yadi.sk/i/l3wHbo3q4F4SkA"
+        }
+      ]
+    },
+    {
+      "name": "Динамо-М",
+      "score": 75,
+      "players": [
+        {
+          "number": "1",
+          "name": "Павлов Глеб",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 5,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/fGjZfShXNNVu0A"
+        },
+        {
+          "number": "6",
+          "name": "Варнавский Константин",
+          "points": 6,
+          "fg2": 2,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 2,
+          "fta": 3,
+          "url": "https://yadi.sk/i/SbQNsscimyc5fA"
+        },
+        {
+          "number": "8",
+          "name": "Матвеев Максим",
+          "points": 15,
+          "fg2": 4,
+          "fg2a": 9,
+          "fg3": 1,
+          "fg3a": 6,
+          "ft": 4,
+          "fta": 4,
+          "url": "https://yadi.sk/i/CEEx9KM6obkjVg"
+        },
+        {
+          "number": "12",
+          "name": "Худайгулов Марат",
+          "points": 7,
+          "fg2": 2,
+          "fg2a": 6,
+          "fg3": 1,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 2,
+          "url": "https://yadi.sk/i/dluvF48f8-Ws6Q"
+        },
+        {
+          "number": "22",
+          "name": "Жаданов Максим",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/FI3fDPUIVfAhIA"
+        },
+        {
+          "number": "35",
+          "name": "Канахин Арсений",
+          "points": 23,
+          "fg2": 2,
+          "fg2a": 3,
+          "fg3": 6,
+          "fg3a": 12,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/vnorK-VJ0J-qTQ"
+        },
+        {
+          "number": "36",
+          "name": "Хадеев Матвей",
+          "points": 8,
+          "fg2": 2,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 4,
+          "ft": 4,
+          "fta": 4,
+          "url": "https://yadi.sk/i/pNgirL2aXJy0FQ"
+        },
+        {
+          "number": "41",
+          "name": "Фаизов Данияр",
+          "points": 6,
+          "fg2": 1,
+          "fg2a": 4,
+          "fg3": 1,
+          "fg3a": 4,
+          "ft": 1,
+          "fta": 1,
+          "url": "https://yadi.sk/i/gpXsqR3J9mXRBA"
+        },
+        {
+          "number": "47",
+          "name": "Хабибуллин Джамиль",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 1,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/5xDbcGq4SPRXFw"
+        },
+        {
+          "number": "98",
+          "name": "Кортышко Александр",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 3,
+          "fg3": 1,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/c9edANgzEo3n1A"
+        }
+      ]
+    }
+  ],
+  "division": "pretend"
+}

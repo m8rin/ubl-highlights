@@ -34,7 +34,10 @@ const gameTime = value => {
   const time = String(value ?? '').trim().replace('.', ':');
   return /^(?:[01]\d|2[0-3]):[0-5]\d$/.test(time) ? time : null;
 };
-const compareGames = (a, b) => b.date.localeCompare(a.date) || (a.time ?? '99:99').localeCompare(b.time ?? '99:99') || Number(a.gameId) - Number(b.gameId);
+const divisionRank = key => { const rank = Object.keys(DIVS).indexOf(key); return rank < 0 ? Object.keys(DIVS).length : rank; };
+const compareGames = (a, b) => b.date.localeCompare(a.date) || divisionRank(a.division) - divisionRank(b.division)
+  || String(a.division ?? '').localeCompare(String(b.division ?? ''), 'ru')
+  || (a.time ?? '99:99').localeCompare(b.time ?? '99:99') || Number(a.gameId) - Number(b.gameId);
 const shortDate = date => /^\d{4}-\d{2}-\d{2}$/.test(date) ? date.split('-').reverse().join('.') : 'Без даты';
 function matchDateTime({ date, time }) {
   const dateLabel = time ? `${shortDate(date)} ${time}` : shortDate(date);
@@ -228,7 +231,13 @@ function renderResults(box, index, divKey, hydrate = true) {
   if (!rows.length) { box.replaceChildren(h('p', { class: 'note' }, query ? 'Ничего не найдено.' : 'В этом дивизионе пока нет игр.')); return; }
   const days = new Map();
   for (const row of rows) days.set(row.game.date, [...days.get(row.game.date) ?? [], row]);
-  box.replaceChildren(...[...days].flatMap(([date, items]) => [h('h2', { class: 'day' }, dayTitle(date)), h('div', { class: 'games' }, ...items.map(({ game, found }) => gameCard(game, typeof found === 'string' ? found : '')))]));
+  box.replaceChildren(...[...days].flatMap(([date, items]) => {
+    const divisions = new Map();
+    for (const row of items) divisions.set(row.game.division, [...divisions.get(row.game.division) ?? [], row]);
+    return [h('h2', { class: 'day' }, dayTitle(date)), ...[...divisions].map(([division, games]) =>
+      h('div', { class: 'games division-games', 'aria-label': divOf(division).name },
+        ...games.map(({ game, found }) => gameCard(game, typeof found === 'string' ? found : ''))))];
+  }));
 }
 async function ensureAllGames() {
   await loadIndex();

@@ -43,6 +43,29 @@ test('даты идут от новых к старым, внутри дня —
   assert.deepEqual(rows.sort(compareGames).map(row => row.gameId), [3, 2, 5, 1, 4]);
 });
 
+test('внутри даты дивизионы идут Претенденты → Развитие → Старт, каждый начинается отдельным рядом', () => {
+  const api = app();
+  const index = [
+    game(1, { division: 'start', time: '09:00' }),
+    game(2, { division: 'pretend', time: '16:00' }),
+    game(3, { division: 'razvitie', time: '08:00' }),
+    game(4, { division: 'pretend', time: '10:00' }),
+    game(5, { division: 'pretend', time: null }),
+    game(6, { division: 'start', time: '07:00', date: '2026-11-30' }),
+    game(7, { division: '', time: '06:00' }),
+  ].map(row => api.normalize(row, row.gameId));
+  assert.deepEqual([...index].sort(api.compareGames).map(row => row.gameId), [6, 4, 2, 5, 3, 1, 7]);
+  const box = new Element('div');
+  api.state.date = '2026-11-29';
+  api.renderResults(box, index, 'all', false);
+  const groups = box.children.slice(1);
+  assert.deepEqual(groups.map(group => group.attrs['aria-label']), ['Претенденты', 'Развитие', 'Старт', 'Без дивизиона']);
+  assert.deepEqual(groups.map(group => group.children.map(card => card.attrs.href)), [['#/game/4', '#/game/2', '#/game/5'], ['#/game/3'], ['#/game/1'], ['#/game/7']]);
+  api.renderResults(box, index, 'pretend', false);
+  assert.equal(box.children.length, 2);
+  assert.equal(box.children[1].children.length, 3);
+});
+
 test('старые JSON и явно переданные метаданные остаются совместимыми', () => {
   const { normalize } = app();
   const old = normalize(game(), 1);

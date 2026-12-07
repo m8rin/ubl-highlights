@@ -61,6 +61,7 @@ main { width: 100%; max-width: 960px; margin: 0 auto; padding: 18px 16px 40px; f
 .day { margin: 22px 0 10px; font-size: 14px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); display: flex; align-items: center; gap: 12px; }
 .day::after { content: ""; flex: 1; height: 1px; background: var(--line); }
 .games { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 12px; align-items: start; }
+.division-games + .division-games { margin-top: 12px; }
 .card { position: relative; display: block; border-radius: var(--radius); background: var(--panel); border: 1px solid var(--line); overflow: hidden; transition: transform .2s, border-color .2s, box-shadow .2s; }
 .card-head, .hero-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 7px 12px; background: #001b3b; border-top: 3px solid var(--c); font-size: 14px; }
 .card-head > span { color: var(--c); font-weight: 500; letter-spacing: .03em; }

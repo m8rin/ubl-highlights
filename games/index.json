@@ -193,6 +193,22 @@
     ]
   },
   {
+    "gameId": 1125794,
+    "date": "2026-12-05",
+    "title": "RILI Basket – Ghetto Basket",
+    "division": "start",
+    "teams": [
+      {
+        "name": "RILI Basket",
+        "score": 80
+      },
+      {
+        "name": "Ghetto Basket",
+        "score": 78
+      }
+    ]
+  },
+  {
     "gameId": 1125848,
     "date": "2026-11-29",
     "title": "Бк Чемпион – Башнефть-Добыча",

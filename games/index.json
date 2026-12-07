@@ -96,6 +96,23 @@
     ]
   },
   {
+    "gameId": 1125886,
+    "date": "2026-12-05",
+    "title": "Киты – Avers Stones",
+    "division": "pretend",
+    "missing": 6,
+    "teams": [
+      {
+        "name": "Киты",
+        "score": 55
+      },
+      {
+        "name": "Avers Stones",
+        "score": 69
+      }
+    ]
+  },
+  {
     "gameId": 1125885,
     "date": "2026-12-05",
     "title": "Башнефть-Переработка – УКРТБ",

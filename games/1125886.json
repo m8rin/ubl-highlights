@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-05",
+  "gameId": 1125886,
+  "title": "Киты – Avers Stones",
+  "teams": [
+    {
+      "name": "Киты",
+      "score": 55,
+      "players": [
+        {
+          "number": "8",
+          "name": "Мальцев Александр",
+          "points": 21,
+          "fg2": 8,
+          "fg2a": 17,
+          "fg3": 1,
+          "fg3a": 9,
+          "ft": 2,
+          "fta": 7,
+          "missing": 2,
+          "url": "https://yadi.sk/i/E8rIzW20UHcWhw"
+        },
+        {
+          "number": "11",
+          "name": "Каримов Артур",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 5,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 1,
+          "url": "https://yadi.sk/i/omG1RttuFPYvTQ"
+        },
+        {
+          "number": "19",
+          "name": "Кучин Андрей",
+          "points": 1,
+          "fg2": 0,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 6,
+          "ft": 1,
+          "fta": 2
+        },
+        {
+          "number": "21",
+          "name": "Алексеенко Михаил",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 6,
+          "fg3": 1,
+          "fg3a": 7,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/B8zXImyWEznddw"
+        },
+        {
+          "number": "45",
+          "name": "Якупов Шамиль",
+          "points": 28,
+          "fg2": 10,
+          "fg2a": 14,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 8,
+          "fta": 13,
+          "url": "https://yadi.sk/i/sX1O1nODTJdjgg"
+        }
+      ]
+    },
+    {
+      "name": "Avers Stones",
+      "score": 69,
+      "players": [
+        {
+          "number": "6",
+          "name": "Косинцев Никита",
+          "points": 2,
+          "fg2": 0,
+          "fg2a": 5,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 2,
+          "fta": 2
+        },
+        {
+          "number": "7",
+          "name": "Новиков Николай",
+          "points": 4,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 1,
+          "fg3a": 5,
+          "ft": 1,
+          "fta": 1,
+          "missing": 1,
+          "url": "https://yadi.sk/i/Vv0HAtQlY1HLMw"
+        },
+        {
+          "number": "8",
+          "name": "Косульников Ярослав",
+          "points": 5,
+          "fg2": 1,
+          "fg2a": 2,
+          "fg3": 1,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/4sJuNEgienXoPg"
+        },
+        {
+          "number": "9",
+          "name": "Фокин Дмитрий",
+          "points": 9,
+          "fg2": 3,
+          "fg2a": 4,
+          "fg3": 1,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 2,
+          "url": "https://yadi.sk/i/NQNS5G5FGZA8mg"
+        },
+        {
+          "number": "10",
+          "name": "Ильяшенко Семён",
+          "points": 20,
+          "fg2": 1,
+          "fg2a": 2,
+          "fg3": 6,
+          "fg3a": 15,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/_CW3YK2BDIX-lA"
+        },
+        {
+          "number": "12",
+          "name": "Ульмаскулов Тамерлан",
+          "points": 7,
+          "fg2": 2,
+          "fg2a": 5,
+          "fg3": 1,
+          "fg3a": 7,
+          "ft": 0,
+          "fta": 0,
+          "missing": 1,
+          "url": "https://yadi.sk/i/F0cv_aMxf9tPJA"
+        },
+        {
+          "number": "17",
+          "name": "Хохлов Никита",
+          "points": 13,
+          "fg2": 6,
+          "fg2a": 8,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/T3Qh1p0Sxrbj6g"
+        },
+        {
+          "number": "18",
+          "name": "Федотов Илья",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 2
+        },
+        {
+          "number": "23",
+          "name": "Лаврухин Максим",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "missing": 1,
+          "url": "https://yadi.sk/i/M_WSKLVfTBsAHw"
+        },
+        {
+          "number": "24",
+          "name": "Имашев Айдар",
+          "points": 4,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 1,
+          "fg3a": 1,
+          "ft": 1,
+          "fta": 2,
+          "missing": 1,
+          "url": "https://yadi.sk/i/3dY6evcIAiP9ow"
+        },
+        {
+          "number": "0",
+          "name": "Яковлев Дмитрий",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 1,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/A0TQq3cxGF0DkQ"
+        }
+      ]
+    }
+  ],
+  "division": "pretend",
+  "missing": 6
+}

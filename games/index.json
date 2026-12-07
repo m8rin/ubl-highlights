@@ -16,6 +16,22 @@
     ]
   },
   {
+    "gameId": 1125851,
+    "date": "2026-12-06",
+    "title": "R2 oil – LEO",
+    "division": "razvitie",
+    "teams": [
+      {
+        "name": "R2 oil",
+        "score": 89
+      },
+      {
+        "name": "LEO",
+        "score": 44
+      }
+    ]
+  },
+  {
     "gameId": 1125849,
     "date": "2026-12-06",
     "title": "Юрматы – Феникс",

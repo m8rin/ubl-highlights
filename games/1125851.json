@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-06",
+  "gameId": 1125851,
+  "title": "R2 oil – LEO",
+  "teams": [
+    {
+      "name": "R2 oil",
+      "score": 89,
+      "players": [
+        {
+          "number": "2",
+          "name": "Мударисов Рамиль",
+          "points": 10,
+          "fg2": 2,
+          "fg2a": 3,
+          "fg3": 2,
+          "fg3a": 4,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/rc5lSJJjvFaaiw"
+        },
+        {
+          "number": "5",
+          "name": "Баранцев Арсений",
+          "points": 17,
+          "fg2": 7,
+          "fg2a": 10,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 3,
+          "fta": 4,
+          "url": "https://yadi.sk/i/qTKMEjXU-K5HBQ"
+        },
+        {
+          "number": "7",
+          "name": "Власов Егор",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "9",
+          "name": "Усенко Роман",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 2,
+          "url": "https://yadi.sk/i/0pRXoHC-mhlkbw"
+        },
+        {
+          "number": "10",
+          "name": "Баранцев Евгений",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/RpLy8gHgB6JWVA"
+        },
+        {
+          "number": "11",
+          "name": "Огальцов Максим",
+          "points": 12,
+          "fg2": 6,
+          "fg2a": 10,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/MoUUqzu383J3kg"
+        },
+        {
+          "number": "14",
+          "name": "Азаматов Ильсур",
+          "points": 8,
+          "fg2": 4,
+          "fg2a": 7,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/EWAkA71c_gE19A"
+        },
+        {
+          "number": "17",
+          "name": "Устюгов Степан",
+          "points": 22,
+          "fg2": 9,
+          "fg2a": 14,
+          "fg3": 1,
+          "fg3a": 1,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/FIJPKJD4FdYQXw"
+        },
+        {
+          "number": "20",
+          "name": "Кривошеев Михаил",
+          "points": 6,
+          "fg2": 3,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/7Tol3joV5UTFxg"
+        },
+        {
+          "number": "22",
+          "name": "Матвеев Дмитрий",
+          "points": 10,
+          "fg2": 5,
+          "fg2a": 12,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/s76R7fmz1bIwoQ"
+        }
+      ]
+    },
+    {
+      "name": "LEO",
+      "score": 44,
+      "players": [
+        {
+          "number": "2",
+          "name": "Яковлев Артем",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 9,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 2,
+          "url": "https://yadi.sk/i/BDiyFCHkTwi6xw"
+        },
+        {
+          "number": "6",
+          "name": "Комаров Денис",
+          "points": 9,
+          "fg2": 3,
+          "fg2a": 7,
+          "fg3": 1,
+          "fg3a": 5,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/LKptq2ZdhEy5lg"
+        },
+        {
+          "number": "7",
+          "name": "Кобызев Никита",
+          "points": 13,
+          "fg2": 5,
+          "fg2a": 9,
+          "fg3": 1,
+          "fg3a": 6,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/nExmpLb8HtJFpw"
+        },
+        {
+          "number": "11",
+          "name": "Туктаров Артур",
+          "points": 14,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 4,
+          "fg3a": 8,
+          "ft": 2,
+          "fta": 3,
+          "url": "https://yadi.sk/i/DVH2W1cszY-OiA"
+        },
+        {
+          "number": "13",
+          "name": "Соболев Антон",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/GAiBw6BjRUwnRw"
+        },
+        {
+          "number": "91",
+          "name": "Носорев Владислав",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 7,
+          "fg3": 0,
+          "fg3a": 4,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/fFHdq9lOqz6cIw"
+        },
+        {
+          "number": "95",
+          "name": "Андреев Даниил",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 10,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/D2PETcLMOeAkew"
+        }
+      ]
+    }
+  ],
+  "division": "razvitie"
+}

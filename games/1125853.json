@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-06",
+  "gameId": 1125853,
+  "title": "Башнефть-Добыча – Старички",
+  "teams": [
+    {
+      "name": "Башнефть-Добыча",
+      "score": 73,
+      "players": [
+        {
+          "number": "10",
+          "name": "Анисимов Владислав",
+          "points": 13,
+          "fg2": 2,
+          "fg2a": 5,
+          "fg3": 0,
+          "fg3a": 5,
+          "ft": 9,
+          "fta": 11,
+          "url": "https://yadi.sk/i/OW4ucSCBubwhtg"
+        },
+        {
+          "number": "11",
+          "name": "Марков Сергей",
+          "points": 2,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 2,
+          "fta": 2
+        },
+        {
+          "number": "12",
+          "name": "Авдюшкин Егор",
+          "points": 6,
+          "fg2": 2,
+          "fg2a": 6,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 2,
+          "fta": 2,
+          "url": "https://yadi.sk/i/33_n8AgmRXzOVA"
+        },
+        {
+          "number": "13",
+          "name": "Кудачкин Игорь",
+          "points": 17,
+          "fg2": 5,
+          "fg2a": 8,
+          "fg3": 2,
+          "fg3a": 9,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/wY4XEWXhzZJ4Kw"
+        },
+        {
+          "number": "20",
+          "name": "Сухорук Кирилл",
+          "points": 13,
+          "fg2": 5,
+          "fg2a": 6,
+          "fg3": 1,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/CqZ98e7A6XwFqg"
+        },
+        {
+          "number": "21",
+          "name": "Архипов Михаил",
+          "points": 8,
+          "fg2": 1,
+          "fg2a": 3,
+          "fg3": 2,
+          "fg3a": 6,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/ImedOk8HPr4P4w"
+        },
+        {
+          "number": "23",
+          "name": "Минибаев Равиль",
+          "points": 14,
+          "fg2": 2,
+          "fg2a": 2,
+          "fg3": 3,
+          "fg3a": 7,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/sLHBq-7KMTmA7Q"
+        }
+      ]
+    },
+    {
+      "name": "Старички",
+      "score": 57,
+      "players": [
+        {
+          "number": "5",
+          "name": "Спрудс Янис",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/5P-br-n1FfJfcg"
+        },
+        {
+          "number": "7",
+          "name": "Карпенко Тимофей",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "11",
+          "name": "Кулай Павел",
+          "points": 3,
+          "fg2": 1,
+          "fg2a": 7,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/4i9q49LI8intpw"
+        },
+        {
+          "number": "15",
+          "name": "Яровиков Антон",
+          "points": 14,
+          "fg2": 2,
+          "fg2a": 5,
+          "fg3": 2,
+          "fg3a": 10,
+          "ft": 4,
+          "fta": 6,
+          "url": "https://yadi.sk/i/HCD-doit0cPjxQ"
+        },
+        {
+          "number": "23",
+          "name": "Сурин Владислав",
+          "points": 22,
+          "fg2": 2,
+          "fg2a": 3,
+          "fg3": 6,
+          "fg3a": 22,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/qmELjOnLJszCyA"
+        },
+        {
+          "number": "26",
+          "name": "Давлетбаев Альфред",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/GMX7juatig4SFA"
+        },
+        {
+          "number": "42",
+          "name": "Овсиенко Андрей",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/mNdU70uAT0nf7Q"
+        },
+        {
+          "number": "52",
+          "name": "Камалетдинов Артур",
+          "points": 12,
+          "fg2": 3,
+          "fg2a": 5,
+          "fg3": 2,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/UbIEQMcTT2KDZQ"
+        }
+      ]
+    }
+  ],
+  "division": "razvitie"
+}

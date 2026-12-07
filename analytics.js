@@ -2,7 +2,7 @@
 /* ID счётчика задаётся в meta yandex-metrica-id. До настройки запросов к Метрике нет. */
 (() => {
   const id = Number(document.querySelector('meta[name="yandex-metrica-id"]')?.content);
-  const enabled = Number.isSafeInteger(id) && id > 0 && ['ublufa.ru', 'www.ublufa.ru', 'm8rin.github.io'].includes(location.hostname);
+  const enabled = Number.isSafeInteger(id) && id > 0 && ['highlights.ublufa.ru', 'ublufa.ru', 'www.ublufa.ru', 'm8rin.github.io'].includes(location.hostname);
   let previous;
   if (enabled) {
     window.ym = window.ym || function () { (window.ym.a = window.ym.a || []).push(arguments); };

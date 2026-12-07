@@ -1,0 +1,264 @@
+{
+  "date": "2026-12-06",
+  "gameId": 1125850,
+  "title": "M1GOS – Молодость",
+  "teams": [
+    {
+      "name": "M1GOS",
+      "score": 61,
+      "players": [
+        {
+          "number": "3",
+          "name": "Рагимов Низами",
+          "points": 10,
+          "fg2": 2,
+          "fg2a": 3,
+          "fg3": 2,
+          "fg3a": 4,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/84AiSW6ZVJBskQ"
+        },
+        {
+          "number": "5",
+          "name": "Голозубов Андрей",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "7",
+          "name": "Туктаров Вадим",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "8",
+          "name": "Акимов Станислав",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "10",
+          "name": "Сабиров Азамат",
+          "points": 16,
+          "fg2": 5,
+          "fg2a": 10,
+          "fg3": 2,
+          "fg3a": 7,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/i3smwnW5rvUMsw"
+        },
+        {
+          "number": "14",
+          "name": "Тюмбаров Егор",
+          "points": 5,
+          "fg2": 2,
+          "fg2a": 6,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 1,
+          "fta": 3,
+          "url": "https://yadi.sk/i/FnAi-m43f6A06g"
+        },
+        {
+          "number": "15",
+          "name": "Фоминых Егор",
+          "points": 4,
+          "fg2": 1,
+          "fg2a": 5,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 2,
+          "fta": 2,
+          "url": "https://yadi.sk/i/HAt8-fNeyaU3rw"
+        },
+        {
+          "number": "23",
+          "name": "Аскаров Марсель",
+          "points": 12,
+          "fg2": 6,
+          "fg2a": 12,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/LtsgHQ-w8HcIAw"
+        },
+        {
+          "number": "24",
+          "name": "Нухов Илья",
+          "points": 14,
+          "fg2": 4,
+          "fg2a": 10,
+          "fg3": 2,
+          "fg3a": 5,
+          "ft": 0,
+          "fta": 2,
+          "url": "https://yadi.sk/i/eUtizlL2mD0fIw"
+        }
+      ]
+    },
+    {
+      "name": "Молодость",
+      "score": 80,
+      "players": [
+        {
+          "number": "7",
+          "name": "Токарь Никита",
+          "points": 21,
+          "fg2": 6,
+          "fg2a": 9,
+          "fg3": 3,
+          "fg3a": 5,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/ePZ1RNpBb5w0oA"
+        },
+        {
+          "number": "9",
+          "name": "Ахметшин Артур",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "10",
+          "name": "Степанов Максим",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "11",
+          "name": "Хафизов Данил",
+          "points": 18,
+          "fg2": 1,
+          "fg2a": 6,
+          "fg3": 4,
+          "fg3a": 8,
+          "ft": 4,
+          "fta": 5,
+          "url": "https://yadi.sk/i/5zhMRM9LUDQWCQ"
+        },
+        {
+          "number": "12",
+          "name": "Манайчев Роман",
+          "points": 7,
+          "fg2": 2,
+          "fg2a": 2,
+          "fg3": 1,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/yKuKVtQiBcRnhg"
+        },
+        {
+          "number": "17",
+          "name": "Кондратенко Виктор",
+          "points": 1,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 1,
+          "fta": 2
+        },
+        {
+          "number": "21",
+          "name": "Севостьянов Вячеслав",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "37",
+          "name": "Мардимасов Александр",
+          "points": 6,
+          "fg2": 2,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 2,
+          "fta": 2,
+          "url": "https://yadi.sk/i/w1o8X-Ah6alDjQ"
+        },
+        {
+          "number": "52",
+          "name": "Петренко Игорь",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/aVsWf7KJf6oYKg"
+        },
+        {
+          "number": "55",
+          "name": "Гилев Валентин",
+          "points": 11,
+          "fg2": 5,
+          "fg2a": 8,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 1,
+          "fta": 1,
+          "url": "https://yadi.sk/i/zQcIQDy86UaV5Q"
+        },
+        {
+          "number": "66",
+          "name": "Динисов Роберт",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "77",
+          "name": "Гафуров Самир",
+          "points": 14,
+          "fg2": 1,
+          "fg2a": 4,
+          "fg3": 4,
+          "fg3a": 7,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/pvOR81dKsLUBXQ"
+        }
+      ]
+    }
+  ],
+  "division": "razvitie"
+}

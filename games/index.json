@@ -48,6 +48,22 @@
     ]
   },
   {
+    "gameId": 1125850,
+    "date": "2026-12-06",
+    "title": "M1GOS – Молодость",
+    "division": "razvitie",
+    "teams": [
+      {
+        "name": "M1GOS",
+        "score": 61
+      },
+      {
+        "name": "Молодость",
+        "score": 80
+      }
+    ]
+  },
+  {
     "gameId": 1125849,
     "date": "2026-12-06",
     "title": "Юрматы – Феникс",

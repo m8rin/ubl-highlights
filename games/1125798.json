@@ -1,0 +1,272 @@
+{
+  "date": "2026-12-05",
+  "gameId": 1125798,
+  "title": "БК \"Чемпион-юниор\" – УФСИН по РБ",
+  "teams": [
+    {
+      "name": "БК \"Чемпион-юниор\"",
+      "score": 65,
+      "players": [
+        {
+          "number": "1",
+          "name": "Соколов Михаил",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "2",
+          "name": "Багауов Идэль",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "3",
+          "name": "Репьевский Иван",
+          "points": 6,
+          "fg2": 3,
+          "fg2a": 9,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "missing": 1,
+          "url": "https://yadi.sk/i/tsaFtKQwazsq6g"
+        },
+        {
+          "number": "4",
+          "name": "Латыпов Салих",
+          "points": 14,
+          "fg2": 6,
+          "fg2a": 9,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 2,
+          "fta": 6,
+          "url": "https://yadi.sk/i/UkKyknCq3lMiww"
+        },
+        {
+          "number": "6",
+          "name": "Максютов Шамиль",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "13",
+          "name": "Юсупов Джалиль",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "14",
+          "name": "Тагиров Эрик",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 7,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/vON8ZIZyvgp-MQ"
+        },
+        {
+          "number": "17",
+          "name": "Кальметьев Рустам",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/nqcQ6OW1YIFG8g"
+        },
+        {
+          "number": "21",
+          "name": "Патрино Артем",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/2vUv2vWSfi80rA"
+        },
+        {
+          "number": "30",
+          "name": "Казаков Федор",
+          "points": 22,
+          "fg2": 5,
+          "fg2a": 6,
+          "fg3": 4,
+          "fg3a": 8,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/oegakB4R62kLqw"
+        },
+        {
+          "number": "67",
+          "name": "Мартьянов Станислав",
+          "points": 11,
+          "fg2": 1,
+          "fg2a": 2,
+          "fg3": 3,
+          "fg3a": 6,
+          "ft": 0,
+          "fta": 0,
+          "missing": 2,
+          "url": "https://yadi.sk/i/YwtH_4RbvhaDGQ"
+        },
+        {
+          "number": "86",
+          "name": "Янышев Кирилл",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0
+        }
+      ]
+    },
+    {
+      "name": "УФСИН по РБ",
+      "score": 55,
+      "players": [
+        {
+          "number": "1",
+          "name": "Шарафутдинов Альфир",
+          "points": 17,
+          "fg2": 4,
+          "fg2a": 7,
+          "fg3": 3,
+          "fg3a": 6,
+          "ft": 0,
+          "fta": 0,
+          "missing": 1,
+          "url": "https://yadi.sk/i/sKt0qyJllMXrbQ"
+        },
+        {
+          "number": "3",
+          "name": "Салихов Денис",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "5",
+          "name": "Четвертнев Егор",
+          "points": 7,
+          "fg2": 3,
+          "fg2a": 10,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/O8CgUj2l45465g"
+        },
+        {
+          "number": "6",
+          "name": "Костицин Алексей",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 8,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/Z7RSwNOA624AEw"
+        },
+        {
+          "number": "7",
+          "name": "Лобов Георгий",
+          "points": 6,
+          "fg2": 3,
+          "fg2a": 5,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/Pck4eT74I0ui5Q"
+        },
+        {
+          "number": "9",
+          "name": "Бебенин Алексей",
+          "points": 4,
+          "fg2": 1,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 4,
+          "ft": 2,
+          "fta": 6,
+          "url": "https://yadi.sk/i/0mwbjNdlz_Vh7A"
+        },
+        {
+          "number": "11",
+          "name": "Пашин Алексей",
+          "points": 7,
+          "fg2": 2,
+          "fg2a": 5,
+          "fg3": 1,
+          "fg3a": 4,
+          "ft": 0,
+          "fta": 0,
+          "missing": 1,
+          "url": "https://yadi.sk/i/oUjFPX-abdjMhg"
+        },
+        {
+          "number": "12",
+          "name": "Батыршин Рамиль",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 1,
+          "url": "https://yadi.sk/i/XfSFKf5NN3Hyow"
+        },
+        {
+          "number": "14",
+          "name": "Батталов Радмир",
+          "points": 10,
+          "fg2": 2,
+          "fg2a": 5,
+          "fg3": 2,
+          "fg3a": 5,
+          "ft": 0,
+          "fta": 0,
+          "missing": 1,
+          "url": "https://yadi.sk/i/sd6RvVM4s2HVtQ"
+        }
+      ]
+    }
+  ],
+  "division": "start",
+  "missing": 6
+}

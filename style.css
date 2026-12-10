@@ -201,3 +201,17 @@ td small.miss { display: flex; align-items: center; gap: 4px; margin-top: 2px; c
   .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .profile-hero h1 .team-logo { flex-basis: 36px; width: 36px; height: 36px; }
 }
+
+.player-card-button{border:1px solid var(--line);border-radius:8px;padding:8px 12px;background:#ffffff0d;color:var(--text);font-size:15px;white-space:nowrap;min-height:40px}
+.player-card-button:hover:enabled{background:#ffffff1a;border-color:var(--muted)}
+.player-card-dialog{width:min(620px,calc(100vw - 24px));max-height:92vh;padding:20px;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--text);overflow-y:auto}
+.player-card-dialog::backdrop{background:#000b}
+.player-card-dialog-top{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:8px}
+.player-card-dialog-top h2{font-family:var(--heading);font-size:22px;line-height:1.35}
+.player-card-close{border:0;background:transparent;color:var(--text);font-size:30px;line-height:1;min-width:40px;min-height:40px}
+.player-card-detail,.player-card-status{font-size:16px;color:var(--muted);margin:10px 0}
+.player-card-image{display:block;width:100%;height:auto;border-radius:8px;margin-top:12px}
+.player-card-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
+.player-card-download,.player-card-retry{border:1px solid var(--line);border-radius:8px;background:#ffffff13;color:var(--text);padding:10px 16px;font-weight:600;min-height:44px}
+.player-card-dialog [hidden]{display:none}
+@media(max-width:480px){.player-card-dialog{padding:14px}.player-card-dialog-top h2{font-size:19px}}

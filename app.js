@@ -496,17 +496,24 @@ function videoLink(entry) {
     on: { click: () => window.hlAnalytics?.video(game, team, player), auxclick: event => { if (event.button === 1) window.hlAnalytics?.video(game, team, player); } } }, '▶ Смотреть')
     : h('span', { class: 'dim' }, 'Нет видео');
 }
+function playerCardButton(entry) {
+  const available = window.ublPlayerCards?.available;
+  return h('button', { type: 'button', class: 'player-card-button', disabled: available === false,
+    title: available === false ? 'Создание карточек временно недоступно' : 'Создать карточку игрока за этот матч',
+    'aria-label': `Карточка: ${entry.player.name}, ${shortDate(entry.game.date)}`,
+    on: { click: () => window.ublPlayerCards?.open(entry) } }, 'Карточка');
+}
 function historyTable(entries, total, percentages) {
-  const headers = ['Матч / команда', 'Очки', '2-очк.', '3-очк.', 'С игры', 'Штр.', 'Хайлайты'];
+  const headers = ['Матч / команда', 'Очки', '2-очк.', '3-очк.', 'С игры', 'Штр.', 'Хайлайты', 'Карточка игрока'];
   return h('div', { class: 'scroll' }, h('table', { class: 'profile-history' },
     h('thead', {}, h('tr', {}, ...headers.map((label, index) => h('th', { scope: 'col', class: index === 0 ? 'l' : '' }, label)))),
     h('tbody', {}, ...entries.map(entry => h('tr', {},
       h('td', { class: 'l match-cell' }, h('a', { class: 'profile-link', href: `#/game/${encodeURIComponent(entry.game.gameId)}` }, shortDate(entry.game.date), ' · ', entry.opponent?.name || 'Матч'),
         h('div', { class: 'history-team' }, profileLink('team', entry.team.name), ` · №${entry.player.number || '—'}`)),
       ...cells(entry.player).map(([content, cls]) => h('td', { class: cls }, content)),
-      h('td', {}, videoLink(entry), entry.player.missing > 0 || entry.game.missing > 0 ? h('small', { class: 'miss' }, warnIcon(), 'Часть хайлайтов отсутствует или нарезана неточно') : null)))),
-    h('tfoot', {}, h('tr', {}, h('td', { class: 'l', scope: 'row' }, 'Итого'), ...cells(total).map(([content, cls]) => h('td', { class: cls }, content)), h('td')),
-      h('tr', {}, h('td', { class: 'l' }, 'Попадания, %'), h('td', {}, '—'), ...percentages.map(value => h('td', {}, value === null ? '—' : `${formatStat(value)}%`)), h('td')))));
+      h('td', {}, videoLink(entry), entry.player.missing > 0 || entry.game.missing > 0 ? h('small', { class: 'miss' }, warnIcon(), 'Часть хайлайтов отсутствует или нарезана неточно') : null), h('td', {}, playerCardButton(entry))))),
+    h('tfoot', {}, h('tr', {}, h('td', { class: 'l', scope: 'row' }, 'Итого'), ...cells(total).map(([content, cls]) => h('td', { class: cls }, content)), h('td'), h('td')),
+      h('tr', {}, h('td', { class: 'l' }, 'Попадания, %'), h('td', {}, '—'), ...percentages.map(value => h('td', {}, value === null ? '—' : `${formatStat(value)}%`)), h('td'), h('td')))));
 }
 
 function renderPlayer(profile) {

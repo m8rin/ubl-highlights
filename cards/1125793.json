@@ -1,0 +1,533 @@
+{
+  "version": 1,
+  "gameId": 1125793,
+  "date": "2026-11-28",
+  "time": "10:00",
+  "division": "start",
+  "teams": [
+    {
+      "teamId": 38023,
+      "name": "Джентльмены",
+      "score": 87,
+      "logo": "assets/cards/teams/38023.png",
+      "players": [
+        {
+          "personId": 395851,
+          "number": "13",
+          "firstName": "Максим",
+          "lastName": "Макаров",
+          "photo": "assets/cards/people/395851-38023.jpg",
+          "metrics": [
+            {
+              "label": "ОЧКИ",
+              "value": 7
+            },
+            {
+              "label": "ПОДБОРЫ",
+              "value": 6
+            },
+            {
+              "label": "ПЕРЕДАЧИ",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "personId": 434314,
+          "number": "47",
+          "firstName": "Булат",
+          "lastName": "Ахмадуллин",
+          "photo": "assets/cards/people/434314-38023.jpg",
+          "metrics": [
+            {
+              "label": "ОЧКИ",
+              "value": 5
+            },
+            {
+              "label": "ПОДБОРЫ",
+              "value": 5
+            },
+            {
+              "label": "ПЕРЕДАЧИ",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "personId": 365532,
+          "number": "1",
+          "firstName": "Идель",
+          "lastName": "Галяутдинов",
+          "photo": "assets/cards/people/365532-38023.jpg",
+          "metrics": [
+            {
+              "label": "ОЧКИ",
+              "value": 3
+            },
+            {
+              "label": "ПОДБОРЫ",
+              "value": 2
+            },
+            {
+              "label": "ПЕРЕДАЧИ",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "personId": 499000,
+          "number": "77",
+          "firstName": "Венер",
+          "lastName": "Камалетдинов",
+          "photo": "assets/cards/people/499000-38023.jpg",
+          "metrics": [
+            {
+              "label": "ОЧКИ",
+              "value": 9
+            },
+            {
+              "label": "ПОДБОРЫ",
+              "value": 5
+            },
+            {
+              "label": "ПЕРЕДАЧИ",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "personId": 37440,
+          "number": "91",
+          "firstName": "Андрей",
+          "lastName": "Недоспасов",
+          "photo": "assets/cards/people/37440-38023.jpg",
+          "metrics": [
+            {
+              "label": "ОЧКИ",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "personId": 434320,
+          "number": "29",
+          "firstName": "Ринат",
+          "lastName": "Насибуллин",
+          "photo": "assets/cards/people/434320-38023.jpg",
+          "metrics": [
+            {
+              "label": "ОЧКИ",
+              "value": 20
+            },
+            {
+              "label": "ПОДБОРЫ",
+              "value": 4
+            },
+            {
+              "label": "ПЕРЕДАЧИ",
+              "value": 4
+            },
+            {
+              "label": "ПЕРЕХВАТЫ",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "personId": 502398,
+          "number": "7",
+          "firstName": "Жан",
+          "lastName": "Галлямов",
+          "photo": "assets/cards/people/502398-38023.jpg",
+          "metrics": [
+            {
+              "label": "ПОДБОРЫ",
+              "value": 1
+            },
+            {
+              "label": "ПЕРЕДАЧИ",
+              "value": 2
+            },
+            {
+              "label": "ПЕРЕХВАТЫ",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "personId": 246108,
+          "number": "14",
+          "firstName": "Вадим",
+          "lastName": "Хрычев",
+          "photo": "assets/cards/people/246108-38023.jpg",
+          "metrics": [
+            {
+              "label": "ОЧКИ",
+              "value": 3
+            },
+            {
+              "label": "ПОДБОРЫ",
+              "value": 5
+            },
+            {
+              "label": "ПЕРЕДАЧИ",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "personId": 326017,
+          "number": "69",
+          "firstName": "Алмаз",
+          "lastName": "Еникеев",
+          "photo": "assets/cards/people/326017-38023.jpg",
+          "metrics": [
+            {
+              "label": "ОЧКИ",
+              "value": 14
+            },
+            {
+              "label": "ПОДБОРЫ",
+              "value": 20
+            },
+            {
+              "label": "ПЕРЕДАЧИ",
+              "value": 4
+            },
+            {
+              "label": "ПЕРЕХВАТЫ",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "personId": 501504,
+          "number": "23",
+          "firstName": "Кирилл",
+          "lastName": "Щекатуров",
+          "photo": "assets/cards/people/501504-38023.jpg",
+          "metrics": [
+            {
+              "label": "ОЧКИ",
+              "value": 4
+            },
+            {
+              "label": "ПОДБОРЫ",
+              "value": 1
+            },
+            {
+              "label": "ПЕРЕДАЧИ",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "personId": 313956,
+          "number": "6",
+          "firstName": "Айнур",
+          "lastName": "Шагапов",
+          "photo": "assets/cards/people/313956-38023.jpg",
+          "metrics": [
+            {
+              "label": "ОЧКИ",
+              "value": 9
+            },
+            {
+              "label": "ПОДБОРЫ",
+              "value": 6
+            },
+            {
+              "label": "ПЕРЕДАЧИ",
+              "value": 2
+            },
+            {
+              "label": "ПЕРЕХВАТЫ",
+              "value": 4
+            }
+          ]
+        },
+        {
+          "personId": 173120,
+          "number": "8",
+          "firstName": "Вячеслав",
+          "lastName": "Шарабаров",
+          "photo": "assets/cards/people/173120-38023.jpg",
+          "metrics": [
+            {
+              "label": "ОЧКИ",
+              "value": 10
+            },
+            {
+              "label": "ПОДБОРЫ",
+              "value": 6
+            },
+            {
+              "label": "ПЕРЕДАЧИ",
+              "value": 1
+            },
+            {
+              "label": "БЛОКШОТЫ",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "teamId": 80341,
+      "name": "БК \"Чемпион-юниор\"",
+      "score": 52,
+      "logo": "assets/cards/teams/80341.png",
+      "players": [
+        {
+          "personId": 541854,
+          "number": "21",
+          "firstName": "Артем",
+          "lastName": "Патрино",
+          "photo": "assets/cards/people/541854-80341.jpg",
+          "metrics": [
+            {
+              "label": "ОЧКИ",
+              "value": 3
+            },
+            {
+              "label": "ПОДБОРЫ",
+              "value": 1
+            },
+            {
+              "label": "ПЕРЕДАЧИ",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "personId": 587537,
+          "number": "44",
+          "firstName": "Даниил",
+          "lastName": "Иванов",
+          "photo": "assets/cards/people/587537-80341.jpg",
+          "metrics": [
+            {
+              "label": "ОЧКИ",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "personId": 587504,
+          "number": "6",
+          "firstName": "Шамиль",
+          "lastName": "Максютов",
+          "photo": "assets/cards/people/587504-80341.jpg",
+          "metrics": [
+            {
+              "label": "ОЧКИ",
+              "value": 2
+            },
+            {
+              "label": "ПОДБОРЫ",
+              "value": 1
+            },
+            {
+              "label": "ПЕРЕДАЧИ",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "personId": 587535,
+          "number": "86",
+          "firstName": "Кирилл",
+          "lastName": "Янышев",
+          "photo": "assets/cards/people/587535-80341.jpg",
+          "metrics": [
+            {
+              "label": "ОЧКИ",
+              "value": 3
+            },
+            {
+              "label": "ПОДБОРЫ",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "personId": 587526,
+          "number": "66",
+          "firstName": "Глеб",
+          "lastName": "Володин",
+          "photo": "assets/cards/people/587526-80341.jpg",
+          "metrics": [
+            {
+              "label": "ОЧКИ",
+              "value": 6
+            },
+            {
+              "label": "ПЕРЕДАЧИ",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "personId": 587532,
+          "number": "17",
+          "firstName": "Станислав",
+          "lastName": "Гагин",
+          "photo": "assets/cards/people/587532-80341.jpg",
+          "metrics": [
+            {
+              "label": "ОЧКИ",
+              "value": 2
+            },
+            {
+              "label": "ПОДБОРЫ",
+              "value": 3
+            },
+            {
+              "label": "ПЕРЕХВАТЫ",
+              "value": 1
+            },
+            {
+              "label": "БЛОКШОТЫ",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "personId": 587533,
+          "number": "4",
+          "firstName": "Джалиль",
+          "lastName": "Юсупов",
+          "photo": "assets/cards/people/587533-80341.jpg",
+          "metrics": [
+            {
+              "label": "ПОДБОРЫ",
+              "value": 1
+            },
+            {
+              "label": "ПЕРЕДАЧИ",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "personId": 592048,
+          "number": "25",
+          "firstName": "Идэль",
+          "lastName": "Багауов",
+          "photo": "assets/cards/people/592048-80341.jpg",
+          "metrics": [
+            {
+              "label": "ОЧКИ",
+              "value": 6
+            },
+            {
+              "label": "ПОДБОРЫ",
+              "value": 2
+            },
+            {
+              "label": "ПЕРЕДАЧИ",
+              "value": 4
+            }
+          ]
+        },
+        {
+          "personId": 334342,
+          "number": "30",
+          "firstName": "Федор",
+          "lastName": "Казаков",
+          "photo": "assets/cards/people/334342-80341.jpg",
+          "metrics": [
+            {
+              "label": "ОЧКИ",
+              "value": 6
+            },
+            {
+              "label": "ПОДБОРЫ",
+              "value": 3
+            },
+            {
+              "label": "ПЕРЕХВАТЫ",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "personId": 388385,
+          "number": "1",
+          "firstName": "Рамзан",
+          "lastName": "Хабибуллин",
+          "photo": "assets/cards/people/388385-80341.jpg",
+          "metrics": [
+            {
+              "label": "ОЧКИ",
+              "value": 3
+            },
+            {
+              "label": "ПОДБОРЫ",
+              "value": 1
+            },
+            {
+              "label": "ПЕРЕДАЧИ",
+              "value": 2
+            },
+            {
+              "label": "ПЕРЕХВАТЫ",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "personId": 497009,
+          "number": "67",
+          "firstName": "Родион",
+          "lastName": "Рахимкулов",
+          "photo": "assets/cards/people/497009-80341.jpg",
+          "metrics": [
+            {
+              "label": "ОЧКИ",
+              "value": 2
+            },
+            {
+              "label": "ПОДБОРЫ",
+              "value": 4
+            },
+            {
+              "label": "ПЕРЕДАЧИ",
+              "value": 2
+            },
+            {
+              "label": "ПЕРЕХВАТЫ",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "personId": 497000,
+          "number": "13",
+          "firstName": "Арслан",
+          "lastName": "Николаев",
+          "photo": "assets/cards/people/497000-80341.jpg",
+          "metrics": [
+            {
+              "label": "ОЧКИ",
+              "value": 17
+            },
+            {
+              "label": "ПОДБОРЫ",
+              "value": 5
+            },
+            {
+              "label": "ПЕРЕДАЧИ",
+              "value": 1
+            },
+            {
+              "label": "ПЕРЕХВАТЫ",
+              "value": 3
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

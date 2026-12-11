@@ -23,7 +23,7 @@ h1, h2, h3, p { margin: 0; }
 
 .top { position: sticky; top: 0; z-index: 5; padding: 12px max(16px, env(safe-area-inset-left)); background: #00244df2; backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
 .brand { display: flex; align-items: center; gap: 12px; max-width: 928px; margin: auto; font-family: var(--heading); font-size: 20px; letter-spacing: .04em; text-transform: uppercase; }
-.brand img { height: 40px; width: auto; }
+.brand img { height: 40px; width: 74px; object-fit: contain; flex-shrink: 0; filter: brightness(0) invert(1); }
 .brand b { color: var(--text); font-weight: 400; }
 main { width: 100%; max-width: 960px; margin: 0 auto; padding: 18px 16px 40px; flex: 1; }
 .view { animation: rise .35s ease both; }
@@ -137,7 +137,7 @@ td small.miss { display: flex; align-items: center; gap: 4px; margin-top: 2px; c
 
 /* Состояния */
 .state { margin: 40px auto; max-width: 420px; text-align: center; color: var(--muted); }
-.state img { width: 96px; height: auto; opacity: .9; margin-bottom: 12px; }
+.state img { width: 120px; height: auto; opacity: .9; margin-bottom: 12px; filter: brightness(0) invert(1); }
 .state h2 { color: var(--text); font-size: 22px; margin-bottom: 6px; }
 .state button { margin-top: 14px; padding: 10px 18px; font: inherit; font-size: 15px; color: var(--bg); background: var(--text); border: 0; border-radius: 8px; cursor: pointer; }
 .note { padding: 16px; text-align: center; color: var(--muted); }

@@ -170,7 +170,7 @@ function dayTitle(date) {
 const view = (...kids) => { app.replaceChildren(h('div', { class: 'view' }, ...kids)); };
 
 function stateBox(title, text, button) {
-  return h('div', { class: 'state' }, h('img', { src: 'logo.png', alt: '', width: 96, height: 104 }), h('h2', {}, title), h('p', {}, text), button);
+  return h('div', { class: 'state' }, h('img', { src: 'assets/cards/ubl-mark.svg', alt: 'УБЛ', width: 120, height: 66 }), h('h2', {}, title), h('p', {}, text), button);
 }
 const skeleton = rows => h('div', { class: 'games' }, ...Array.from({ length: rows }, () => h('div', { class: 'skel' })));
 function failure(error) {

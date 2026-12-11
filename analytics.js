@@ -27,6 +27,14 @@
       previous = url;
       if (game) send('reachGoal', 'game_open', { match_name: matchName(game) });
     },
+    card(game, team, player) {
+      send('reachGoal', 'player_card_open', {
+        card_player: player.name,
+        card_match: matchName(game),
+        card_team: team.name,
+        card_number: String(player.number || '—'),
+      });
+    },
     video(game, team, player) {
       send('reachGoal', 'video_open', { video_name: `${matchName(game)} · ${team.name} · №${player.number || '—'} ${player.name}` });
     },

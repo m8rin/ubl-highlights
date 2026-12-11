@@ -501,7 +501,10 @@ function playerCardButton(entry) {
   return h('button', { type: 'button', class: 'player-card-button', disabled: available === false,
     title: available === false ? 'Создание карточек временно недоступно' : 'Создать карточку игрока за этот матч',
     'aria-label': `Карточка: ${entry.player.name}, ${shortDate(entry.game.date)}`,
-    on: { click: () => window.ublPlayerCards?.open(entry) } }, 'Карточка');
+    on: { click: () => {
+      window.hlAnalytics?.card?.(entry.game, entry.team, entry.player);
+      window.ublPlayerCards?.open(entry);
+    } } }, 'Карточка');
 }
 function historyTable(entries, total, percentages) {
   const headers = ['Матч / команда', 'Очки', '2-очк.', '3-очк.', 'С игры', 'Штр.', 'Хайлайты', 'Карточка игрока'];

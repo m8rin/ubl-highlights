@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "gameId": 1125800,
+  "date": "2026-12-12",
+  "time": "11:30",
+  "division": "start",
+  "stats": {
+    "teams": [
+      {
+        "name": "Ghetto Basket",
+        "score": 85,
+        "logo": "assets/cards/match/d47d0c189e2fb37b41de9bb9661ace4fb20d6270af7079f0ce01f9ffe92c2ed1.png"
+      },
+      {
+        "name": "Double shot",
+        "score": 92,
+        "logo": "assets/cards/match/56ed9c994429ba3c161150eeb80f32ae408c5088d7eb711251d6a0d3be5880a2.png"
+      }
+    ],
+    "periods": [
+      "19:26",
+      "23:37",
+      "19:12",
+      "24:17"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "45%",
+          "53%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "37%",
+          "28%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "50%",
+          "56%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "56",
+          "52"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "9",
+          "16"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Брындин",
+            "firstName": "Роман",
+            "value": "41",
+            "photo": "assets/cards/match/dff9c845da62917d1aca4185be7d2635ed7ced5ee5e04eb5277c7f0b27a5ae49.jpg"
+          },
+          {
+            "lastName": "Файзуллин",
+            "firstName": "Равиль",
+            "value": "28",
+            "photo": "assets/cards/match/1379ae683554a12fb9e38d0fe678c211c979b1525818f6e0ea2e4e2634e95870.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Назмутдинов",
+            "firstName": "Эмиль",
+            "value": "11",
+            "photo": "assets/cards/match/fdae86b618a0cfa9758cc765b1fcc90f8cf9c9f2b69b45f9d42704d6d48fe5b0.jpg"
+          },
+          {
+            "lastName": "Юсупов",
+            "firstName": "Данил",
+            "value": "14",
+            "photo": "assets/cards/match/d1d3d88f25654111adf59389d31248c36be355b3604252b0da1f27b1f52edbb6.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Ахметханов",
+            "firstName": "Ильмир",
+            "value": "4",
+            "photo": "assets/cards/match/88301eead34c3199317470317119a0d43b09daca4e393f1882ff8c9f12f22ed6.jpg"
+          },
+          {
+            "lastName": "Мясников",
+            "firstName": "Макар",
+            "value": "4",
+            "photo": "assets/cards/match/f0fc846f7b9c52a9b67a524d1414cc92c3af1a9c50b38c28a79542e6e79ed222.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "gameId": 1125789,
+  "date": "2026-11-28",
+  "time": "14:30",
+  "division": "start",
+  "stats": {
+    "teams": [
+      {
+        "name": "Арслан - БГПУ",
+        "score": 66,
+        "logo": "assets/cards/match/7a9900c375abedc7ea09d0e000c3aebb480378916376ad3017e301f88db7b380.png"
+      },
+      {
+        "name": "RILI Basket",
+        "score": 73,
+        "logo": "assets/cards/match/6ceaaa6992438bb679f588d14ae240ec0a6524a76d25e45ea59db3e42b40de69.png"
+      }
+    ],
+    "periods": [
+      "12:12",
+      "18:9",
+      "20:21",
+      "11:19",
+      "5:12"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "45%",
+          "51%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "0%",
+          "21%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "62%",
+          "58%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "55",
+          "50"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "11",
+          "20"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Щербаков",
+            "firstName": "Петр",
+            "value": "25",
+            "photo": "assets/cards/match/97208304ca70a9cf64dbf24a2281a709384e0bc74e966d36d183ae8a8b58deb7.jpg"
+          },
+          {
+            "lastName": "Баймурзин",
+            "firstName": "Эмиль",
+            "value": "18",
+            "photo": "assets/cards/match/ac0b16ff0d009b11557ba7a74ce53c74a7f5fd886828c79ec108fcc4094f28ef.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Щербаков",
+            "firstName": "Петр",
+            "value": "19",
+            "photo": "assets/cards/match/97208304ca70a9cf64dbf24a2281a709384e0bc74e966d36d183ae8a8b58deb7.jpg"
+          },
+          {
+            "lastName": "Алентьев",
+            "firstName": "Николай",
+            "value": "11",
+            "photo": "assets/cards/match/cbdf982cb32ea9d37f2e412a10a2b52ad12c95c0a3a7dcc08bba062f2fe1e165.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Горбатиков",
+            "firstName": "Архип",
+            "value": "3",
+            "photo": "assets/cards/match/eee3846ae036fb1df66b0f332393368f20ca8a56b1625b2dd93a63c3748d0cbb.jpg"
+          },
+          {
+            "lastName": "Байгускаров",
+            "firstName": "Данил",
+            "value": "6",
+            "photo": "assets/cards/match/fa1dad3186d2c8b47b0b3719b244f4eb1ed47d918c5a1ef71e62de4fcad295e9.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

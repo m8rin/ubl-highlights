@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "gameId": 1125792,
+  "date": "2026-11-28",
+  "time": "11:30",
+  "division": "start",
+  "stats": {
+    "teams": [
+      {
+        "name": "Kumpan Terra",
+        "score": 46,
+        "logo": "assets/cards/match/4bbc872db397b9b98ede45cbb6ed2a74c5446e2ada266f588b7d90da57db3816.png"
+      },
+      {
+        "name": "Double shot",
+        "score": 86,
+        "logo": "assets/cards/match/56ed9c994429ba3c161150eeb80f32ae408c5088d7eb711251d6a0d3be5880a2.png"
+      }
+    ],
+    "periods": [
+      "9:30",
+      "14:13",
+      "15:13",
+      "8:30"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "40%",
+          "44%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "8%",
+          "40%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "62%",
+          "54%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "40",
+          "51"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "14",
+          "16"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Шишкин",
+            "firstName": "Иван",
+            "value": "10",
+            "photo": "assets/cards/match/38638b68ba45e5910306b2890149a878a11866d7e3dec87cd0bc1010f7a5cbcd.jpg"
+          },
+          {
+            "lastName": "Костицин",
+            "firstName": "Кирилл",
+            "value": "20",
+            "photo": "assets/cards/match/65486b9963d34fa7b9994e52f1429d3af59d0562b8fdc2587795625edebb54f7.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Шишкин",
+            "firstName": "Иван",
+            "value": "14",
+            "photo": "assets/cards/match/38638b68ba45e5910306b2890149a878a11866d7e3dec87cd0bc1010f7a5cbcd.jpg"
+          },
+          {
+            "lastName": "Сайфуллин",
+            "firstName": "Аскар",
+            "value": "11",
+            "photo": "assets/cards/match/d64fdfd32e116b4935dc427b057e9bff98d185de37c0aa45ba530eaa092672be.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Наширбанов",
+            "firstName": "Денис",
+            "value": "4",
+            "photo": "assets/cards/match/e4f4ad31a839e3d146e696a15d11a972f01ac7a40c53f62d76feac349d8e9d8e.jpg"
+          },
+          {
+            "lastName": "Файзуллин",
+            "firstName": "Равиль",
+            "value": "4",
+            "photo": "assets/cards/match/1379ae683554a12fb9e38d0fe678c211c979b1525818f6e0ea2e4e2634e95870.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

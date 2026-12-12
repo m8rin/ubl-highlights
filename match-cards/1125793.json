@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "gameId": 1125793,
+  "date": "2026-11-28",
+  "time": "10:00",
+  "division": "start",
+  "stats": {
+    "teams": [
+      {
+        "name": "Джентльмены",
+        "score": 87,
+        "logo": "assets/cards/match/6cba72a5fc06f8538853d8f0d24fe120a69536b7a6e6861b1faaee4ab64c09b3.png"
+      },
+      {
+        "name": "БК \"Чемпион-юниор\"",
+        "score": 52,
+        "logo": "assets/cards/match/39ab0fc9ecadfa4e42bf7aa1d52d4588038f1750917ac8529089e709ba98316e.png"
+      }
+    ],
+    "periods": [
+      "16:10",
+      "22:14",
+      "14:9",
+      "35:19"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "55%",
+          "22%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "44%",
+          "32%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "25%",
+          "25%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "62",
+          "24"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "26",
+          "13"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Насибуллин",
+            "firstName": "Ринат",
+            "value": "20",
+            "photo": "assets/cards/match/4394be2b125a523fe39bbd81f3c50664267c5a49d722ee3871cc16d1c1c75331.jpg"
+          },
+          {
+            "lastName": "Николаев",
+            "firstName": "Арслан",
+            "value": "17",
+            "photo": "assets/cards/match/1d2c2daba00c0c06d7033542eab9e449c6d29f1a1e7019641f25acd6102bce3b.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Еникеев",
+            "firstName": "Алмаз",
+            "value": "20",
+            "photo": "assets/cards/match/5929140826ba5d5fd357f29ffee3664955d034d5b676f7ed3af55d5c1427759b.jpg"
+          },
+          {
+            "lastName": "Николаев",
+            "firstName": "Арслан",
+            "value": "5",
+            "photo": "assets/cards/match/1d2c2daba00c0c06d7033542eab9e449c6d29f1a1e7019641f25acd6102bce3b.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Насибуллин",
+            "firstName": "Ринат",
+            "value": "4",
+            "photo": "assets/cards/match/4394be2b125a523fe39bbd81f3c50664267c5a49d722ee3871cc16d1c1c75331.jpg"
+          },
+          {
+            "lastName": "Багауов",
+            "firstName": "Идэль",
+            "value": "4",
+            "photo": "assets/cards/match/000310fac5922d40688787e147d9135d822e071f5c38011e8bdbee74fa792cc8.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

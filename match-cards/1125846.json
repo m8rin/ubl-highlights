@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "gameId": 1125846,
+  "date": "2026-11-29",
+  "time": "11:30",
+  "division": "razvitie",
+  "stats": {
+    "teams": [
+      {
+        "name": "Молодость",
+        "score": 97,
+        "logo": "assets/cards/match/9fb94651c2608a106b93bb1f3c30031c61de9a1f1ef793276e2b7fb3ec4a3462.png"
+      },
+      {
+        "name": "Динамо-юниор",
+        "score": 96,
+        "logo": "assets/cards/match/4689c98cfde05ae8a45556f656079e893bc7f3bf517e690e3c2eb5a8a9470be7.png"
+      }
+    ],
+    "periods": [
+      "11:26",
+      "27:15",
+      "23:19",
+      "19:20",
+      "17:16"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "56%",
+          "51%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "29%",
+          "30%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "63%",
+          "48%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "50",
+          "49"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "24",
+          "21"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Токарь",
+            "firstName": "Никита",
+            "value": "20",
+            "photo": "assets/cards/match/e9ee34ef0ded82f390121f23c9ebcfdb9044e36e2cd2accde749301362b62630.jpg"
+          },
+          {
+            "lastName": "Валиахметов",
+            "firstName": "Урал",
+            "value": "25",
+            "photo": "assets/cards/match/b00c868f245956d15df8659a27ee2e4a383c303a1ead10e22b2fb1c0440b7942.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Кондратенко",
+            "firstName": "Виктор",
+            "value": "10",
+            "photo": "assets/cards/match/8ed040c2a270a8a34b527360f1147e14990c812335ce7d99876c380c163b6628.jpg"
+          },
+          {
+            "lastName": "Валиахметов",
+            "firstName": "Урал",
+            "value": "17",
+            "photo": "assets/cards/match/b00c868f245956d15df8659a27ee2e4a383c303a1ead10e22b2fb1c0440b7942.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Степанов",
+            "firstName": "Максим",
+            "value": "6",
+            "photo": "assets/cards/match/0b5687710ad037577defeb44a809078e2fa43bbae0731838bfc7daf0c8ea2f37.jpg"
+          },
+          {
+            "lastName": "Осокин",
+            "firstName": "Степан",
+            "value": "7",
+            "photo": "assets/cards/match/72c9322fba78a85cc71463d937f79bcf60c145706bd6d96aa1809ffd8962e43c.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

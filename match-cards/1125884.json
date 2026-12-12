@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "gameId": 1125884,
+  "date": "2026-12-05",
+  "time": "16:00",
+  "division": "pretend",
+  "stats": {
+    "teams": [
+      {
+        "name": "БГАУ",
+        "score": 67,
+        "logo": "assets/cards/match/88465fe5ba0d840148227f7301e1f94f1fa9d3240feb9b5a39713a90a9d274dc.png"
+      },
+      {
+        "name": "Транснефть-Урал",
+        "score": 59,
+        "logo": "assets/cards/match/16b19fbbd92730e1f3a9b6840ff7ac21cdebb3f301d606a81f893faad513e7fd.png"
+      }
+    ],
+    "periods": [
+      "14:13",
+      "22:20",
+      "17:12",
+      "14:14"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "37%",
+          "45%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "15%",
+          "23%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "89%",
+          "89%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "49",
+          "47"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "9",
+          "12"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Талонгонг Лончи Тресор",
+            "firstName": "Самуель",
+            "value": "30",
+            "photo": "assets/cards/match/fdec7a2ed06e2671ebe70dd3c19945a7c0eef245aee40b52b2e77a9f5020dbb2.jpg"
+          },
+          {
+            "lastName": "Простов",
+            "firstName": "Иван",
+            "value": "22",
+            "photo": "assets/cards/match/49cd2b6a8ade85405874533de61de2e42d9a21b453aac51f88430edbc1ebf062.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Талонгонг Лончи Тресор",
+            "firstName": "Самуель",
+            "value": "10",
+            "photo": "assets/cards/match/fdec7a2ed06e2671ebe70dd3c19945a7c0eef245aee40b52b2e77a9f5020dbb2.jpg"
+          },
+          {
+            "lastName": "Простов",
+            "firstName": "Иван",
+            "value": "7",
+            "photo": "assets/cards/match/49cd2b6a8ade85405874533de61de2e42d9a21b453aac51f88430edbc1ebf062.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Молоух Мефире",
+            "firstName": "Рамадан Омар",
+            "value": "2",
+            "photo": "assets/cards/match/22aaa597157eacaf8f929b695a03c075af4d7c8020b81707bcf97d17aad60cee.jpg"
+          },
+          {
+            "lastName": "Рафиков",
+            "firstName": "Рузиль",
+            "value": "4",
+            "photo": "assets/cards/match/8a1627fc1134497f26989edb471f9c5d89f121b91378c145d56b3bf17d931fd9.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

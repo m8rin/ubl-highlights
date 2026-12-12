@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "gameId": 1125875,
+  "date": "2026-10-31",
+  "time": "20:00",
+  "division": "pretend",
+  "stats": {
+    "teams": [
+      {
+        "name": "Уфабаскет",
+        "score": 78,
+        "logo": "assets/cards/match/1ec449bcd8274961997827ac33c9f06c323f4c58bf67a1f60ca1def53c3953e1.png"
+      },
+      {
+        "name": "Динамо-М",
+        "score": 76,
+        "logo": "assets/cards/match/a66e8d41025ef5b4b3cb9e690646381e995fbf43aaf272ed1098ff970abb2e33.png"
+      }
+    ],
+    "periods": [
+      "17:19",
+      "18:14",
+      "21:16",
+      "22:27"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "44%",
+          "46%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "31%",
+          "20%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "80%",
+          "57%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "48",
+          "52"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "13",
+          "21"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Родионов",
+            "firstName": "Илья",
+            "value": "14",
+            "photo": "assets/cards/match/36206723b6bb95c2fc16494e1a57d6b59ba8ad42230457ccc2d2636c119cb436.jpg"
+          },
+          {
+            "lastName": "Борохов",
+            "firstName": "Иван",
+            "value": "14",
+            "photo": "assets/cards/match/67cd319d8bfb5aa03744c0ac043cf819f38973c9f4b866137b8ab5d41e390be5.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Родионов",
+            "firstName": "Илья",
+            "value": "8",
+            "photo": "assets/cards/match/36206723b6bb95c2fc16494e1a57d6b59ba8ad42230457ccc2d2636c119cb436.jpg"
+          },
+          {
+            "lastName": "Худайгулов",
+            "firstName": "Марат",
+            "value": "9",
+            "photo": "assets/cards/match/907b803a3c68de56d36bf8a2e2607a3e71481d6c348301ace87da562dc79f2ca.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Родионов",
+            "firstName": "Илья",
+            "value": "6",
+            "photo": "assets/cards/match/36206723b6bb95c2fc16494e1a57d6b59ba8ad42230457ccc2d2636c119cb436.jpg"
+          },
+          {
+            "lastName": "Канахин",
+            "firstName": "Арсений",
+            "value": "7",
+            "photo": "assets/cards/match/feb8023105f45618297a4f2524a8a03aebd953410b575ea283e7affb6005395e.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

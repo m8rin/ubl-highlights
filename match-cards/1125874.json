@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "gameId": 1125874,
+  "date": "2026-11-08",
+  "time": "12:00",
+  "division": "pretend",
+  "stats": {
+    "teams": [
+      {
+        "name": "Киты",
+        "score": 73,
+        "logo": "assets/cards/match/8a0035af78e9feff20435c3dcf33e637fe3eb693fdba278cc298827d96637929.png"
+      },
+      {
+        "name": "БГАУ",
+        "score": 51,
+        "logo": "assets/cards/match/88465fe5ba0d840148227f7301e1f94f1fa9d3240feb9b5a39713a90a9d274dc.png"
+      }
+    ],
+    "periods": [
+      "25:10",
+      "15:18",
+      "9:13",
+      "24:10"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "53%",
+          "35%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "19%",
+          "9%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "69%",
+          "35%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "47",
+          "57"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "19",
+          "11"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Салаватов",
+            "firstName": "Артур",
+            "value": "22",
+            "photo": "assets/cards/match/55d5a3fb4350ec48b68ba7d110281db0efc86c23ff45bc3a27e3872496d2138e.jpg"
+          },
+          {
+            "lastName": "Кригер",
+            "firstName": "Кирилл",
+            "value": "16",
+            "photo": "assets/cards/match/f7c3c4a59c480548711a6f57b475ca3df4a5a30d4928207dd26752b002c35ef5.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Мальцев",
+            "firstName": "Александр",
+            "value": "16",
+            "photo": "assets/cards/match/5bbeaa528b948cf8dd4aac7605461fadd83a51fb83f756df518723a4ac29da7b.jpg"
+          },
+          {
+            "lastName": "Кригер",
+            "firstName": "Кирилл",
+            "value": "17",
+            "photo": "assets/cards/match/f7c3c4a59c480548711a6f57b475ca3df4a5a30d4928207dd26752b002c35ef5.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Мальцев",
+            "firstName": "Александр",
+            "value": "7",
+            "photo": "assets/cards/match/5bbeaa528b948cf8dd4aac7605461fadd83a51fb83f756df518723a4ac29da7b.jpg"
+          },
+          {
+            "lastName": "Кагарманов",
+            "firstName": "Никита",
+            "value": "3",
+            "photo": "assets/cards/match/1c321b89668a5890d86d6ba7b2a08361af30c83515980006251d4f5d549aca8b.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

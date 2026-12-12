@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "gameId": 1125885,
+  "date": "2026-12-05",
+  "time": "14:30",
+  "division": "pretend",
+  "stats": {
+    "teams": [
+      {
+        "name": "Башнефть-Переработка",
+        "score": 72,
+        "logo": "assets/cards/match/44c02bb7cfcf5d9f40ad6afe10bb4a0f7a7dbfd8aba758c605908311399b6d45.png"
+      },
+      {
+        "name": "УКРТБ",
+        "score": 76,
+        "logo": "assets/cards/match/57bcfb095faf356fa4d42f5d484da82fab988a66b145ec295af896cfa67ae6ee.png"
+      }
+    ],
+    "periods": [
+      "23:14",
+      "17:22",
+      "19:21",
+      "13:19"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "44%",
+          "45%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "32%",
+          "17%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "68%",
+          "29%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "44",
+          "61"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "21",
+          "17"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Яковлев",
+            "firstName": "Дмитрий",
+            "value": "25",
+            "photo": "assets/cards/match/66e321f91f7686b4a41e4e2ca635b59dc535dcd44bb88334e3f6fb60609085d8.jpg"
+          },
+          {
+            "lastName": "Стром",
+            "firstName": "Владимир",
+            "value": "28",
+            "photo": "assets/cards/match/918a817b705956382263516f343f4382de0899fcf7eeaa5f19715e81721164af.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Арсланов",
+            "firstName": "Альберт",
+            "value": "10",
+            "photo": "assets/cards/match/08cbf5e3135f7c11278353d6ec803d4b7661358ee6d1a81e8b0c3b6110b12722.jpg"
+          },
+          {
+            "lastName": "Стром",
+            "firstName": "Владимир",
+            "value": "19",
+            "photo": "assets/cards/match/918a817b705956382263516f343f4382de0899fcf7eeaa5f19715e81721164af.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Мякишев",
+            "firstName": "Владислав",
+            "value": "8",
+            "photo": "assets/cards/match/92ec5633dd5e4f13034b7542b7ba2411febeb8dfd2d0c3aa9208fd1accaa177d.jpg"
+          },
+          {
+            "lastName": "Горбатиков",
+            "firstName": "Елисей",
+            "value": "10",
+            "photo": "assets/cards/match/aaa1221bfe06a2200326833974820ed0e085ecf3cdf790dc01151115cce10313.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

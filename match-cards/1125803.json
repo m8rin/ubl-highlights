@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "gameId": 1125803,
+  "date": "2026-12-12",
+  "time": "16:00",
+  "division": "start",
+  "stats": {
+    "teams": [
+      {
+        "name": "Kumpan Terra",
+        "score": 104,
+        "logo": "assets/cards/match/4bbc872db397b9b98ede45cbb6ed2a74c5446e2ada266f588b7d90da57db3816.png"
+      },
+      {
+        "name": "БК \"Чемпион-юниор\"",
+        "score": 51,
+        "logo": "assets/cards/match/39ab0fc9ecadfa4e42bf7aa1d52d4588038f1750917ac8529089e709ba98316e.png"
+      }
+    ],
+    "periods": [
+      "26:17",
+      "27:14",
+      "26:10",
+      "25:10"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "68%",
+          "41%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "43%",
+          "27%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "35%",
+          "47%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "53",
+          "16"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "10",
+          "2"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Шишкин",
+            "firstName": "Иван",
+            "value": "19",
+            "photo": "assets/cards/match/38638b68ba45e5910306b2890149a878a11866d7e3dec87cd0bc1010f7a5cbcd.jpg"
+          },
+          {
+            "lastName": "Николаев",
+            "firstName": "Арслан",
+            "value": "19",
+            "photo": "assets/cards/match/1d2c2daba00c0c06d7033542eab9e449c6d29f1a1e7019641f25acd6102bce3b.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Фоминых",
+            "firstName": "Егор",
+            "value": "10",
+            "photo": "assets/cards/match/d2e40ef3cfd7c421fb3455c680ab15cf88481f25c7a694976ae5ab4de19d0774.jpg"
+          },
+          {
+            "lastName": "Латыпов",
+            "firstName": "Салих",
+            "value": "4",
+            "photo": "assets/cards/match/30779fa1d93bb4657e288f07a9f2c17ef006c2a95203206f41dfd844288ad26a.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Шендер",
+            "firstName": "Вячеслав",
+            "value": "4",
+            "photo": "assets/cards/match/8e810bcf8172a089ebce17b47b8755e44b331bff83551e0dc3f325069ab79041.jpg"
+          },
+          {
+            "lastName": "Латыпов",
+            "firstName": "Салих",
+            "value": "2",
+            "photo": "assets/cards/match/30779fa1d93bb4657e288f07a9f2c17ef006c2a95203206f41dfd844288ad26a.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

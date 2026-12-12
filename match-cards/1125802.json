@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "gameId": 1125802,
+  "date": "2026-12-12",
+  "time": "14:30",
+  "division": "start",
+  "stats": {
+    "teams": [
+      {
+        "name": "УФСИН по РБ",
+        "score": 55,
+        "logo": "assets/cards/match/f0c20916f46c12f966815f08d809769b2d530242559962faf06e8782c11a89a3.png"
+      },
+      {
+        "name": "Юрматы NEXT",
+        "score": 58,
+        "logo": "assets/cards/match/ee227e1292094f29bd88df7b373de77675a4f0a2e6bce04376c3e6138962ec1c.png"
+      }
+    ],
+    "periods": [
+      "16:5",
+      "11:13",
+      "10:22",
+      "18:18"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "45%",
+          "32%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "20%",
+          "21%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "67%",
+          "52%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "51",
+          "44"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "5",
+          "2"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Костицин",
+            "firstName": "Алексей",
+            "value": "16",
+            "photo": "assets/cards/match/1f2bd17c3ecf318479f2ebed5f3de0c5af588336c8c29f0fc6583df543ce9b27.jpg"
+          },
+          {
+            "lastName": "Бараев",
+            "firstName": "Тагир",
+            "value": "18",
+            "photo": "assets/cards/match/6824fd6319275222e898a42fbcddf64e11cf9ce4180a1e7f6fcba8608f751a51.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Костицин",
+            "firstName": "Алексей",
+            "value": "12",
+            "photo": "assets/cards/match/1f2bd17c3ecf318479f2ebed5f3de0c5af588336c8c29f0fc6583df543ce9b27.jpg"
+          },
+          {
+            "lastName": "Салимов",
+            "firstName": "Рустам",
+            "value": "9",
+            "photo": "assets/cards/match/1104151d763f83555d19c9839fb0e08942733d0afe09a5779f218a33980aa5c4.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Батталов",
+            "firstName": "Радмир",
+            "value": "2",
+            "photo": "assets/cards/match/86c36ec237f6ec48dfdb3aafbe67685bd51b3fc21842da4d606c45447ccf9c23.jpg"
+          },
+          {
+            "lastName": "Гизатуллин",
+            "firstName": "Саид",
+            "value": "1",
+            "photo": "assets/cards/match/601b703cd46d2e97769eca8580ea124cbeff24d152c35499d994e235ebca7f7a.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

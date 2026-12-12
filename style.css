@@ -94,7 +94,8 @@ main { width: 100%; max-width: 960px; margin: 0 auto; padding: 18px 16px 40px; f
 .side h2 { justify-content: center; font-size: clamp(16px, 4.4vw, 26px); font-weight: 500; letter-spacing: .02em; overflow-wrap: anywhere; }
 .side .big { margin-top: 10px; font-family: var(--heading); font-size: clamp(48px, 15vw, 80px); font-weight: 400; line-height: 1; font-variant-numeric: tabular-nums; }
 .colon { font-size: clamp(32px, 9vw, 56px); color: var(--muted); padding-top: 28px; }
-.full-stats { display: flex; justify-content: center; margin: 18px 16px 0; }
+.full-stats { display: flex; justify-content: center; align-items: stretch; gap: 10px; margin: 18px 16px 0; }
+.full-stats > a, .full-stats > .match-infographic { min-width: 0; }
 .full-stats a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 14px; border: 1px solid var(--line); border-radius: 8px; color: var(--text); font-size: 14px; text-align: center; overflow-wrap: anywhere; transition: border-color .15s, background .15s; }
 .full-stats a:hover { border-color: var(--c); background: #ffffff0a; }
 .full-stats a:focus-visible { outline: 2px solid var(--c); outline-offset: 3px; }
@@ -302,3 +303,7 @@ td small.miss { display: flex; align-items: center; gap: 4px; margin-top: 2px; c
 
 .player-card-dialog-top { justify-content: flex-end; margin-bottom: 0; }
 .player-card-status:empty { display: none; }
+
+.match-infographic { display: flex; margin: 0; }
+.match-infographic .profile-button { background: #ffffff10; font-size: 14px; padding: 8px 14px; border-radius: 8px; }
+@media (max-width: 700px) { .full-stats > a, .full-stats > .match-infographic { flex: 1 1 0; } .match-infographic .profile-button { width: 100%; } }

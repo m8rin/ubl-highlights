@@ -419,3 +419,12 @@ test('кнопка профиля копирует постоянную ссыл
   assert.equal(input.attrs.value, copied);
   assert.ok(input.selected && input.focused);
 });
+
+test('кнопка инфографики передаёт открытый матч генератору', () => {
+  const calls=[];
+  const api=app(undefined,{window:{addEventListener(){},scrollTo(){},ublMatchCards:{open:g=>calls.push(g)}}});
+  const fixture=api.normalize(game(),1);
+  api.renderGame(fixture);
+  const button=nodesIn(api.root).find(node=>node.tag==='button'&&textIn(node)==='Инфографика матча');
+  assert.ok(button);button.events.click();assert.equal(calls.length,1);assert.equal(calls[0],fixture);
+});

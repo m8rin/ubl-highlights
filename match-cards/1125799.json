@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "gameId": 1125799,
+  "date": "2026-12-12",
+  "time": "13:00",
+  "division": "start",
+  "stats": {
+    "teams": [
+      {
+        "name": "Минздрав РБ",
+        "score": 58,
+        "logo": "assets/cards/match/01bdd846fef0a9b5c302d88f3f4bf08563bbd6232623850398670b45c882b178.png"
+      },
+      {
+        "name": "RILI Basket",
+        "score": 75,
+        "logo": "assets/cards/match/6ceaaa6992438bb679f588d14ae240ec0a6524a76d25e45ea59db3e42b40de69.png"
+      }
+    ],
+    "periods": [
+      "8:11",
+      "17:20",
+      "22:19",
+      "11:25"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "41%",
+          "58%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "14%",
+          "36%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "36%",
+          "56%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "35",
+          "44"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "3",
+          "9"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Хованский",
+            "firstName": "Алексей",
+            "value": "15",
+            "photo": "assets/cards/match/7e00292d3204b29b953fb6fc78b5aa530af7cc7efadd98ab4d798f8670ec8be3.jpg"
+          },
+          {
+            "lastName": "Рыскулов",
+            "firstName": "Сынгиз",
+            "value": "28",
+            "photo": "assets/cards/match/58e8265143c34ca40827d36b9e9d78b87c271147e295fc10dc33830802cd54b0.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Скочилов",
+            "firstName": "Павел",
+            "value": "7",
+            "photo": "assets/cards/match/fdb3c81c0097d6d6fe4a64fe4c0fb847e13e78704ff80b0d80136c137c58e646.jpg"
+          },
+          {
+            "lastName": "Исангулов",
+            "firstName": "Мират",
+            "value": "9",
+            "photo": "assets/cards/match/d40ef9e3241febf32edc442a85bb899baa32c730a7e2266e02b66c666b98e3e5.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Гизатуллин",
+            "firstName": "Данис",
+            "value": "2",
+            "photo": "assets/cards/match/ad474b99a781050edbe99461106d4f3e54647c35c05511eec337dfb1bc1ef68e.jpg"
+          },
+          {
+            "lastName": "Мамбетов",
+            "firstName": "Радмир",
+            "value": "2",
+            "photo": "assets/cards/match/110951f1c29c29f0aaf4c057fc1d86b1f01bbcdb4f17817a42bd3199e3f5d256.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

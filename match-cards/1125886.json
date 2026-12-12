@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "gameId": 1125886,
+  "date": "2026-12-05",
+  "time": "13:00",
+  "division": "pretend",
+  "stats": {
+    "teams": [
+      {
+        "name": "Киты",
+        "score": 55,
+        "logo": "assets/cards/match/8a0035af78e9feff20435c3dcf33e637fe3eb693fdba278cc298827d96637929.png"
+      },
+      {
+        "name": "Avers Stones",
+        "score": 69,
+        "logo": "assets/cards/match/451d6617891ed748bd0702c0ded3fcfbee6428decbc08ffdf42ca806958b69bc.png"
+      }
+    ],
+    "periods": [
+      "9:23",
+      "15:10",
+      "17:11",
+      "14:25"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "42%",
+          "41%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "8%",
+          "34%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "48%",
+          "45%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "42",
+          "57"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "15",
+          "21"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Якупов",
+            "firstName": "Шамиль",
+            "value": "28",
+            "photo": "assets/cards/match/c6006ea09598ff4f304eb9d8c72ecbfe741de9c1511f8175d61ce4536a94d979.jpg"
+          },
+          {
+            "lastName": "Ильяшенко",
+            "firstName": "Семён",
+            "value": "20",
+            "photo": "assets/cards/match/e420b2e760ec2095f1771949e94becc5d3dc96bcfbe7af72e7b71f0896e62e6f.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Мальцев",
+            "firstName": "Александр",
+            "value": "12",
+            "photo": "assets/cards/match/5bbeaa528b948cf8dd4aac7605461fadd83a51fb83f756df518723a4ac29da7b.jpg"
+          },
+          {
+            "lastName": "Косинцев",
+            "firstName": "Никита",
+            "value": "13",
+            "photo": "assets/cards/match/816eca88a73e283fa4fe66a0e5702cf11fd12affba5256d26a2bc65af37727f4.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Мальцев",
+            "firstName": "Александр",
+            "value": "9",
+            "photo": "assets/cards/match/5bbeaa528b948cf8dd4aac7605461fadd83a51fb83f756df518723a4ac29da7b.jpg"
+          },
+          {
+            "lastName": "Фокин",
+            "firstName": "Дмитрий",
+            "value": "6",
+            "photo": "assets/cards/match/d751bf43a81a3c9764d6727bcb5d794f6bf104fb9c5032b28d372e0b6ded99e2.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

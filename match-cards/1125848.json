@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "gameId": 1125848,
+  "date": "2026-11-29",
+  "time": "16:00",
+  "division": "razvitie",
+  "stats": {
+    "teams": [
+      {
+        "name": "Бк Чемпион",
+        "score": 65,
+        "logo": "assets/cards/match/39ab0fc9ecadfa4e42bf7aa1d52d4588038f1750917ac8529089e709ba98316e.png"
+      },
+      {
+        "name": "Башнефть-Добыча",
+        "score": 76,
+        "logo": "assets/cards/match/686243c2fbd73049d8b1c0a673e25d481e715d913395aa312bd3a7e03393b2e1.png"
+      }
+    ],
+    "periods": [
+      "16:15",
+      "17:21",
+      "17:12",
+      "15:28"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "54%",
+          "58%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "20%",
+          "25%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "60%",
+          "67%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "37",
+          "42"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "19",
+          "16"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Латыпов",
+            "firstName": "Салих",
+            "value": "21",
+            "photo": "assets/cards/match/30779fa1d93bb4657e288f07a9f2c17ef006c2a95203206f41dfd844288ad26a.jpg"
+          },
+          {
+            "lastName": "Сухорук",
+            "firstName": "Егор",
+            "value": "29",
+            "photo": "assets/cards/match/a81d9ec8b7a3c3c4191846c2cd51b44b203e313261e4f3f3b76d6b91eb3b3dd5.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Латыпов",
+            "firstName": "Салих",
+            "value": "12",
+            "photo": "assets/cards/match/30779fa1d93bb4657e288f07a9f2c17ef006c2a95203206f41dfd844288ad26a.jpg"
+          },
+          {
+            "lastName": "Анисимов",
+            "firstName": "Владислав",
+            "value": "12",
+            "photo": "assets/cards/match/252c625f56751644b4b7efb2a6da08160a5f680e3f71bcc6b67fd24e896a7b0f.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Шабаков",
+            "firstName": "Ринат",
+            "value": "8",
+            "photo": "assets/cards/match/a9bf8f3704f8323075cb31ff304a5588836a6f9f718821b8a8818356d9115b40.jpg"
+          },
+          {
+            "lastName": "Кудачкин",
+            "firstName": "Игорь",
+            "value": "8",
+            "photo": "assets/cards/match/482b0d3665847a141c174dc6e20e94b9f3e6f6dd120766f2f21b210b7dfee6a0.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "gameId": 1125887,
+  "date": "2026-12-05",
+  "time": "11:30",
+  "division": "pretend",
+  "stats": {
+    "teams": [
+      {
+        "name": "Витязь-УАПО",
+        "score": 57,
+        "logo": "assets/cards/match/0134217e611f1cd8cd76f8f540f827839c976909b29c99b7b69fe5755059a276.png"
+      },
+      {
+        "name": "Динамо-М",
+        "score": 75,
+        "logo": "assets/cards/match/a66e8d41025ef5b4b3cb9e690646381e995fbf43aaf272ed1098ff970abb2e33.png"
+      }
+    ],
+    "periods": [
+      "23:10",
+      "14:23",
+      "3:24",
+      "17:18"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "52%",
+          "42%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "22%",
+          "27%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "36%",
+          "75%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "45",
+          "38"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "18",
+          "18"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Галимов",
+            "firstName": "Азат",
+            "value": "19",
+            "photo": "assets/cards/match/483768e53e4462387f7d2a0180278a589cf79e0720b2ff5ef25a6ede46b76d24.jpg"
+          },
+          {
+            "lastName": "Канахин",
+            "firstName": "Арсений",
+            "value": "23",
+            "photo": "assets/cards/match/feb8023105f45618297a4f2524a8a03aebd953410b575ea283e7affb6005395e.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Трушкин",
+            "firstName": "Андрей",
+            "value": "14",
+            "photo": "assets/cards/match/8b9c0ae351d68f3d2a0d82f946ed5ee752fdff84736dc0dc53993e71eed285cf.jpg"
+          },
+          {
+            "lastName": "Кортышко",
+            "firstName": "Александр",
+            "value": "8",
+            "photo": "assets/cards/match/8794b76df7f64512b9d5528951d7bde7a9da0fd6b807e34840f3c57217707563.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Трушкин",
+            "firstName": "Андрей",
+            "value": "5",
+            "photo": "assets/cards/match/8b9c0ae351d68f3d2a0d82f946ed5ee752fdff84736dc0dc53993e71eed285cf.jpg"
+          },
+          {
+            "lastName": "Фаизов",
+            "firstName": "Данияр",
+            "value": "5",
+            "photo": "assets/cards/match/54e475127a94c594f591d43877341c8e1790ac5e18780a8c9b937035ab633887.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

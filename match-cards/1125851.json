@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "gameId": 1125851,
+  "date": "2026-12-06",
+  "time": "11:30",
+  "division": "razvitie",
+  "stats": {
+    "teams": [
+      {
+        "name": "R2 oil",
+        "score": 89,
+        "logo": "assets/cards/match/1e275cbfbd524b2cbc50cd5d3b8e5499f26f85ec498b4801a83fd8bad187af8e.png"
+      },
+      {
+        "name": "LEO",
+        "score": 44,
+        "logo": "assets/cards/match/8c228fc5d3830867ae39740847f152716be480c2e59e82dae1bfc69a920def73.png"
+      }
+    ],
+    "periods": [
+      "19:12",
+      "18:9",
+      "30:11",
+      "22:12"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "55%",
+          "26%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "33%",
+          "24%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "50%",
+          "40%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "52",
+          "40"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "33",
+          "12"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Устюгов",
+            "firstName": "Степан",
+            "value": "22",
+            "photo": "assets/cards/match/df24b37800273cd3199dd061c7c106987d2358f359eb98234c026af275ee55f3.jpg"
+          },
+          {
+            "lastName": "Туктаров",
+            "firstName": "Артур",
+            "value": "14",
+            "photo": "assets/cards/match/24f914fe571ead994e70dec815cee5110f6bdf4a40830c70927eff4aa129726c.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Баранцев",
+            "firstName": "Арсений",
+            "value": "12",
+            "photo": "assets/cards/match/056f84046842caa2e375d5473a47790d20383684c418887f36be0dfb6f37a62e.jpg"
+          },
+          {
+            "lastName": "Комаров",
+            "firstName": "Денис",
+            "value": "8",
+            "photo": "assets/cards/match/c8b39680f9d074eaadefb18663ac40ea16a7fad1a99913db2ef8a87fe0d06034.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Мударисов",
+            "firstName": "Рамиль",
+            "value": "10",
+            "photo": "assets/cards/match/d1e8aaecd2a4e1b09bca509ce8189cb43e1a812bd54ee30aeefe04727c436c50.jpg"
+          },
+          {
+            "lastName": "Носорев",
+            "firstName": "Владислав",
+            "value": "4",
+            "photo": "assets/cards/match/45753436b65dff9e99194e37a13eede53d799223974ad6b13060fb045c9e6718.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

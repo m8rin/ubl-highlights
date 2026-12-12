@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "gameId": 1125877,
+  "date": "2026-11-04",
+  "time": "12:15",
+  "division": "pretend",
+  "stats": {
+    "teams": [
+      {
+        "name": "Башнефть-Переработка",
+        "score": 55,
+        "logo": "assets/cards/match/44c02bb7cfcf5d9f40ad6afe10bb4a0f7a7dbfd8aba758c605908311399b6d45.png"
+      },
+      {
+        "name": "Avers Stones",
+        "score": 80,
+        "logo": "assets/cards/match/451d6617891ed748bd0702c0ded3fcfbee6428decbc08ffdf42ca806958b69bc.png"
+      }
+    ],
+    "periods": [
+      "15:25",
+      "13:16",
+      "8:14",
+      "19:25"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "20%",
+          "46%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "24%",
+          "41%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "50%",
+          "38%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "57",
+          "58"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "13",
+          "27"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Яковлев",
+            "firstName": "Дмитрий",
+            "value": "16",
+            "photo": "assets/cards/match/66e321f91f7686b4a41e4e2ca635b59dc535dcd44bb88334e3f6fb60609085d8.jpg"
+          },
+          {
+            "lastName": "Ульмаскулов",
+            "firstName": "Тамерлан",
+            "value": "16",
+            "photo": "assets/cards/match/0b9186e37756fbfe19059d24ba5f62114bc244e538f587676260313744922fef.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Игнатов",
+            "firstName": "Егор",
+            "value": "15",
+            "photo": "assets/cards/match/fb7ab4803b57dac3ec15cca2100ded45233eea0ce5f1ffce89b98464cde29b64.jpg"
+          },
+          {
+            "lastName": "Лаврухин",
+            "firstName": "Максим",
+            "value": "11",
+            "photo": "assets/cards/match/29b70f14c661b1239eec73bcd48924765bef49302b5365696498cc469b03e639.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Арсланов",
+            "firstName": "Альберт",
+            "value": "5",
+            "photo": "assets/cards/match/08cbf5e3135f7c11278353d6ec803d4b7661358ee6d1a81e8b0c3b6110b12722.jpg"
+          },
+          {
+            "lastName": "Манайчев",
+            "firstName": "Вадим",
+            "value": "6",
+            "photo": ""
+          }
+        ]
+      }
+    ]
+  }
+}

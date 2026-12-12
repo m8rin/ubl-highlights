@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "gameId": 1125850,
+  "date": "2026-12-06",
+  "time": "10:00",
+  "division": "razvitie",
+  "stats": {
+    "teams": [
+      {
+        "name": "M1GOS",
+        "score": 61,
+        "logo": "assets/cards/match/5708d65325e0d51f1c346e5e88ea1d70421a19b970718493f03923826076460f.png"
+      },
+      {
+        "name": "Молодость",
+        "score": 80,
+        "logo": "assets/cards/match/9fb94651c2608a106b93bb1f3c30031c61de9a1f1ef793276e2b7fb3ec4a3462.png"
+      }
+    ],
+    "periods": [
+      "16:29",
+      "21:17",
+      "12:17",
+      "12:17"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "40%",
+          "42%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "35%",
+          "44%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "43%",
+          "80%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "29",
+          "53"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "8",
+          "16"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Сабиров",
+            "firstName": "Азамат",
+            "value": "16",
+            "photo": "assets/cards/match/0018ae6f4bd1a7f8c29beaead0d0ecfde5d5a96594ac70d96464aadc415fa220.jpg"
+          },
+          {
+            "lastName": "Токарь",
+            "firstName": "Никита",
+            "value": "21",
+            "photo": "assets/cards/match/e9ee34ef0ded82f390121f23c9ebcfdb9044e36e2cd2accde749301362b62630.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Аскаров",
+            "firstName": "Марсель",
+            "value": "9",
+            "photo": "assets/cards/match/4b8788bd1983db4fa4a3bad29949385b59a9d9465ab3ad601122f2ed8312a31f.jpg"
+          },
+          {
+            "lastName": "Хафизов",
+            "firstName": "Данил",
+            "value": "8",
+            "photo": "assets/cards/match/eb54f4a30c094bba507b4fa0b8c2cd124f55c8a08a052dc357e5757ab1d1ae8b.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Сабиров",
+            "firstName": "Азамат",
+            "value": "2",
+            "photo": "assets/cards/match/0018ae6f4bd1a7f8c29beaead0d0ecfde5d5a96594ac70d96464aadc415fa220.jpg"
+          },
+          {
+            "lastName": "Гафуров",
+            "firstName": "Самир",
+            "value": "6",
+            "photo": "assets/cards/match/d9ac7a5e702e51f54b1d4f229a9213a9b29b64415707edc13a9dbda0e4e37b44.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

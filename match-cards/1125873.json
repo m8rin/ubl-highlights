@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "gameId": 1125873,
+  "date": "2026-11-04",
+  "time": "13:45",
+  "division": "pretend",
+  "stats": {
+    "teams": [
+      {
+        "name": "УКРТБ",
+        "score": 34,
+        "logo": "assets/cards/match/57bcfb095faf356fa4d42f5d484da82fab988a66b145ec295af896cfa67ae6ee.png"
+      },
+      {
+        "name": "Уфаоргсинтез",
+        "score": 102,
+        "logo": "assets/cards/match/65910ee0c0ae0238708ef7bd91ba2363b319ceb0a419a9318dcadfb38c469a58.png"
+      }
+    ],
+    "periods": [
+      "6:22",
+      "3:25",
+      "16:15",
+      "9:40"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "23%",
+          "63%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "12%",
+          "43%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "50%",
+          "31%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "35",
+          "64"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "4",
+          "36"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Глушков",
+            "firstName": "Михаил",
+            "value": "9",
+            "photo": "assets/cards/match/473d651622c4aff07bdaa8d422ca6f631ca4b7645979d55b183a4b9183be7b1a.jpg"
+          },
+          {
+            "lastName": "Сайфуллин",
+            "firstName": "Инсаф",
+            "value": "20",
+            "photo": "assets/cards/match/0afaf02f6d7f5c6e53d6de9c1251f528256e393e5b8eea8b520143d9487845cf.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Стром",
+            "firstName": "Владимир",
+            "value": "8",
+            "photo": "assets/cards/match/918a817b705956382263516f343f4382de0899fcf7eeaa5f19715e81721164af.jpg"
+          },
+          {
+            "lastName": "Слепеньков",
+            "firstName": "Тимофей",
+            "value": "10",
+            "photo": "assets/cards/match/4fad0515ef49bfb1be0286ecf23bb34275d590fbe572bb007e3d978f9e3ff89c.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Горбатиков",
+            "firstName": "Елисей",
+            "value": "1",
+            "photo": "assets/cards/match/aaa1221bfe06a2200326833974820ed0e085ecf3cdf790dc01151115cce10313.jpg"
+          },
+          {
+            "lastName": "Сайфуллин",
+            "firstName": "Инсаф",
+            "value": "8",
+            "photo": "assets/cards/match/0afaf02f6d7f5c6e53d6de9c1251f528256e393e5b8eea8b520143d9487845cf.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

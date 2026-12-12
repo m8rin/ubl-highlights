@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "gameId": 1125797,
+  "date": "2026-12-05",
+  "time": "16:00",
+  "division": "start",
+  "stats": {
+    "teams": [
+      {
+        "name": "Юрматы NEXT",
+        "score": 80,
+        "logo": "assets/cards/match/ee227e1292094f29bd88df7b373de77675a4f0a2e6bce04376c3e6138962ec1c.png"
+      },
+      {
+        "name": "Джентльмены",
+        "score": 78,
+        "logo": "assets/cards/match/6cba72a5fc06f8538853d8f0d24fe120a69536b7a6e6861b1faaee4ab64c09b3.png"
+      }
+    ],
+    "periods": [
+      "20:24",
+      "19:18",
+      "20:9",
+      "21:27"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "55%",
+          "52%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "33%",
+          "32%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "63%",
+          "29%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "40",
+          "46"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "10",
+          "10"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Ермаков",
+            "firstName": "Артем",
+            "value": "21",
+            "photo": "assets/cards/match/fd1b10e5009197745a36d79d21dce4a396a1bb0f3771d1f2490d114a6be84790.jpg"
+          },
+          {
+            "lastName": "Галяутдинов",
+            "firstName": "Идель",
+            "value": "18",
+            "photo": "assets/cards/match/f7b4d3f6b5f0d48b8204530ef7cdf09c94ff0e66a0fe54528e9eb56fbf4261c6.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Ермаков",
+            "firstName": "Артем",
+            "value": "9",
+            "photo": "assets/cards/match/fd1b10e5009197745a36d79d21dce4a396a1bb0f3771d1f2490d114a6be84790.jpg"
+          },
+          {
+            "lastName": "Шарабаров",
+            "firstName": "Вячеслав",
+            "value": "11",
+            "photo": "assets/cards/match/eaf3bfc23cadec22d217940bab97e948cde4780e4f71ec955425b968fb7df18a.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Халилов",
+            "firstName": "Тагир",
+            "value": "3",
+            "photo": "assets/cards/match/e1a12631e48b3a93b70e31852277b6d672bcea3c652ecd10e6016db003099da0.jpg"
+          },
+          {
+            "lastName": "Гиндуллин",
+            "firstName": "Булат",
+            "value": "2",
+            "photo": "assets/cards/match/2d230f48bc723fedb3fcd86bced4a9bb01ade16c495df67c34784df3c6360bc4.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

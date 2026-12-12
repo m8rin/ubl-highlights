@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "gameId": 1125845,
+  "date": "2026-11-29",
+  "time": "10:00",
+  "division": "razvitie",
+  "stats": {
+    "teams": [
+      {
+        "name": "LEO",
+        "score": 44,
+        "logo": "assets/cards/match/8c228fc5d3830867ae39740847f152716be480c2e59e82dae1bfc69a920def73.png"
+      },
+      {
+        "name": "Феникс",
+        "score": 72,
+        "logo": "assets/cards/match/8116dab723e2fc9f54d0f20afbecafbc8a36d9618c7437346e83e05c3da82e17.png"
+      }
+    ],
+    "periods": [
+      "9:18",
+      "4:15",
+      "13:17",
+      "18:22"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "40%",
+          "39%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "11%",
+          "28%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "33%",
+          "40%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "46",
+          "61"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "14",
+          "26"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Кобызев",
+            "firstName": "Никита",
+            "value": "10",
+            "photo": "assets/cards/match/f1bf66b01a789f2cb6ac18b109c40e3caae54623384d1dbb93126f1df028d6c9.jpg"
+          },
+          {
+            "lastName": "Якупов",
+            "firstName": "Алмаз",
+            "value": "17",
+            "photo": "assets/cards/match/43e819c757701f51c8137bbbe50deb0cd2bd68a8242e1f726a8c5f965e0487ae.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Носорев",
+            "firstName": "Владислав",
+            "value": "10",
+            "photo": "assets/cards/match/45753436b65dff9e99194e37a13eede53d799223974ad6b13060fb045c9e6718.jpg"
+          },
+          {
+            "lastName": "Шакиров",
+            "firstName": "Эльдан",
+            "value": "9",
+            "photo": "assets/cards/match/cb7c6f359dea60e3fab40653afaa63baa225baf5a6cdd62f994c795c5613af49.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Енбеков",
+            "firstName": "Владислав",
+            "value": "6",
+            "photo": "assets/cards/match/29b75ffbebb8cb882fc2c85f33b6bfb5915ea81595a87a400b5d5ff20d929c0f.jpg"
+          },
+          {
+            "lastName": "Вязовцев",
+            "firstName": "Виктор",
+            "value": "9",
+            "photo": "assets/cards/match/4d0a2090dc1668c6c97330f5cb4b2fbe0ce34c5a653e13ebb3da9e2a87163b8f.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

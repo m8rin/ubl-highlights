@@ -391,7 +391,8 @@ function renderGame(game) {
       h('div', { class: 'full-stats' }, h('a', {
         href: `https://ufa.ilovebasket.ru/games/${encodeURIComponent(game.gameId)}?apiUrl=https%3A%2F%2Freg.infobasket.su#protocol`,
         target: '_blank', rel: 'noopener noreferrer',
-      }, 'Полная статистика на ufa.ilovebasket.ru ↗'))),
+      }, 'Полная статистика на ufa.ilovebasket.ru ↗'),
+      h('div', { class: 'match-infographic' }, h('button', { type: 'button', class: 'profile-button', on: { click: () => window.ublMatchCards?.open(game) } }, 'Инфографика матча')))),
     game.missing > 0 ? h('aside', { class: 'warn', role: 'note' }, warnIcon(), h('p', {}, h('b', {}, 'Часть хайлайтов отсутствует или нарезана неточно: '),
       'обнаружены проблемы со статистикой, таймкоды бросков не совпадают с трансляцией')) : null,
     tables);

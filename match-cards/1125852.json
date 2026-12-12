@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "gameId": 1125852,
+  "date": "2026-12-06",
+  "time": "14:30",
+  "division": "razvitie",
+  "stats": {
+    "teams": [
+      {
+        "name": "Динамо-юниор",
+        "score": 80,
+        "logo": "assets/cards/match/4689c98cfde05ae8a45556f656079e893bc7f3bf517e690e3c2eb5a8a9470be7.png"
+      },
+      {
+        "name": "Бк Чемпион",
+        "score": 73,
+        "logo": "assets/cards/match/39ab0fc9ecadfa4e42bf7aa1d52d4588038f1750917ac8529089e709ba98316e.png"
+      }
+    ],
+    "periods": [
+      "20:18",
+      "27:18",
+      "21:15",
+      "12:22"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "49%",
+          "40%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "21%",
+          "32%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "67%",
+          "69%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "49",
+          "49"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "19",
+          "9"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Варнавский",
+            "firstName": "Констанин",
+            "value": "22",
+            "photo": ""
+          },
+          {
+            "lastName": "Казаков",
+            "firstName": "Федор",
+            "value": "26",
+            "photo": "assets/cards/match/23d40e1c51c53bee75e10568bc61266c0f55db5d322c97bcdc908e22ad9213c8.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Жаданов",
+            "firstName": "Максим",
+            "value": "11",
+            "photo": "assets/cards/match/05770d2588f2deb5e0c670afb087f30fa4f27e262299c4d73ae236a059a356b3.jpg"
+          },
+          {
+            "lastName": "Латыпов",
+            "firstName": "Салих",
+            "value": "15",
+            "photo": "assets/cards/match/30779fa1d93bb4657e288f07a9f2c17ef006c2a95203206f41dfd844288ad26a.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Варнавский",
+            "firstName": "Констанин",
+            "value": "6",
+            "photo": ""
+          },
+          {
+            "lastName": "Ашур",
+            "firstName": "Роман",
+            "value": "2",
+            "photo": "assets/cards/match/6409f973f8e079d50f96c5657756cabcb3c36944a9f45350f1d5fb31dd5caf52.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

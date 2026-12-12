@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "gameId": 1125883,
+  "date": "2026-12-05",
+  "time": "10:00",
+  "division": "pretend",
+  "stats": {
+    "teams": [
+      {
+        "name": "Уфабаскет",
+        "score": 70,
+        "logo": "assets/cards/match/1ec449bcd8274961997827ac33c9f06c323f4c58bf67a1f60ca1def53c3953e1.png"
+      },
+      {
+        "name": "Уфаоргсинтез",
+        "score": 78,
+        "logo": "assets/cards/match/65910ee0c0ae0238708ef7bd91ba2363b319ceb0a419a9318dcadfb38c469a58.png"
+      }
+    ],
+    "periods": [
+      "12:20",
+      "16:17",
+      "16:8",
+      "20:19",
+      "6:14"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "27%",
+          "32%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "23%",
+          "37%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "67%",
+          "63%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "59",
+          "58"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "13",
+          "19"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Огнев",
+            "firstName": "Артем",
+            "value": "20",
+            "photo": "assets/cards/match/53babe78fc1b2ca747e85fc0493b9d24946918da63ba64a72fc3d9b432efffaa.jpg"
+          },
+          {
+            "lastName": "Слепеньков",
+            "firstName": "Тимофей",
+            "value": "21",
+            "photo": "assets/cards/match/4fad0515ef49bfb1be0286ecf23bb34275d590fbe572bb007e3d978f9e3ff89c.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Голиков",
+            "firstName": "Никита",
+            "value": "11",
+            "photo": "assets/cards/match/fb97d0aa47bef89bb958cd1fcdea457a00b90850d9b0d7562d01f4058dbed9fc.jpg"
+          },
+          {
+            "lastName": "Слепеньков",
+            "firstName": "Тимофей",
+            "value": "12",
+            "photo": "assets/cards/match/4fad0515ef49bfb1be0286ecf23bb34275d590fbe572bb007e3d978f9e3ff89c.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Голиков",
+            "firstName": "Никита",
+            "value": "3",
+            "photo": "assets/cards/match/fb97d0aa47bef89bb958cd1fcdea457a00b90850d9b0d7562d01f4058dbed9fc.jpg"
+          },
+          {
+            "lastName": "Галяутдинов",
+            "firstName": "Тимур",
+            "value": "6",
+            "photo": "assets/cards/match/c753208f8cb1b0696db5443c1c4989e153c23806a27524d74a9e1ae2346f5fea.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

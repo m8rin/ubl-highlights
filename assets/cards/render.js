@@ -10,9 +10,9 @@ function renderer() {
 }
 const base=new URL('../../',import.meta.url);
 const assetCache=new Map();
-async function asset(relative,signal,required=false) {
+export async function asset(relative,signal,required=false) {
   if(!relative) return '';
-  if(!/^assets\/cards\/(?:people\/\d+-\d+\.jpg|teams\/\d+\.png|ubl-logo\.jpg|mlbl-logo\.svg)$/.test(relative)) throw Error('Некорректный адрес изображения.');
+  if(!/^assets\/cards\/(?:people\/\d+-\d+\.jpg|teams\/\d+\.png|match\/[a-f0-9]{64}\.(?:jpg|png)|ubl-logo\.jpg|mlbl-logo\.svg)$/.test(relative)) throw Error('Некорректный адрес изображения.');
   if(assetCache.has(relative)) return assetCache.get(relative);
   try {
     const r=await fetch(new URL(relative,base),{signal}); if(!r.ok) throw Error('Файл изображения недоступен');
@@ -26,12 +26,16 @@ export async function generate(entry,signal) {
   const response=await fetch(new URL(`cards/${id}.json`,base),{signal});
   if(!response.ok) throw Error('Статистика для карточки этого матча ещё не опубликована. Попробуйте позже.');
   const game=await response.json(), player=selectPlayer(game,entry), division=DIVISIONS[game.division];
-  const [photo,home,away,ublLogo,mlblLogo,lib]=await Promise.all([
+  const [photo,home,away,ublLogo,mlblLogo]=await Promise.all([
     asset(player.photo,signal), ...game.teams.map(t=>asset(t.logo,signal)),
-    asset('assets/cards/ubl-logo.jpg',signal,true),asset('assets/cards/mlbl-logo.svg',signal,true),renderer(),
+    asset('assets/cards/ubl-logo.jpg',signal,true),asset('assets/cards/mlbl-logo.svg',signal,true),
   ]);
   signal.throwIfAborted();
   const html=playerCardHtml({match:game,game,player,media:{photo,logos:[home,away]},colors:division,division,ublLogo,mlblLogo,season:seasonLabel(game.date)});
+  return {blob:await renderPoster(html,signal),hasPhoto:!!photo,filename:`ubl-player-${id}-${player.personId}.png`};
+}
+export async function renderPoster(html,signal) {
+  const lib=await renderer();
   const parsed=new DOMParser().parseFromString(html,'text/html');
   parsed.querySelectorAll('script').forEach(node=>node.remove());
   const frame=document.createElement('iframe');frame.setAttribute('sandbox','allow-same-origin');frame.setAttribute('aria-hidden','true');frame.tabIndex=-1;
@@ -45,9 +49,9 @@ export async function generate(entry,signal) {
     const doc=frame.contentDocument;await doc.fonts.ready;
     await Promise.all([...doc.images].map(img=>img.decode()));signal.throwIfAborted();
     const name=doc.querySelector('.player-last');
-    while(name.scrollWidth>name.clientWidth && parseFloat(frame.contentWindow.getComputedStyle(name).fontSize)>28) name.style.fontSize=(parseFloat(frame.contentWindow.getComputedStyle(name).fontSize)-1)+'px';
+    while(name && name.scrollWidth>name.clientWidth && parseFloat(frame.contentWindow.getComputedStyle(name).fontSize)>28) name.style.fontSize=(parseFloat(frame.contentWindow.getComputedStyle(name).fontSize)-1)+'px';
     const blob=await lib.toBlob(doc.querySelector('#poster'),{width:1080,height:1350,canvasWidth:1080,canvasHeight:1350,pixelRatio:1,skipFonts:true});
     signal.throwIfAborted();if(!blob || blob.size<1000) throw Error('Не удалось сформировать PNG. Повторите попытку.');
-    return {blob,hasPhoto:!!photo,filename:`ubl-player-${id}-${player.personId}.png`};
+    return blob;
   } finally {frame.remove();}
 }

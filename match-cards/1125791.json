@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "gameId": 1125791,
+  "date": "2026-11-28",
+  "time": "16:00",
+  "division": "start",
+  "stats": {
+    "teams": [
+      {
+        "name": "Минздрав РБ",
+        "score": 58,
+        "logo": "assets/cards/match/01bdd846fef0a9b5c302d88f3f4bf08563bbd6232623850398670b45c882b178.png"
+      },
+      {
+        "name": "Юрматы NEXT",
+        "score": 52,
+        "logo": "assets/cards/match/ee227e1292094f29bd88df7b373de77675a4f0a2e6bce04376c3e6138962ec1c.png"
+      }
+    ],
+    "periods": [
+      "23:15",
+      "8:8",
+      "15:10",
+      "12:19"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "36%",
+          "52%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "33%",
+          "20%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "63%",
+          "67%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "53",
+          "36"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "11",
+          "15"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Пономарев",
+            "firstName": "Илья",
+            "value": "11",
+            "photo": "assets/cards/match/29310428c9463f6bae1e1ec9c4383b225e6e36f37e31145c3a5dd58925b79a9a.jpg"
+          },
+          {
+            "lastName": "Бураншин",
+            "firstName": "Салават",
+            "value": "13",
+            "photo": "assets/cards/match/5790aff4a8d6ea46de372a46a5b87598194853f12d493ba7bd9ad465f3101a21.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Гизатуллин",
+            "firstName": "Данис",
+            "value": "10",
+            "photo": "assets/cards/match/ad474b99a781050edbe99461106d4f3e54647c35c05511eec337dfb1bc1ef68e.jpg"
+          },
+          {
+            "lastName": "Сайфуллин",
+            "firstName": "Ильсур",
+            "value": "6",
+            "photo": "assets/cards/match/ab4f254e4f1f4e1aadcc771f4025c33b804e1327538ff37389b186169b9b27ce.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Гизатуллин",
+            "firstName": "Данис",
+            "value": "4",
+            "photo": "assets/cards/match/ad474b99a781050edbe99461106d4f3e54647c35c05511eec337dfb1bc1ef68e.jpg"
+          },
+          {
+            "lastName": "Сайфуллин",
+            "firstName": "Ильсур",
+            "value": "4",
+            "photo": "assets/cards/match/ab4f254e4f1f4e1aadcc771f4025c33b804e1327538ff37389b186169b9b27ce.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

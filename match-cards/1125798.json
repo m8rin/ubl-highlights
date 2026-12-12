@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "gameId": 1125798,
+  "date": "2026-12-05",
+  "time": "11:30",
+  "division": "start",
+  "stats": {
+    "teams": [
+      {
+        "name": "БК \"Чемпион-юниор\"",
+        "score": 65,
+        "logo": "assets/cards/match/39ab0fc9ecadfa4e42bf7aa1d52d4588038f1750917ac8529089e709ba98316e.png"
+      },
+      {
+        "name": "УФСИН по РБ",
+        "score": 55,
+        "logo": "assets/cards/match/f0c20916f46c12f966815f08d809769b2d530242559962faf06e8782c11a89a3.png"
+      }
+    ],
+    "periods": [
+      "12:14",
+      "22:7",
+      "14:18",
+      "17:16"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "51%",
+          "39%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "30%",
+          "26%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "33%",
+          "33%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "38",
+          "47"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "5",
+          "2"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Казаков",
+            "firstName": "Федор",
+            "value": "22",
+            "photo": "assets/cards/match/23d40e1c51c53bee75e10568bc61266c0f55db5d322c97bcdc908e22ad9213c8.jpg"
+          },
+          {
+            "lastName": "Шарафутдинов",
+            "firstName": "Альфир",
+            "value": "17",
+            "photo": "assets/cards/match/6d53e6b23cf248ecce4a1b1fbb1acf7306a2412c923c25c6b28e0e6d3b4166ab.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Латыпов",
+            "firstName": "Салих",
+            "value": "7",
+            "photo": "assets/cards/match/30779fa1d93bb4657e288f07a9f2c17ef006c2a95203206f41dfd844288ad26a.jpg"
+          },
+          {
+            "lastName": "Четвертнев",
+            "firstName": "Егор",
+            "value": "10",
+            "photo": "assets/cards/match/0dd0af881b4716fbae4f565c9448a07f5a95a6deaab101bd738f0eaab68263bd.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Латыпов",
+            "firstName": "Салих",
+            "value": "2",
+            "photo": "assets/cards/match/30779fa1d93bb4657e288f07a9f2c17ef006c2a95203206f41dfd844288ad26a.jpg"
+          },
+          {
+            "lastName": "Шарафутдинов",
+            "firstName": "Альфир",
+            "value": "1",
+            "photo": "assets/cards/match/6d53e6b23cf248ecce4a1b1fbb1acf7306a2412c923c25c6b28e0e6d3b4166ab.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

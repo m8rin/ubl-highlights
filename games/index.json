@@ -17,6 +17,22 @@
     ]
   },
   {
+    "gameId": 1125800,
+    "date": "2026-12-12",
+    "title": "Ghetto Basket – Double shot",
+    "division": "start",
+    "teams": [
+      {
+        "name": "Ghetto Basket",
+        "score": 85
+      },
+      {
+        "name": "Double shot",
+        "score": 92
+      }
+    ]
+  },
+  {
     "gameId": 1125799,
     "date": "2026-12-12",
     "title": "Минздрав РБ – RILI Basket",

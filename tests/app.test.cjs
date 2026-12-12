@@ -361,7 +361,8 @@ test('прямая ссылка открывает профиль при хол�
     ? [game()]
     : game(1, { teams: [{ name: 'Дом', players: [{ name: 'Фёдор Иванов', points: 5 }] }] })), { location: { hash: route } });
   await api.render();
-  assert.ok(textIn(api.root).includes('Профиль игрока'));
+  assert.ok(nodesIn(api.root).some(node => node.tag === 'h1' && textIn(node) === 'Фёдор Иванов'));
+  assert.ok(!textIn(api.root).includes('Профиль игрока'));
   const missing = app(async () => json([]), { location: { hash: '#/player/unknown' } });
   await missing.render();
   assert.ok(textIn(missing.root).includes('Профиль не найден'));

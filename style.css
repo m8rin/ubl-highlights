@@ -227,3 +227,16 @@ td small.miss { display: flex; align-items: center; gap: 4px; margin-top: 2px; c
   .team .match-card-mobile { display: block; margin-top: 7px; }
   .team .match-card-mobile .player-card-button { min-height: 36px; padding: 5px 10px; font-size: 13px; }
 }
+
+/* Фото в профиле игрока. Инициалы видны до загрузки и при отсутствии снимка. */
+.player-profile-heading { display: flex; align-items: center; gap: 26px; }
+.player-profile-info { min-width: 0; flex: 1; }
+.player-portrait { position: relative; flex: 0 0 144px; width: 144px; height: 144px; overflow: hidden; border-radius: 50%; border: 2px solid #6d91b5; background: linear-gradient(140deg, #1c6089, #072c56); display: grid; place-items: center; font-family: var(--heading); font-size: 40px; box-shadow: 0 8px 24px #00162d55; }
+.player-portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 20%; }
+.player-portrait img[hidden] { display: none; }
+@media (max-width: 700px) {
+  .player-profile-heading { flex-direction: column; gap: 18px; text-align: center; }
+  .player-portrait { flex-basis: 116px; width: 116px; height: 116px; font-size: 34px; }
+  .player-profile-info { width: 100%; }
+  .player-profile-info .profile-teams, .player-profile-info .share { justify-content: center; }
+}

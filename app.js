@@ -490,8 +490,49 @@ function coverageNotice() {
     h('button', { type: 'button', class: 'profile-button', on: { click: () => { state.all = null; void render(); } } }, 'Повторить загрузку')));
 }
 
+const portraitGames = new Map();
+async function loadPlayerPhoto(entries) {
+  let personId;
+  for (const entry of entries) {
+    const id = Number(entry.game.gameId);
+    if (!Number.isSafeInteger(id) || id <= 0) continue;
+    try {
+      if (!portraitGames.has(id)) portraitGames.set(id, load(`cards/${id}.json`).catch(error => { portraitGames.delete(id); throw error; }));
+      const game = await portraitGames.get(id);
+      if (game.version !== 1 || Number(game.gameId) !== id || game.date !== entry.game.date || !Array.isArray(game.teams)) continue;
+      const team = game.teams.filter(team => profileKey(team.name) === profileKey(entry.team.name));
+      if (team.length !== 1 || !Array.isArray(team[0].players)) return null;
+      const knownId = Number(entry.player.personId);
+      const matches = team[0].players.filter(player => Number.isSafeInteger(knownId) && knownId > 0
+        ? Number(player.personId) === knownId
+        : profileKey(`${player.lastName} ${player.firstName}`) === profileKey(entry.player.name)
+          && (!entry.player.number || Number(player.number) === Number(entry.player.number)));
+      if (matches.length !== 1) return null;
+      const player = matches[0], foundId = Number(player.personId);
+      if (!Number.isSafeInteger(foundId) || foundId <= 0) return null;
+      personId ??= foundId;
+      if (foundId !== personId) continue;
+      if (typeof player.photo === 'string' && new RegExp(`^assets/cards/people/${personId}-[0-9]+\\.jpg$`).test(player.photo)) return player.photo;
+    } catch { /* Нет выгрузки матча — пробуем более ранний матч игрока. */ }
+  }
+  return null;
+}
+function playerPortrait(profile) {
+  const initials = profile.name.trim().split(/\s+/).slice(0, 2).map(part => part[0]).join('').toUpperCase();
+  const portrait = h('div', { class: 'player-portrait', role: 'img', 'aria-label': `Фото: ${profile.name}` }, h('span', { 'aria-hidden': 'true' }, initials));
+  void loadPlayerPhoto(profile.entries).then(photo => {
+    if (!photo || !portrait.isConnected) return;
+    const image = h('img', { src: photo, alt: '', decoding: 'async', on: { error: () => { image.hidden = true; } } });
+    portrait.append(image);
+  });
+  return portrait;
+}
+
 function profileHeader(kind, profile, ...content) {
-  return h('section', { class: 'profile-hero' }, h('p', { class: 'eyebrow' }, kind === 'player' ? 'Профиль игрока' : 'Профиль команды'),
+  if (kind === 'player') return h('section', { class: 'profile-hero' },
+    h('div', { class: 'player-profile-heading' }, playerPortrait(profile), h('div', { class: 'player-profile-info' },
+      h('h1', {}, profile.name), ...content, shareProfile(profileRoute(kind, profile.name)))));
+  return h('section', { class: 'profile-hero' }, h('p', { class: 'eyebrow' }, 'Профиль команды'),
     h('h1', {}, kind === 'team' ? teamName(profile.team) : profile.name), ...content,
     shareProfile(profileRoute(kind, profile.name)));
 }

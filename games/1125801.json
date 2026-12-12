@@ -1,0 +1,249 @@
+{
+  "date": "2026-12-12",
+  "gameId": 1125801,
+  "title": "Джентльмены – Арслан - БГПУ",
+  "teams": [
+    {
+      "name": "Джентльмены",
+      "score": 84,
+      "players": [
+        {
+          "number": "1",
+          "name": "Галяутдинов Идель",
+          "points": 27,
+          "fg2": 5,
+          "fg2a": 6,
+          "fg3": 5,
+          "fg3a": 10,
+          "ft": 2,
+          "fta": 2,
+          "missing": 2,
+          "url": "https://yadi.sk/i/OHXBwrp5QC8Psw"
+        },
+        {
+          "number": "3",
+          "name": "Гиндуллин Булат",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "6",
+          "name": "Шагапов Айнур",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0,
+          "missing": 1,
+          "url": "https://yadi.sk/i/xx0fo9oHEwpS8g"
+        },
+        {
+          "number": "7",
+          "name": "Галлямов Жан",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/ertvScCdqd3UoQ"
+        },
+        {
+          "number": "8",
+          "name": "Шарабаров Вячеслав",
+          "points": 6,
+          "fg2": 3,
+          "fg2a": 5,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/SADqwSOhXCqrzA"
+        },
+        {
+          "number": "14",
+          "name": "Хрычев Вадим",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/_XMfIRpSDTj8rA"
+        },
+        {
+          "number": "23",
+          "name": "Щекатуров Кирилл",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "29",
+          "name": "Насибуллин Ринат",
+          "points": 9,
+          "fg2": 4,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/X296YfjABjpSkQ"
+        },
+        {
+          "number": "47",
+          "name": "Ахмадуллин Булат",
+          "points": 5,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 1,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0,
+          "missing": 1,
+          "url": "https://yadi.sk/i/l03ECX_0aaVjAw"
+        },
+        {
+          "number": "69",
+          "name": "Еникеев Алмаз",
+          "points": 25,
+          "fg2": 9,
+          "fg2a": 15,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 7,
+          "fta": 8,
+          "missing": 1,
+          "url": "https://yadi.sk/i/JGcb4RCxgDLM4A"
+        },
+        {
+          "number": "77",
+          "name": "Камалетдинов Венер",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0,
+          "missing": 1
+        }
+      ]
+    },
+    {
+      "name": "Арслан - БГПУ",
+      "score": 74,
+      "players": [
+        {
+          "number": "2",
+          "name": "Салов Данил",
+          "points": 42,
+          "fg2": 10,
+          "fg2a": 17,
+          "fg3": 5,
+          "fg3a": 11,
+          "ft": 7,
+          "fta": 12,
+          "missing": 3,
+          "url": "https://yadi.sk/i/tGru3dXEzkVc0g"
+        },
+        {
+          "number": "4",
+          "name": "Фазлиахметов Кирилл",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "5",
+          "name": "Банников Артемий",
+          "points": 1,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 1,
+          "fta": 4
+        },
+        {
+          "number": "6",
+          "name": "Кот Степан",
+          "points": 1,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 1,
+          "fta": 2
+        },
+        {
+          "number": "7",
+          "name": "Козырев Матвей",
+          "points": 3,
+          "fg2": 1,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/VDrHJRnZaHE7NQ"
+        },
+        {
+          "number": "13",
+          "name": "Трофимов Роман",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "14",
+          "name": "Горбатиков Архип",
+          "points": 13,
+          "fg2": 2,
+          "fg2a": 4,
+          "fg3": 3,
+          "fg3a": 4,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/1MQ1z97Jh7iORg"
+        },
+        {
+          "number": "15",
+          "name": "Фаткулин Алан",
+          "points": 14,
+          "fg2": 4,
+          "fg2a": 6,
+          "fg3": 2,
+          "fg3a": 4,
+          "ft": 0,
+          "fta": 0,
+          "missing": 1,
+          "url": "https://yadi.sk/i/SZi5MoXdZwYRaw"
+        }
+      ]
+    }
+  ],
+  "division": "start",
+  "missing": 10
+}

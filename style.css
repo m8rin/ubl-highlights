@@ -228,15 +228,77 @@ td small.miss { display: flex; align-items: center; gap: 4px; margin-top: 2px; c
   .team .match-card-mobile .player-card-button { min-height: 36px; padding: 5px 10px; font-size: 13px; }
 }
 
-/* Фото в профиле игрока. Инициалы видны до загрузки и при отсутствии снимка. */
-.player-profile-heading { display: flex; align-items: center; gap: 26px; }
+/* Сбалансированный профиль игрока: портрет, имя и компактная сводка. */
+.player-profile-hero { position: relative; padding: 22px 24px; }
+.player-profile-heading { display: flex; align-items: center; gap: 22px; padding-right: 210px; }
 .player-profile-info { min-width: 0; flex: 1; }
-.player-portrait { position: relative; flex: 0 0 144px; width: 144px; height: 144px; overflow: hidden; border-radius: 50%; border: 2px solid #6d91b5; background: linear-gradient(140deg, #1c6089, #072c56); display: grid; place-items: center; font-family: var(--heading); font-size: 40px; box-shadow: 0 8px 24px #00162d55; }
+.player-profile-info h1 { font-size: 30px; line-height: 1.15; }
+.player-last-name, .player-first-name { display: block; }
+.player-first-name { font: 20px/1.35 var(--body-font, "Oswald", sans-serif); color: #d5e0ec; margin-top: 5px; }
+.player-profile-info .profile-teams { gap: 6px 12px; margin-top: 8px; font-size: 14px; }
+.player-portrait { position: relative; flex: 0 0 100px; width: 100px; height: 100px; overflow: hidden; border-radius: 18px; border: 1px solid #6d91b5; background: linear-gradient(140deg, #1c6089, #072c56); display: grid; place-items: center; font-family: var(--heading); font-size: 30px; }
 .player-portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 20%; }
 .player-portrait img[hidden] { display: none; }
+.player-profile-footer { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-top: 18px; padding-top: 12px; border-top: 1px solid #ffffff16; }
+.player-profile-footer .metrics { display: flex; flex-wrap: wrap; gap: 22px; margin: 0; }
+.player-profile-footer .metric { display: flex; flex-direction: row; align-items: baseline; gap: 6px; border: 0; background: none; padding: 0; }
+.player-profile-footer .metric strong { font: 500 18px/1.35 var(--body-font, "Oswald", sans-serif); }
+.player-profile-footer .metric span { font-size: 14px; text-transform: lowercase; }
+.player-profile-footer .share { position: absolute; top: 22px; right: 24px; margin: 0; max-width: 200px; justify-content: flex-end; }
+.player-profile-footer .profile-button { min-height: 40px; padding: 8px 13px; font-size: 14px; background: transparent; }
+.player-profile-footer .share-status:empty { display: none; }
+.history-date { display: block; color: var(--muted); font-size: 12px; }
+.history-opponent { display: block; margin-top: 3px; font-size: 17px; font-weight: 500; }
+.history-team { display: block; margin-top: 3px; font-size: 12px; }
+.history-desktop { border: 1px solid var(--line); border-radius: 10px; }
+.profile-history { min-width: 0; font-size: 15px; }
+.profile-history .match-cell { min-width: 150px; max-width: 240px; }
+.profile-history td, .profile-history th { padding: 12px 9px; }
+.profile-history th { font-size: 12px; }
+.profile-history .pts { font-size: 23px; font-weight: 500; }
+.history-percentage strong { display: block; font-size: 17px; font-weight: 500; }
+.profile-history .history-percentage > small { display: block; margin-top: 3px; font-size: 12px; color: var(--muted); }
+.profile-history .play, .profile-history .player-card-button { font-size: 14px; min-height: 36px; padding: 7px 10px; }
+.profile-history tfoot th { background: #062544; }
+.history-mobile, .history-mobile-hint { display: none; }
 @media (max-width: 700px) {
-  .player-profile-heading { flex-direction: column; gap: 18px; text-align: center; }
-  .player-portrait { flex-basis: 116px; width: 116px; height: 116px; font-size: 34px; }
-  .player-profile-info { width: 100%; }
-  .player-profile-info .profile-teams, .player-profile-info .share { justify-content: center; }
+  .player-profile-hero { padding: 18px 16px; }
+  .player-profile-heading { gap: 14px; padding-right: 0; }
+  .player-portrait { flex-basis: 88px; width: 88px; height: 100px; border-radius: 14px; }
+  .player-profile-info h1 { font-size: 24px; }
+  .player-first-name { font-size: 19px; }
+  .player-profile-info .profile-teams { font-size: 12px; gap: 4px 10px; }
+  .player-profile-footer { margin-top: 16px; gap: 12px; }
+  .player-profile-footer .metrics { gap: 14px; }
+  .player-profile-footer .metric { gap: 4px; }
+  .player-profile-footer .metric strong { font-size: 16px; }
+  .player-profile-footer .metric span { font-size: 12px; }
+  .player-profile-footer .share { position: static; max-width: 100%; margin-left: auto; }
+  .player-profile-footer .profile-button { min-height: 36px; padding: 7px 10px; font-size: 12px; }
+  .history-desktop { display: none; }
+  .history-mobile, .history-mobile-hint { display: block; }
+  .history-game { border: 1px solid var(--line); border-radius: 10px; background: var(--panel); margin-bottom: 10px; overflow: hidden; }
+  .history-game summary { display: flex; align-items: center; gap: 10px; padding: 13px; cursor: pointer; list-style: none; }
+  .history-game summary::-webkit-details-marker { display: none; }
+  .history-match { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+  .history-points { text-align: center; flex-shrink: 0; }
+  .history-points strong { display: block; font-size: 28px; font-weight: 500; line-height: 1.1; }
+  .history-points small { display: block; font-size: 11px; color: var(--muted); }
+  .history-chevron { color: var(--muted); font-size: 22px; }
+  .history-game details[open] .history-chevron { transform: rotate(180deg); }
+  .history-shots { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; padding: 10px 13px; border-top: 1px solid var(--line); background: #ffffff04; }
+  .history-shots small { display: block; color: var(--muted); font-size: 12px; }
+  .history-shots strong { display: block; margin-top: 4px; font-size: 17px; font-weight: 500; }
+  .history-shots strong small { display: inline; font-size: inherit; color: inherit; }
+  .history-game-link { display: inline-block; font-size: 13px; margin: 0 13px 10px; }
+  .history-game-actions { display: flex; align-items: center; gap: 8px; padding: 0 13px 12px; flex-wrap: wrap; }
+  .history-game-actions .play, .history-game-actions .player-card-button { min-height: 36px; padding: 7px 10px; font-size: 13px; }
+  .history-game > .miss { display: block; padding: 0 13px 12px; }
+  .history-mobile-total { display: flex; flex-wrap: wrap; gap: 10px 16px; padding: 14px; border: 1px solid var(--line); border-radius: 10px; font-size: 14px; }
+  .history-mobile-total > strong { flex-basis: 100%; font-weight: 500; }
+  .history-mobile-total span small { font-size: inherit; }
+  .history-mobile-total > span > small { display: block; color: var(--muted); font-size: 12px; }
 }
+
+.player-card-dialog-top { justify-content: flex-end; margin-bottom: 0; }
+.player-card-status:empty { display: none; }

@@ -529,9 +529,14 @@ function playerPortrait(profile) {
 }
 
 function profileHeader(kind, profile, ...content) {
-  if (kind === 'player') return h('section', { class: 'profile-hero' },
-    h('div', { class: 'player-profile-heading' }, playerPortrait(profile), h('div', { class: 'player-profile-info' },
-      h('h1', {}, profile.name), ...content, shareProfile(profileRoute(kind, profile.name)))));
+  if (kind === 'player') {
+    const [last, ...first] = profile.name.trim().split(/\s+/);
+    const stats = playerTotals(profile.entries);
+    return h('section', { class: 'profile-hero player-profile-hero' },
+      h('div', { class: 'player-profile-heading' }, playerPortrait(profile), h('div', { class: 'player-profile-info' },
+        h('h1', {}, h('span', { class: 'player-last-name' }, last), ' ', first.length ? h('span', { class: 'player-first-name' }, first.join(' ')) : null), ...content)),
+      h('div', { class: 'player-profile-footer' }, metrics([stats.games % 100 >= 11 && stats.games % 100 <= 14 ? 'Матчей' : stats.games % 10 === 1 ? 'Матч' : stats.games % 10 >= 2 && stats.games % 10 <= 4 ? 'Матча' : 'Матчей', stats.games], ['Видео', stats.videos]), shareProfile(profileRoute(kind, profile.name))));
+  }
   return h('section', { class: 'profile-hero' }, h('p', { class: 'eyebrow' }, 'Профиль команды'),
     h('h1', {}, kind === 'team' ? teamName(profile.team) : profile.name), ...content,
     shareProfile(profileRoute(kind, profile.name)));
@@ -552,17 +557,54 @@ function playerCardButton(entry) {
       window.ublPlayerCards?.open(entry);
     } } }, 'Карточка');
 }
+function historyMatch(entry, link = true) {
+  return h('div', { class: 'history-match' }, h('span', { class: 'history-date' }, shortDate(entry.game.date)),
+    link ? h('a', { class: 'profile-link history-opponent', href: `#/game/${encodeURIComponent(entry.game.gameId)}` }, entry.opponent?.name || 'Матч')
+      : h('span', { class: 'history-opponent' }, entry.opponent?.name || 'Матч'),
+    h('span', { class: 'history-team' }, link ? profileLink('team', entry.team.name) : entry.team.name, ` · №${entry.player.number || '—'}`));
+}
+function historyWarning(entry) {
+  return entry.player.missing > 0 || entry.game.missing > 0
+    ? h('small', { class: 'miss' }, warnIcon(), 'Часть хайлайтов отсутствует или нарезана неточно') : null;
+}
+function historyPercent(player, keys) {
+  if (!keys.every(key => num(player[key]) !== null)) return null;
+  const made = keys.length === 4 ? player.fg2 + player.fg3 : player.ft;
+  const attempts = keys.length === 4 ? player.fg2a + player.fg3a : player.fta;
+  return attempts > 0 ? made / attempts * 100 : null;
+}
 function historyTable(entries, total, percentages) {
-  const headers = ['Матч / команда', 'Очки', '2-очк.', '3-очк.', 'С игры', 'Штр.', 'Хайлайты', 'Карточка игрока'];
-  return h('div', { class: 'scroll' }, h('table', { class: 'profile-history' },
-    h('thead', {}, h('tr', {}, ...headers.map((label, index) => h('th', { scope: 'col', class: index === 0 ? 'l' : '' }, label)))),
-    h('tbody', {}, ...entries.map(entry => h('tr', {},
-      h('td', { class: 'l match-cell' }, h('a', { class: 'profile-link', href: `#/game/${encodeURIComponent(entry.game.gameId)}` }, shortDate(entry.game.date), ' · ', entry.opponent?.name || 'Матч'),
-        h('div', { class: 'history-team' }, profileLink('team', entry.team.name), ` · №${entry.player.number || '—'}`)),
-      ...cells(entry.player).map(([content, cls]) => h('td', { class: cls }, content)),
-      h('td', {}, videoLink(entry), entry.player.missing > 0 || entry.game.missing > 0 ? h('small', { class: 'miss' }, warnIcon(), 'Часть хайлайтов отсутствует или нарезана неточно') : null), h('td', {}, playerCardButton(entry))))),
-    h('tfoot', {}, h('tr', {}, h('td', { class: 'l', scope: 'row' }, 'Итого'), ...cells(total).map(([content, cls]) => h('td', { class: cls }, content)), h('td'), h('td')),
-      h('tr', {}, h('td', { class: 'l' }, 'Попадания, %'), h('td', {}, '—'), ...percentages.map(value => h('td', {}, value === null ? '—' : `${formatStat(value)}%`)), h('td'), h('td')))));
+  const headers = ['Матч / команда', 'Очки', 'С игры', '2-очк.', '3-очк.', 'Штрафные', 'Хайлайты', 'Карточка'];
+  const percentCell = (value, fraction) => h('td', { class: 'history-percentage' },
+    h('strong', {}, value === null ? '—' : `${formatStat(value)}%`), h('small', {}, fraction));
+  const orderedCells = player => { const values = cells(player); return [values[0], values[3], values[1], values[2], values[4]]; };
+  return h('div', { class: 'player-history' },
+    h('div', { class: 'scroll history-desktop' }, h('table', { class: 'profile-history' },
+      h('thead', {}, h('tr', {}, ...headers.map((label, index) => h('th', { scope: 'col', class: index === 0 ? 'l' : '' }, label)))),
+      h('tbody', {}, ...entries.map(entry => {
+        const values = cells(entry.player);
+        return h('tr', {}, h('td', { class: 'l match-cell' }, historyMatch(entry)),
+          h('td', { class: 'pts' }, values[0][0]),
+          percentCell(historyPercent(entry.player, ['fg2','fg2a','fg3','fg3a']), values[3][0]),
+          h('td', {}, values[1][0]), h('td', {}, values[2][0]),
+          percentCell(historyPercent(entry.player, ['ft','fta']), values[4][0]),
+          h('td', {}, videoLink(entry), historyWarning(entry)), h('td', {}, playerCardButton(entry)));
+      })),
+      h('tfoot', {}, h('tr', {}, h('th', { class: 'l', scope: 'row' }, 'Итого'), ...orderedCells(total).map(([content, cls]) => h('td', { class: cls }, content)), h('td'), h('td')),
+        h('tr', {}, h('th', { class: 'l', scope: 'row' }, 'Попадания, %'), h('td', {}, '—'), ...[percentages[2], percentages[0], percentages[1], percentages[3]].map(value => h('td', {}, value === null ? '—' : `${formatStat(value)}%`)), h('td'), h('td'))))),
+    h('div', { class: 'history-mobile' }, ...entries.map((entry, index) => {
+      const values = cells(entry.player);
+      return h('article', { class: 'history-game' },
+        h('details', { open: index === 0 }, h('summary', {}, historyMatch(entry, false),
+          h('span', { class: 'history-points' }, h('strong', {}, values[0][0]), h('small', {}, 'очк.')),
+          h('span', { class: 'history-chevron', 'aria-hidden': 'true' }, '⌄')),
+          h('div', { class: 'history-shots' }, ...['2-очк.', '3-очк.', 'С игры', 'Штр.'].map((label, i) =>
+            h('div', {}, h('small', {}, label), h('strong', {}, values[i + 1][0])))),
+          h('a', { class: 'history-game-link profile-link', href: `#/game/${encodeURIComponent(entry.game.gameId)}` }, 'Открыть матч')),
+        h('div', { class: 'history-game-actions' }, videoLink(entry), playerCardButton(entry)), historyWarning(entry));
+    }), h('div', { class: 'history-mobile-total' }, h('strong', {}, 'Итого'), h('span', {}, `Очки: ${formatStat(total.points)}`),
+      ...['2-очк.', '3-очк.', 'С игры', 'Штр.'].map((label, i) => h('span', {}, label, ': ', cells(total)[i + 1][0],
+        h('small', {}, percentages[i] === null ? '—' : `${formatStat(percentages[i])}%`))))));
 }
 
 function renderPlayer(profile) {
@@ -572,9 +614,8 @@ function renderPlayer(profile) {
   const videos = profile.entries.filter(entry => safeUrl(entry.player.url));
   view(sectionNav('players'), h('a', { class: 'back', href: '#/players' }, '← Все игроки'), coverageNotice(),
     profileHeader('player', profile, h('div', { class: 'profile-teams' }, ...teams.map(team => profileLink('team', team.name)))),
-    metrics(['Матчи', stats.games], ['Видео', stats.videos]),
     h('section', { class: 'profile-section' }, h('h2', {}, 'Статистика по матчам'),
-      h('p', { class: 'profile-note table-hint' }, 'Таблицу можно прокручивать вправо →'), historyTable(profile.entries, stats.total, stats.percentages)),
+      h('p', { class: 'profile-note history-mobile-hint' }, 'Нажмите на матч, чтобы раскрыть броски.'), historyTable(profile.entries, stats.total, stats.percentages)),
     h('section', { class: 'profile-section' }, h('h2', {}, 'Все хайлайты'), videos.length ? h('div', { class: 'profile-grid' }, ...videos.map(entry =>
       h('article', { class: 'profile-card' }, h('p', { class: 'eyebrow' }, shortDate(entry.game.date)),
         h('h3', {}, `${entry.team.name} — ${entry.opponent?.name || 'Соперник'}`),

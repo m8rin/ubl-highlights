@@ -288,7 +288,7 @@ test('профиль показывает все матчи и видео, сс�
   assert.ok(nodes.some(node => node.attrs.href === api.profileRoute('team', 'Дом')));
   assert.ok(nodes.some(node => node.attrs.href === '#/game/3'));
   assert.ok(nodes.every(node => !String(node.attrs.href).startsWith('javascript:')));
-  assert.deepEqual(nodes.filter(node => node.className === 'metric').map(textIn), ['3Матчи', '1Видео']);
+  assert.deepEqual(nodes.filter(node => node.className === 'metric').map(textIn), ['3Матча', '1Видео']);
   assert.deepEqual(nodes.find(node => node.className === 'section-nav').children.map(textIn), ['Матчи', 'Команды', 'Игроки']);
 });
 

@@ -1,5 +1,22 @@
 [
   {
+    "gameId": 1125803,
+    "date": "2026-12-12",
+    "title": "Kumpan Terra – БК \"Чемпион-юниор\"",
+    "division": "start",
+    "missing": 7,
+    "teams": [
+      {
+        "name": "Kumpan Terra",
+        "score": 104
+      },
+      {
+        "name": "БК \"Чемпион-юниор\"",
+        "score": 51
+      }
+    ]
+  },
+  {
     "gameId": 1125802,
     "date": "2026-12-12",
     "title": "УФСИН по РБ – Юрматы NEXT",

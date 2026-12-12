@@ -17,6 +17,23 @@
     ]
   },
   {
+    "gameId": 1125799,
+    "date": "2026-12-12",
+    "title": "Минздрав РБ – RILI Basket",
+    "division": "start",
+    "missing": 5,
+    "teams": [
+      {
+        "name": "Минздрав РБ",
+        "score": 58
+      },
+      {
+        "name": "RILI Basket",
+        "score": 75
+      }
+    ]
+  },
+  {
     "gameId": 1125853,
     "date": "2026-12-06",
     "title": "Башнефть-Добыча – Старички",

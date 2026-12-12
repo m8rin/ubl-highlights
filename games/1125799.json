@@ -1,0 +1,261 @@
+{
+  "date": "2026-12-12",
+  "gameId": 1125799,
+  "title": "Минздрав РБ – RILI Basket",
+  "teams": [
+    {
+      "name": "Минздрав РБ",
+      "score": 58,
+      "players": [
+        {
+          "number": "4",
+          "name": "Скочилов Павел",
+          "points": 14,
+          "fg2": 6,
+          "fg2a": 11,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 2,
+          "fta": 4,
+          "missing": 1,
+          "url": "https://yadi.sk/i/5ZvtkYXxykTUvg"
+        },
+        {
+          "number": "5",
+          "name": "Каипов Артур",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 4
+        },
+        {
+          "number": "8",
+          "name": "Саитов Ильдус",
+          "points": 4,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 1,
+          "fg3a": 1,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/h67kGUaWQ746hQ"
+        },
+        {
+          "number": "9",
+          "name": "Пономарев Илья",
+          "points": 7,
+          "fg2": 2,
+          "fg2a": 8,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 3,
+          "fta": 5,
+          "url": "https://yadi.sk/i/vLrVcSrJ158Now"
+        },
+        {
+          "number": "10",
+          "name": "Евдокимов Артем",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "12",
+          "name": "Гизатуллин Данис",
+          "points": 9,
+          "fg2": 4,
+          "fg2a": 8,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 1,
+          "fta": 4,
+          "missing": 1,
+          "url": "https://yadi.sk/i/54JB688ZY8YIWw"
+        },
+        {
+          "number": "18",
+          "name": "Хованский Алексей",
+          "points": 15,
+          "fg2": 7,
+          "fg2a": 11,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 1,
+          "fta": 1,
+          "url": "https://yadi.sk/i/1SbhaB8tciv3qg"
+        },
+        {
+          "number": "24",
+          "name": "Зараев Ренат",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/naBXpipIzyAc1w"
+        },
+        {
+          "number": "71",
+          "name": "Рафиков Рамиль",
+          "points": 5,
+          "fg2": 2,
+          "fg2a": 7,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 1,
+          "fta": 5,
+          "url": "https://yadi.sk/i/AzomWKeOxt7YLg"
+        }
+      ]
+    },
+    {
+      "name": "RILI Basket",
+      "score": 75,
+      "players": [
+        {
+          "number": "1",
+          "name": "Рыскулов Сынгиз",
+          "points": 28,
+          "fg2": 2,
+          "fg2a": 4,
+          "fg3": 7,
+          "fg3a": 16,
+          "ft": 3,
+          "fta": 4,
+          "missing": 2,
+          "url": "https://yadi.sk/i/fR5Yt3hZvmJ40A"
+        },
+        {
+          "number": "3",
+          "name": "Газин Линар",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 2,
+          "url": "https://yadi.sk/i/gluKvmPgoA1U4w"
+        },
+        {
+          "number": "4",
+          "name": "Мухарямов Динар",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/ljBqjJjXUF_Z_A"
+        },
+        {
+          "number": "5",
+          "name": "Саидов Амиран",
+          "points": 3,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/Q5AIBQjetdWvhw"
+        },
+        {
+          "number": "9",
+          "name": "Исангулов Мират",
+          "points": 9,
+          "fg2": 2,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 5,
+          "fta": 9,
+          "url": "https://yadi.sk/i/7B1o77V-uULc3g"
+        },
+        {
+          "number": "10",
+          "name": "Абдуллин Булат",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "11",
+          "name": "Байгускаров Данил",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 1,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/2gsadgUZdhbmzw"
+        },
+        {
+          "number": "13",
+          "name": "Баймурзин Эмиль",
+          "points": 16,
+          "fg2": 1,
+          "fg2a": 2,
+          "fg3": 3,
+          "fg3a": 10,
+          "ft": 5,
+          "fta": 8,
+          "url": "https://yadi.sk/i/3IbDZ4J-xWj4Ng"
+        },
+        {
+          "number": "27",
+          "name": "Андреев Богдан",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "30",
+          "name": "Сабитов Шамиль",
+          "points": 8,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 2,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/pCbxq_efexrWDw"
+        },
+        {
+          "number": "0",
+          "name": "Мамбетов Радмир",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0,
+          "missing": 1,
+          "url": "https://yadi.sk/i/7guSGRichCoqOg"
+        }
+      ]
+    }
+  ],
+  "division": "start",
+  "missing": 5
+}

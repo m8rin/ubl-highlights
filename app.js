@@ -194,8 +194,7 @@ function gameCard(game, found) {
     h('div', { class: 'card-head' }, h('span', {}, divOf(game.division).name), matchDateTime(game)),
     h('div', { class: 'card-body' },
       a && b ? [side(a, b), side(b, a)] : h('p', { class: 'title' }, game.title || `Матч ${game.gameId}`),
-      found ? h('p', { class: 'found' }, `Игрок: ${found}`) : null,
-      game.missing > 0 ? h('p', { class: 'warn-tag' }, warnIcon(), 'часть хайлайтов отсутствует') : null));
+      found ? h('p', { class: 'found' }, `Игрок: ${found}`) : null));
 }
 /** Совпадение запроса с командой/названием или (если игры уже загружены) с игроком; возвращает `true` или имя игрока. */
 function matches(game, query) {

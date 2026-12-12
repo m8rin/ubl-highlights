@@ -94,6 +94,10 @@ main { width: 100%; max-width: 960px; margin: 0 auto; padding: 18px 16px 40px; f
 .side h2 { justify-content: center; font-size: clamp(16px, 4.4vw, 26px); font-weight: 500; letter-spacing: .02em; overflow-wrap: anywhere; }
 .side .big { margin-top: 10px; font-family: var(--heading); font-size: clamp(48px, 15vw, 80px); font-weight: 400; line-height: 1; font-variant-numeric: tabular-nums; }
 .colon { font-size: clamp(32px, 9vw, 56px); color: var(--muted); padding-top: 28px; }
+.full-stats { display: flex; justify-content: center; margin: 18px 16px 0; }
+.full-stats a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 14px; border: 1px solid var(--line); border-radius: 8px; color: var(--text); font-size: 14px; text-align: center; overflow-wrap: anywhere; transition: border-color .15s, background .15s; }
+.full-stats a:hover { border-color: var(--c); background: #ffffff0a; }
+.full-stats a:focus-visible { outline: 2px solid var(--c); outline-offset: 3px; }
 .team { margin-top: 26px; }
 .team h3 { margin-bottom: 10px; font-size: 20px; font-weight: 500; letter-spacing: .02em; }
 .scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); -webkit-overflow-scrolling: touch; }
@@ -215,3 +219,11 @@ td small.miss { display: flex; align-items: center; gap: 4px; margin-top: 2px; c
 .player-card-download,.player-card-retry{border:1px solid var(--line);border-radius:8px;background:#ffffff13;color:var(--text);padding:10px 16px;font-weight:600;min-height:44px}
 .player-card-dialog [hidden]{display:none}
 @media(max-width:480px){.player-card-dialog{padding:14px}.player-card-dialog-top h2{font-size:19px}}
+
+/* На телефонах карточка доступна прямо под именем; на ПК — отдельным столбцом. */
+.match-card-mobile { display: none; }
+@media (max-width: 700px) {
+  .team .match-card-column { display: none; }
+  .team .match-card-mobile { display: block; margin-top: 7px; }
+  .team .match-card-mobile .player-card-button { min-height: 36px; padding: 5px 10px; font-size: 13px; }
+}

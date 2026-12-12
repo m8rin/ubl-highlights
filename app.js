@@ -355,10 +355,12 @@ const missText = count => `часть бросков без видео (${count}
 function teamTable(team, stats, redraw, game) {
   const cols = stats ? COLUMNS : COLUMNS.slice(0, 2);
   const head = h('tr', {}, ...cols.map(col => h('th', { scope: 'col', class: col.key === 'name' ? 'sticky p l' : col.key === 'number' ? 'sticky n' : '', 'aria-sort': state.sort.key === col.key ? (state.sort.dir > 0 ? 'ascending' : 'descending') : null },
-    h('button', { type: 'button', on: { click: () => { state.sort = { key: col.key, dir: state.sort.key === col.key ? -state.sort.dir : col.key === 'name' || col.key === 'number' ? 1 : -1 }; redraw(); } } }, col.label))), h('th', { scope: 'col', class: 'vid' }, 'Видео'));
+    h('button', { type: 'button', on: { click: () => { state.sort = { key: col.key, dir: state.sort.key === col.key ? -state.sort.dir : col.key === 'name' || col.key === 'number' ? 1 : -1 }; redraw(); } } }, col.label))), h('th', { scope: 'col', class: 'match-card-column' }, 'Карточка'), h('th', { scope: 'col', class: 'vid' }, 'Видео'));
   const rows = sorted(team.players).map(p => h('tr', {},
-    h('td', { class: 'num sticky n' }, p.number || '—'), h('td', { class: 'name l sticky p' }, profileLink('player', p.name), p.missing > 0 ? h('small', { class: 'miss', title: missText(p.missing) }, warnIcon(), missText(p.missing)) : null),
+    h('td', { class: 'num sticky n' }, p.number || '—'), h('td', { class: 'name l sticky p' }, profileLink('player', p.name), p.missing > 0 ? h('small', { class: 'miss', title: missText(p.missing) }, warnIcon(), missText(p.missing)) : null,
+      h('div', { class: 'match-card-mobile' }, playerCardButton({ game, team, player: p, opponent: game.teams.find(other => other !== team) }))),
     ...(stats ? cells(p).map(([content, cls]) => h('td', { class: cls }, content)) : []),
+    h('td', { class: 'match-card-column' }, playerCardButton({ game, team, player: p, opponent: game.teams.find(other => other !== team) })),
     h('td', { class: 'vid' }, safeUrl(p.url) ? h('a', { class: 'play', href: p.url, target: '_blank', rel: 'noopener', 'aria-label': `Смотреть хайлайты: ${p.name}`, on: { click: () => window.hlAnalytics?.video(game, team, p), auxclick: event => { if (event.button === 1) window.hlAnalytics?.video(game, team, p); } } }, h('span', { 'aria-hidden': 'true' }, '▶'), 'Смотреть')
       : p.missing > 0 ? h('span', { class: 'nov', title: missText(p.missing), 'aria-label': missText(p.missing) }, warnIcon(), String(p.missing)) : null)));
   const all = team.players;
@@ -366,7 +368,7 @@ function teamTable(team, stats, redraw, game) {
     h('td', {}, String(sum(all, p => num(p.points)))),
     ...[['fg2', 'fg2a'], ['fg3', 'fg3a']].map(([k, a]) => h('td', {}, made(sum(all, p => num(p[k])), all.some(p => num(p[a]) !== null) ? sum(all, p => num(p[a])) : null))),
     h('td', {}, made(sum(all, p => COLUMNS[5].get(p)), all.some(p => attempts(p, 'fg2a', 'fg3a') !== null) ? sum(all, p => attempts(p, 'fg2a', 'fg3a')) : null)),
-    h('td', {}, made(sum(all, p => num(p.ft)), all.some(p => num(p.fta) !== null) ? sum(all, p => num(p.fta)) : null)), h('td', { class: 'vid' }))) : null;
+    h('td', {}, made(sum(all, p => num(p.ft)), all.some(p => num(p.fta) !== null) ? sum(all, p => num(p.fta)) : null)), h('td', { class: 'match-card-column' }), h('td', { class: 'vid' }))) : null;
   return h('section', { class: 'team' },
     h('h3', {}, h('a', { class: 'profile-link', href: profileRoute('team', team.name) }, teamName(team))),
     h('div', { class: 'scroll' }, h('table', {}, h('thead', {}, head), h('tbody', {}, ...rows), total)));
@@ -386,7 +388,11 @@ function renderGame(game) {
     h('a', { class: 'back', href: state.listRoute }, '← Все игры'),
     h('section', { class: 'hero', vars: colorVars(game.division) },
       h('div', { class: 'hero-head' }, h('span', { class: 'badge' }, h('i'), divOf(game.division).name), matchDateTime(game)),
-      a && b ? h('div', { class: 'versus' }, side(a, b), h('div', { class: 'colon' }, ':'), side(b, a)) : h('h2', { class: 'title' }, game.title)),
+      a && b ? h('div', { class: 'versus' }, side(a, b), h('div', { class: 'colon' }, ':'), side(b, a)) : h('h2', { class: 'title' }, game.title),
+      h('div', { class: 'full-stats' }, h('a', {
+        href: `https://ufa.ilovebasket.ru/games/${encodeURIComponent(game.gameId)}?apiUrl=https%3A%2F%2Freg.infobasket.su#protocol`,
+        target: '_blank', rel: 'noopener noreferrer',
+      }, 'Полная статистика на ufa.ilovebasket.ru ↗'))),
     game.missing > 0 ? h('aside', { class: 'warn', role: 'note' }, warnIcon(), h('p', {}, h('b', {}, 'Часть хайлайтов отсутствует или нарезана неточно: '),
       'обнаружены проблемы со статистикой, таймкоды бросков не совпадают с трансляцией')) : null,
     tables);

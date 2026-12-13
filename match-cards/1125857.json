@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "gameId": 1125857,
+  "date": "2026-12-13",
+  "time": "11:30",
+  "division": "razvitie",
+  "stats": {
+    "teams": [
+      {
+        "name": "LEO",
+        "score": 58,
+        "logo": "assets/cards/match/8c228fc5d3830867ae39740847f152716be480c2e59e82dae1bfc69a920def73.png"
+      },
+      {
+        "name": "Башнефть-Добыча",
+        "score": 84,
+        "logo": "assets/cards/match/686243c2fbd73049d8b1c0a673e25d481e715d913395aa312bd3a7e03393b2e1.png"
+      }
+    ],
+    "periods": [
+      "15:28",
+      "16:17",
+      "13:19",
+      "14:20"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "40%",
+          "67%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "19%",
+          "15%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "50%",
+          "36%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "47",
+          "57"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "11",
+          "21"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Крустс",
+            "firstName": "Степан",
+            "value": "26",
+            "photo": "assets/cards/match/a35c768d9fa16981d3ce7810506a96f9c1ce6711e571b60458cd1c5630d7fa75.jpg"
+          },
+          {
+            "lastName": "Кудачкин",
+            "firstName": "Игорь",
+            "value": "22",
+            "photo": "assets/cards/match/482b0d3665847a141c174dc6e20e94b9f3e6f6dd120766f2f21b210b7dfee6a0.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Носорев",
+            "firstName": "Владислав",
+            "value": "8",
+            "photo": "assets/cards/match/45753436b65dff9e99194e37a13eede53d799223974ad6b13060fb045c9e6718.jpg"
+          },
+          {
+            "lastName": "Баянов",
+            "firstName": "Тимур",
+            "value": "13",
+            "photo": "assets/cards/match/a09d2ded85b80c9adb77296a0cd867334d82fd99ad7f0d9292709e7490675264.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Туктаров",
+            "firstName": "Артур",
+            "value": "5",
+            "photo": "assets/cards/match/24f914fe571ead994e70dec815cee5110f6bdf4a40830c70927eff4aa129726c.jpg"
+          },
+          {
+            "lastName": "Архипов",
+            "firstName": "Михаил",
+            "value": "6",
+            "photo": "assets/cards/match/e3e53bc22acffb6ea9a36bbf59d9027a21a934acc829a8f4195029cc288b8880.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

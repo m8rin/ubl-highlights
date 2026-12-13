@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "gameId": 1125858,
+  "date": "2026-12-13",
+  "time": "10:00",
+  "division": "razvitie",
+  "stats": {
+    "teams": [
+      {
+        "name": "Старички",
+        "score": 63,
+        "logo": "assets/cards/match/b13cc18c9961796229ae173c6df033e91f899b2bfd30fac5404876c404b64ed2.png"
+      },
+      {
+        "name": "Динамо-юниор",
+        "score": 102,
+        "logo": "assets/cards/match/4689c98cfde05ae8a45556f656079e893bc7f3bf517e690e3c2eb5a8a9470be7.png"
+      }
+    ],
+    "periods": [
+      "15:21",
+      "12:23",
+      "27:24",
+      "9:34"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "48%",
+          "57%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "33%",
+          "37%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "60%",
+          "73%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "37",
+          "42"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "19",
+          "32"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Сурин",
+            "firstName": "Владислав",
+            "value": "15",
+            "photo": "assets/cards/match/f463bcf33c6d422c0ba485fb88b4c304e8abe560c1c72d27079df6abb0bd1b9a.jpg"
+          },
+          {
+            "lastName": "Гуреев",
+            "firstName": "Дмитрий",
+            "value": "29",
+            "photo": "assets/cards/match/e33eb34abeea4656fb82bfcad72048b71bc330b0ace43f7db6c144575be1583a.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Камалетдинов",
+            "firstName": "Артур",
+            "value": "10",
+            "photo": "assets/cards/match/b8e79c7b3b8b59a6e49920858c974e698142e9835bd410520c3ec879efb2adcc.jpg"
+          },
+          {
+            "lastName": "Жаданов",
+            "firstName": "Максим",
+            "value": "8",
+            "photo": "assets/cards/match/05770d2588f2deb5e0c670afb087f30fa4f27e262299c4d73ae236a059a356b3.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Назмутдинов",
+            "firstName": "Иван",
+            "value": "5",
+            "photo": "assets/cards/match/5b37c9a90519f2b87a9adb131cde785baf6cbbc6490ed821bb7c8d4775200e25.jpg"
+          },
+          {
+            "lastName": "Жаданов",
+            "firstName": "Максим",
+            "value": "6",
+            "photo": "assets/cards/match/05770d2588f2deb5e0c670afb087f30fa4f27e262299c4d73ae236a059a356b3.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

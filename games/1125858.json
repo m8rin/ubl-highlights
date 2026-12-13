@@ -1,0 +1,269 @@
+{
+  "date": "2026-12-13",
+  "gameId": 1125858,
+  "title": "Старички – Динамо-юниор",
+  "teams": [
+    {
+      "name": "Старички",
+      "score": 63,
+      "players": [
+        {
+          "number": "5",
+          "name": "Спрудс Янис",
+          "points": 13,
+          "fg2": 5,
+          "fg2a": 8,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 3,
+          "fta": 4,
+          "url": "https://yadi.sk/i/KxlUlnsTGcSFpg"
+        },
+        {
+          "number": "7",
+          "name": "Карпенко Тимофей",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "11",
+          "name": "Кулай Павел",
+          "points": 3,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 4,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/7S7C0ND1QsTjMg"
+        },
+        {
+          "number": "15",
+          "name": "Яровиков Антон",
+          "points": 11,
+          "fg2": 0,
+          "fg2a": 4,
+          "fg3": 3,
+          "fg3a": 7,
+          "ft": 2,
+          "fta": 4,
+          "url": "https://yadi.sk/i/DMkAUzdIPKufqQ"
+        },
+        {
+          "number": "23",
+          "name": "Сурин Владислав",
+          "points": 15,
+          "fg2": 0,
+          "fg2a": 4,
+          "fg3": 5,
+          "fg3a": 14,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/fYgs8OkRDU_Kdw"
+        },
+        {
+          "number": "26",
+          "name": "Давлетбаев Альфред",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/g0PjaTkCdyv3rA"
+        },
+        {
+          "number": "42",
+          "name": "Овсиенко Андрей",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "52",
+          "name": "Камалетдинов Артур",
+          "points": 11,
+          "fg2": 4,
+          "fg2a": 5,
+          "fg3": 1,
+          "fg3a": 4,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/U8VNR2ksSqMlpw"
+        },
+        {
+          "number": "55",
+          "name": "Назмутдинов Иван",
+          "points": 6,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 2,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/5sATJraBDAcmSw"
+        }
+      ]
+    },
+    {
+      "name": "Динамо-юниор",
+      "score": 102,
+      "players": [
+        {
+          "number": "3",
+          "name": "Сизов Илья",
+          "points": 7,
+          "fg2": 1,
+          "fg2a": 4,
+          "fg3": 1,
+          "fg3a": 3,
+          "ft": 2,
+          "fta": 3,
+          "url": "https://yadi.sk/i/1l0IfMDHsSe9PQ"
+        },
+        {
+          "number": "4",
+          "name": "Гуреев Дмитрий",
+          "points": 29,
+          "fg2": 5,
+          "fg2a": 8,
+          "fg3": 6,
+          "fg3a": 11,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/1iCmGThREgBuwg"
+        },
+        {
+          "number": "6",
+          "name": "Варнавский Константин",
+          "points": 28,
+          "fg2": 5,
+          "fg2a": 8,
+          "fg3": 5,
+          "fg3a": 13,
+          "ft": 3,
+          "fta": 3,
+          "url": "https://yadi.sk/i/axNqjCPlq9euNQ"
+        },
+        {
+          "number": "12",
+          "name": "Осокин Степан",
+          "points": 5,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 1,
+          "fg3a": 4,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/YLjsbmPfCjx7fg"
+        },
+        {
+          "number": "15",
+          "name": "Зыкин Никита",
+          "points": 2,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 4,
+          "ft": 2,
+          "fta": 3
+        },
+        {
+          "number": "18",
+          "name": "Лизунков Денис",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/9E5pbAxKNXBwZA"
+        },
+        {
+          "number": "19",
+          "name": "Бураков Александр",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/L3B_7D3-H7IHTw"
+        },
+        {
+          "number": "22",
+          "name": "Жаданов Максим",
+          "points": 10,
+          "fg2": 5,
+          "fg2a": 7,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/JJfmAVwmyMjwMg"
+        },
+        {
+          "number": "32",
+          "name": "Валиахметов Урал",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 5,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/PIzn03EeSUPyIg"
+        },
+        {
+          "number": "41",
+          "name": "Коновалов Егор",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/fhEqgiAS0N4KkQ"
+        },
+        {
+          "number": "45",
+          "name": "Казаков Никита",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 1,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/qoX90GRfv-IVyw"
+        },
+        {
+          "number": "69",
+          "name": "Абдрафиков Данир",
+          "points": 6,
+          "fg2": 3,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/u-chP9F2tCdoYg"
+        }
+      ]
+    }
+  ],
+  "division": "razvitie"
+}

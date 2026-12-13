@@ -21,7 +21,7 @@ function app(fetch = async () => { throw new Error('offline'); }, browser = {}) 
     window: { addEventListener() {}, scrollTo() {} }, location: { hash: '#/' }, requestAnimationFrame() {}, fetch, AbortSignal, console, ...browser,
   });
   vm.runInContext(source, context);
-  return { ...vm.runInContext('({ state, normalize, gameTime, compareGames, enrichGame, enrichGames, calendarFor, renderList, renderResults, renderGame, sorted, render, profileKey, profileRoute, collectProfiles, playerTotals, renderPlayer, renderTeam, renderDirectory, ensureAllGames, loadGame, shareProfile })', context), root };
+  return { ...vm.runInContext('({ state, normalize, gameTime, compareGames, enrichGame, enrichGames, calendarFor, renderList, renderResults, renderGame, sorted, render, profileKey, profileRoute, collectProfiles, playerTotals, renderPlayer, renderTeam, renderDirectory, ensureAllGames, loadGame, shareProfile, ensureProfileIndex, favoriteButton, favoriteGame, leaderboardRows, updateBadge })', context), root };
 }
 const json = value => ({ ok: true, json: async () => value });
 const game = (gameId = 1, extra = {}) => ({ gameId, date: '2026-11-29', teams: [{ name: 'Дом', score: 56 }, { name: 'Гости', score: 87 }], ...extra });
@@ -427,4 +427,60 @@ test('кнопка инфографики передаёт открытый ма
   api.renderGame(fixture);
   const button=nodesIn(api.root).find(node=>node.tag==='button'&&textIn(node)==='Инфографика матча');
   assert.ok(button);button.events.click();assert.equal(calls.length,1);assert.equal(calls[0],fixture);
+});
+
+test('ID: тёзки разделены, изменение имени не разделяет игрока, ссылки используют ID', () => {
+  const api=app();
+  const fixtures=[game(1,{teams:[{name:'Дом',players:[{name:'Иванов Иван',personId:11,points:5,aliases:['Старая фамилия Иван']},{name:'Иванов Иван',personId:22,points:8}]}]}),
+    game(2,{date:'2026-11-28',teams:[{name:'Гости',players:[{name:'Иванов И.',personId:11,points:7}]}]})];
+  api.state.index=fixtures.map(g=>api.normalize(g,g.gameId));
+  for(const g of fixtures)api.state.games.set(String(g.gameId),api.normalize(g,g.gameId));
+  const profiles=api.collectProfiles().players;
+  assert.equal(api.profileRoute('player','Старая фамилия Иван'),'#/player/11');
+  assert.equal(profiles.size,2);assert.equal(profiles.get('11').entries.length,2);assert.equal(profiles.get('22').entries.length,1);
+  assert.equal(api.profileRoute('player','Иванов Иван',22),'#/player/22');
+  assert.equal(api.profileRoute('player','Иванов И.'),'#/player/11');
+  assert.notEqual(api.profileRoute('player','Иванов Иван'),'#/player/11','неоднозначное имя не выбирает одного тёзку');
+});
+
+test('индекс: профиль открывается двумя запросами, без загрузки отдельных файлов матчей', async()=>{
+  const calls=[],raw=game(1,{teams:[{name:'Дом',players:[{personId:11,name:'Игрок Иван',points:7,photo:'assets/cards/people/11-1.jpg'}]}]});
+  const api=app(async url=>{calls.push(url);if(url==='games/index.json')return json([game()]);if(url==='profiles/index.json')return json({version:1,games:[raw]});throw Error('Лишний запрос: '+url);},{location:{hash:'#/player/11'}});
+  await api.render();
+  assert.ok(textIn(api.root).includes('Игрок'));assert.deepEqual(calls,['games/index.json','profiles/index.json']);
+});
+
+test('ID: старая ссылка полного тёзки показывает выбор, а не случайный профиль',async()=>{
+  const raw=game(1,{teams:[{name:'Дом',players:[{personId:11,name:'Иванов Иван',points:7}]},{name:'Гости',players:[{personId:22,name:'Иванов Иван',points:8}]}]});
+  const api=app(async url=>json(url==='games/index.json'?[game()]:{version:1,games:[raw]}),{location:{hash:'#/player/'+encodeURIComponent('иванов иван')}});
+  await api.render();assert.ok(textIn(api.root).includes('Выберите игрока'));
+  const links=nodesIn(api.root).filter(n=>n.className==='profile-card directory-card').map(n=>n.attrs.href);
+  assert.deepEqual(links,['#/player/11','#/player/22']);
+});
+
+test('избранное: ID игрока сохраняется, Избранное фильтруют по игроку и команде',()=>{
+  const storage=new Map();const api=app(undefined,{localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)}});
+  const control=api.favoriteButton('player',{name:'Иванов Иван',personId:11});const button=nodesIn(control).find(n=>n.tag==='button');button.events.click();
+  assert.deepEqual(JSON.parse(storage.get('ubl-favorites-v1')).players,['11']);
+  assert.equal(api.favoriteGame(game(1,{teams:[{name:'Дом',players:[{name:'Новое имя',personId:11}]}]})),true);
+  assert.equal(api.favoriteGame(game(2,{teams:[{name:'Дом',players:[{name:'Иванов Иван',personId:22}]}]})),false);
+  const second=app(undefined,{localStorage:{getItem:k=>storage.get(k)||null,setItem(){}}});
+  assert.equal(second.favoriteGame(game(1,{teams:[{name:'Дом',players:[{personId:11,name:'Иванов Иван'}]}]})),true);
+  button.events.click();assert.deepEqual(JSON.parse(storage.get('ubl-favorites-v1')).players,[]);
+});
+
+test('лидеры: отбор по дивизиону и сезону, средние по известным очкам, точность по сумме попыток',()=>{
+  const api=app();
+  const e=(id,division,date,player)=>({game:{gameId:id,division,date},team:{name:'Команда'},player});
+  const profiles=new Map([['1',{key:'1',name:'А',entries:[e(1,'razvitie','2026-10-01',{points:10,fg2:1,fg2a:1,fg3:0,fg3a:0}),e(2,'razvitie','2026-11-01',{points:20,fg2:1,fg2a:9,fg3:0,fg3a:0}),e(3,'start','2026-11-01',{points:100}),e(4,'razvitie','2025-11-01',{points:200})]}],['2',{key:'2',name:'Б',entries:[e(5,'razvitie','2026-10-01',{points:30,fg2:1,fg2a:1,fg3:0,fg3a:0})]}]]);
+  const opts={division:'razvitie',season:'2026',minGames:2,minAttempts:5};
+  const avg=api.leaderboardRows(profiles,{...opts,metric:'average'});assert.equal(avg.length,1);assert.equal(avg[0].value,15);
+  const fg=api.leaderboardRows(profiles,{...opts,metric:'fg'});assert.equal(fg.length,1);assert.equal(fg[0].value,20);assert.equal(fg[0].attempts,10);
+  const total=api.leaderboardRows(profiles,{...opts,metric:'points'});assert.deepEqual(plain(total.map(r=>r.rank)),[1,1]);
+});
+
+test('метки обновления не появляются для неизвестной даты первой публикации',()=>{
+  const api=app();assert.equal(api.updateBadge(game()),null);
+  const updated=api.updateBadge(game(1,{publication:{videosUpdatedAt:new Date().toISOString()}}));assert.equal(textIn(updated),'Видео добавлено');
+  const old=api.updateBadge(game(1,{publication:{videosUpdatedAt:'2020-01-01'}}));assert.equal(old,null);
 });

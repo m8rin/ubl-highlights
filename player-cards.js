@@ -20,14 +20,14 @@
   async function open(entry,kind='player'){
     ensureDialog();activeRequest?.abort();release();activeRequest=new AbortController();const current=++revision;
     image.hidden=true;download.hidden=true;download.removeAttribute('href');retry.hidden=true;
-    dialog.setAttribute('aria-label',kind==='match'?'Инфографика матча':'Карточка игрока');
-    if(!dialog.open)dialog.showModal();status.textContent=kind==='match'?'Создаём инфографику матча…':'Создаём карточку игрока…';dialog.setAttribute('aria-busy','true');
+    dialog.setAttribute('aria-label',kind==='match'?'Инфографика матча':kind==='period'?'Карточка за период':'Карточка игрока');
+    if(!dialog.open)dialog.showModal();status.textContent=kind==='match'?'Создаём инфографику матча…':kind==='period'?'Создаём карточку за период…':'Создаём карточку игрока…';dialog.setAttribute('aria-busy','true');
     try{
-      modules[kind]??=import(kind==='match'?'./assets/cards/match-render.js':'./assets/cards/render.js').catch(e=>{modules[kind]=null;throw e;});
+      modules[kind]??=import(kind==='match'?'./assets/cards/match-render.js':kind==='period'?'./assets/cards/period-render.js':'./assets/cards/render.js').catch(e=>{modules[kind]=null;throw e;});
       const {generate}=await modules[kind];
       const result=await generate(entry,AbortSignal.any([AbortSignal.timeout(60000),activeRequest.signal]));
       if(current!==revision)return;
-      objectUrl=URL.createObjectURL(result.blob);image.alt=kind==='match'?'Инфографика матча':`Статистика: ${entry.player.name} за матч`;image.src=objectUrl;await image.decode();
+      objectUrl=URL.createObjectURL(result.blob);image.alt=kind==='match'?'Инфографика матча':kind==='period'?`Статистика за период: ${entry.profile.name}`:`Статистика: ${entry.player.name} за матч`;image.src=objectUrl;await image.decode();
       if(current!==revision)return;
       image.hidden=false;download.href=objectUrl;download.download=result.filename;download.hidden=false;
       status.textContent=kind==='match'||result.hasPhoto?'':'Фото игрока в источнике отсутствует.';
@@ -39,4 +39,5 @@
   }
   window.ublPlayerCards={available:true,open};
   window.ublMatchCards={open:game=>open({game},'match')};
+  window.ublPeriodCards={open:entry=>open(entry,'period')};
 })();

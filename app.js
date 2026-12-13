@@ -7,6 +7,8 @@ const DIVS = {
   razvitie: { name: 'Развитие', color: '#22d3ee', on: '#062033' },
   start: { name: 'Старт', color: '#ff7a2f', on: '#062033' },
 };
+// Temporarily hidden while the presentation is being refined.
+const FEATURES = { leaders: false, periodCards: false };
 const NO_DIV = { name: 'Без дивизиона', color: '#8aa0bd', on: '#062033' };
 const divOf = key => DIVS[key] ?? (key ? { ...NO_DIV, name: key } : NO_DIV);
 const app = document.getElementById('app');
@@ -106,7 +108,7 @@ function normalize(raw, gameId) {
     name: String(team?.name ?? ''), score: num(team?.score), teamId: team?.teamId, logo: team?.logo,
     players: (Array.isArray(team?.players) ? team.players : []).map(p => ({ ...p, number: String(p?.number ?? ''), name: String(p?.name ?? ''), missing: num(p?.missing) ?? 0 })),
   }));
-  return { gameId: raw?.gameId ?? gameId, date: String(raw?.date ?? ''), time: gameTime(raw?.time), title: String(raw?.title ?? ''), division: raw?.division || '', missing: num(raw?.missing) ?? 0, teams };
+  return { publication: raw?.publication, gameId: raw?.gameId ?? gameId, date: String(raw?.date ?? ''), time: gameTime(raw?.time), title: String(raw?.title ?? ''), division: raw?.division || '', missing: num(raw?.missing) ?? 0, teams };
 }
 /** Дополняет старые публикации временем по Уфе и эмблемами, не меняя счёт и статистику. */
 async function enrichGame(game) {
@@ -194,7 +196,7 @@ function gameCard(game, found) {
     h('div', { class: 'card-head' }, h('span', {}, divOf(game.division).name), matchDateTime(game)),
     h('div', { class: 'card-body' },
       a && b ? [side(a, b), side(b, a)] : h('p', { class: 'title' }, game.title || `Матч ${game.gameId}`),
-      found ? h('p', { class: 'found' }, `Игрок: ${found}`) : null));
+      updateBadge(game), found ? h('p', { class: 'found' }, `Игрок: ${found}`) : null));
 }
 /** Совпадение запроса с командой/названием или (если игры уже загружены) с игроком; возвращает `true` или имя игрока. */
 function matches(game, query) {
@@ -227,6 +229,7 @@ function renderResults(box, index, divKey, hydrate = true) {
   const available = index.filter(game => inDivision(game, divKey) && (state.date === 'all' || game.date === state.date)).sort(compareGames);
   const rows = available.map(game => ({ game, found: matches(game, query) })).filter(row => row.found);
   if (hydrate) void enrichGames(available).then(() => { if (box.isConnected) renderResults(box, index, divKey, false); });
+  if (!rows.length && state.onlyFavorites && !available.length) { box.replaceChildren(); return; }
   if (!rows.length) { box.replaceChildren(h('p', { class: 'note' }, query ? 'Ничего не найдено.' : 'В этом дивизионе пока нет игр.')); return; }
   const days = new Map();
   for (const row of rows) days.set(row.game.date, [...days.get(row.game.date) ?? [], row]);
@@ -258,6 +261,7 @@ function renderList(index, divKey) {
     view(stateBox('Игры появятся после первой публикации', 'Здесь будут матчи УБЛ со счётом, статистикой и хайлайтами игроков.'));
     return;
   }
+  if (state.onlyFavorites) index = index.filter(favoriteGame);
   const known = tabsFor(index);
   if (!known.some(tab => tab.key === divKey)) divKey = 'all';
   if (state.division !== divKey) state.date = 'all';
@@ -283,19 +287,26 @@ function renderList(index, divKey) {
   input.addEventListener('input', async () => {
     state.query = input.value;
     renderResults(results, index, divKey);
-    if (fold(state.query.trim()).length >= 2 && !state.all) { await ensureAllGames(); if (input.isConnected) renderResults(results, index, divKey); }
+    if (fold(state.query.trim()).length >= 2 && !state.all) { await ensureProfileIndex(); if (input.isConnected) renderResults(results, index, divKey); }
   });
   view(
     sectionNav('games'),
+    h('div', { class: 'my-matches-control' }, h('button', { type: 'button', class: 'profile-button', 'aria-pressed': String(!!state.onlyFavorites), on: { click: async () => {
+      state.onlyFavorites = !state.onlyFavorites; state.date = 'all';
+      const route = location.hash;
+      try { await ensureProfileIndex(); if (location.hash === route) renderList(state.index, divKey); } catch (error) { if (location.hash === route) failure(error); }
+    } } }, state.onlyFavorites ? '★ Избранное' : '☆ Избранное'), h('span', { class: 'profile-note' }, state.onlyFavorites ? 'Показаны только матчи избранных игроков и команд. Чтобы увидеть все матчи, нажмите «Избранное» ещё раз.' : 'Игроки и команды из избранного')),
+    state.onlyFavorites && !index.length ? h('p', { class: 'note' }, 'Пока нет подходящих матчей. Добавьте игрока или команду в избранное кнопкой ☆ в профиле.') : null,
     h('nav', { class: 'tabs', 'aria-label': 'Дивизионы' }, ...known.map(tab => h('a', { class: 'tab', href: tab.key === 'all' ? '#/' : `#/division/${tab.key}`, vars: tab.key === 'all' ? { '--c': '#ffffff', '--on': '#00244d' } : colorVars(tab.div), 'aria-current': tab.key === divKey ? 'page' : null },
       tab.key === 'all' ? null : h('i'), tab.label, h('em', {}, String(tab.count))))),
     calendarBox,
     h('label', { class: 'search' }, searchIcon(), input),
     results);
   renderResults(results, index, divKey);
-  if (state.query.trim().length >= 2) void ensureAllGames().then(() => { if (results.isConnected) renderResults(results, index, divKey); });
+  if (state.query.trim().length >= 2) void ensureProfileIndex().then(() => { if (results.isConnected) renderResults(results, index, divKey); }).catch(() => {});
   window.scrollTo(0, state.back ? state.scroll : 0);
   state.back = false;
+  if (!state.profileIndex) void ensureProfileIndex().then(() => { if (results.isConnected) renderResults(results, index, divKey); }).catch(() => {});
 }
 /** Иконка-предупреждение (треугольник с восклицательным знаком). */
 function warnIcon() {
@@ -356,7 +367,7 @@ function teamTable(team, stats, redraw, game) {
   const head = h('tr', {}, ...cols.map(col => h('th', { scope: 'col', class: col.key === 'name' ? 'sticky p l' : col.key === 'number' ? 'sticky n' : '', 'aria-sort': state.sort.key === col.key ? (state.sort.dir > 0 ? 'ascending' : 'descending') : null },
     h('button', { type: 'button', on: { click: () => { state.sort = { key: col.key, dir: state.sort.key === col.key ? -state.sort.dir : col.key === 'name' || col.key === 'number' ? 1 : -1 }; redraw(); } } }, col.label))), h('th', { scope: 'col', class: 'match-card-column' }, 'Карточка'), h('th', { scope: 'col', class: 'vid' }, 'Видео'));
   const rows = sorted(team.players).map(p => h('tr', {},
-    h('td', { class: 'num sticky n' }, p.number || '—'), h('td', { class: 'name l sticky p' }, profileLink('player', p.name), p.missing > 0 ? h('small', { class: 'miss', title: missText(p.missing) }, warnIcon(), missText(p.missing)) : null,
+    h('td', { class: 'num sticky n' }, p.number || '—'), h('td', { class: 'name l sticky p' }, profileLink('player', p.name, p.personId), p.missing > 0 ? h('small', { class: 'miss', title: missText(p.missing) }, warnIcon(), missText(p.missing)) : null,
       h('div', { class: 'match-card-mobile' }, playerCardButton({ game, team, player: p, opponent: game.teams.find(other => other !== team) }))),
     ...(stats ? cells(p).map(([content, cls]) => h('td', { class: cls }, content)) : []),
     h('td', { class: 'match-card-column' }, playerCardButton({ game, team, player: p, opponent: game.teams.find(other => other !== team) })),
@@ -392,7 +403,7 @@ function renderGame(game) {
         href: `https://ufa.ilovebasket.ru/games/${encodeURIComponent(game.gameId)}?apiUrl=https%3A%2F%2Freg.infobasket.su#protocol`,
         target: '_blank', rel: 'noopener noreferrer',
       }, 'Полная статистика на ufa.ilovebasket.ru ↗'),
-      h('div', { class: 'match-infographic' }, h('button', { type: 'button', class: 'profile-button', on: { click: () => window.ublMatchCards?.open(game) } }, 'Инфографика матча')))),
+      h('div', { class: 'match-infographic' }, h('button', { type: 'button', class: 'profile-button', on: { click: () => window.ublMatchCards?.open(game) } }, 'Инфографика матча'))), matchUpdated(game)),
     game.missing > 0 ? h('aside', { class: 'warn', role: 'note' }, warnIcon(), h('p', {}, h('b', {}, 'Часть хайлайтов отсутствует или нарезана неточно: '),
       'обнаружены проблемы со статистикой, таймкоды бросков не совпадают с трансляцией')) : null,
     tables);
@@ -402,18 +413,190 @@ function renderGame(game) {
 /* ---------- Игроки и команды ---------- */
 
 const profileKey = name => fold(name).trim().replace(/\s+/g, ' ');
-const profileRoute = (kind, name) => `#/${kind}/${encodeURIComponent(profileKey(name))}`;
-const profileLink = (kind, name) => h('a', { class: 'profile-link', href: profileRoute(kind, name) }, name);
+const stableId = value => Number.isSafeInteger(Number(value)) && Number(value) > 0 ? String(Number(value)) : '';
+const seasonOf = date => { const [year, month] = date.split('-').map(Number); return String(month >= 9 ? year : year - 1); };
+const seasonTitle = year => `${year}–${String(Number(year) + 1).slice(2)}`;
+const profileNames = new Map();
+let favorites = { players: [], teams: [] };
+let favoritesSaved = true;
+try {
+  const saved = JSON.parse(localStorage.getItem('ubl-favorites-v1'));
+  for (const key of ['players', 'teams']) if (Array.isArray(saved?.[key])) favorites[key] = [...new Set(saved[key].filter(v => typeof v === 'string').slice(0, 500))];
+} catch { /* Нет хранилища — избранное доступно в текущей вкладке. */ }
+function identityFor(name, id) {
+  const known = stableId(id), aliases = profileNames.get(profileKey(name));
+  return known || (aliases?.size === 1 ? [...aliases][0] : profileKey(name));
+}
+function favoriteButton(kind, profile) {
+  const key = kind === 'player' ? identityFor(profile.name, profile.personId) : profileKey(profile.name);
+  const collection = kind === 'player' ? 'players' : 'teams';
+  const status = h('span', { class: 'favorite-status', role: 'status' });
+  const button = h('button', { type: 'button', class: 'favorite-button' });
+  const draw = () => {
+    const active = favorites[collection].includes(key);
+    button.replaceChildren(active ? '★ В избранном' : '☆ В избранное');
+    button.setAttribute('aria-pressed', String(active));
+    button.setAttribute('aria-label', `${active ? 'Убрать из избранного' : 'В избранное'}: ${profile.name}`);
+  };
+  button.addEventListener('click', () => {
+    favorites[collection] = favorites[collection].includes(key) ? favorites[collection].filter(v => v !== key) : [...favorites[collection], key];
+    try { localStorage.setItem('ubl-favorites-v1', JSON.stringify(favorites)); favoritesSaved = true; }
+    catch { favoritesSaved = false; }
+    status.replaceChildren(favoritesSaved ? 'Избранное обновлено' : 'Сохранено только в этой вкладке: хранилище недоступно');
+    draw();
+  });
+  draw();
+  return h('div', { class: 'favorite-control' }, button, status);
+}
+function favoriteGame(game) {
+  const detail = state.games.get(String(game.gameId)) || game;
+  return detail.teams.some(team => favorites.teams.includes(profileKey(team.name)) || (team.players ?? []).some(p => favorites.players.includes(identityFor(p.name, p.personId))));
+}
+async function ensureProfileIndex() {
+  if (state.profileIndex) return state.profileIndex;
+  state.profileIndex = (async () => {
+    const index = await loadIndex();
+    try {
+      const data = await load('profiles/index.json');
+      if (data.version !== 1 || !Array.isArray(data.games) || data.games.length !== index.length) throw Error('Неполный индекс профилей');
+      const published = new Map(index.map(g => [String(g.gameId), g.date]));
+      const seen = new Set();
+      const games = data.games.map(raw => {
+        const key = String(raw.gameId);
+        if (seen.has(key) || published.get(key) !== raw.date) throw Error('Индекс профилей устарел');
+        seen.add(key); return normalize(raw, raw.gameId);
+      });
+      for (const game of games) state.games.set(String(game.gameId), game);
+      state.all = Promise.resolve(); state.allSettled = true;
+    } catch { await ensureAllGames(); }
+    return collectProfiles();
+  })().catch(error => { state.profileIndex = null; throw error; });
+  return state.profileIndex;
+}
+async function enrichPlayerIdentities(game) {
+  try {
+    const snapshot = await load(`cards/${game.gameId}.json`);
+    if (String(snapshot.gameId) !== String(game.gameId) || snapshot.date !== game.date) return;
+    for (const team of game.teams) {
+      const teams = snapshot.teams?.filter(t => profileKey(t.name) === profileKey(team.name));
+      if (teams?.length !== 1) continue;
+      for (const p of team.players) {
+        const rows = teams[0].players.filter(s => stableId(p.personId) ? stableId(s.personId) === stableId(p.personId) : profileKey(`${s.lastName} ${s.firstName}`) === profileKey(p.name) && (!p.number || Number(s.number) === Number(p.number)));
+        if (rows.length === 1 && stableId(rows[0].personId)) p.personId = Number(rows[0].personId);
+      }
+    }
+  } catch { /* При недоступной выгрузке остаются совместимые ссылки по имени. */ }
+}
+function updateBadge(game) {
+  const meta = state.games.get(String(game.gameId))?.publication || game.publication;
+  const recent = date => { const age = Date.now() - Date.parse(date); return age >= 0 && age < 7 * 86400000; };
+  if (recent(meta?.videosUpdatedAt)) return h('span', { class: 'update-badge' }, 'Видео добавлено');
+  if (recent(meta?.publishedAt)) return h('span', { class: 'update-badge' }, meta.videos?.length ? 'Новые хайлайты' : 'Новый матч');
+  return null;
+}
+function matchUpdated(game) {
+  const date = game.publication?.updatedAt;
+  if (!Number.isFinite(Date.parse(date))) return null;
+  return h('p', { class: 'match-updated' }, 'Обновлено: ', new Date(date).toLocaleString('ru-RU', { timeZone: 'Asia/Yekaterinburg', dateStyle: 'short', timeStyle: 'short' }));
+}
+function periodCardControls(profile) {
+  const kind = h('select', { 'aria-label': 'Тип периода' }, h('option', { value: 'month' }, 'Месяц'), h('option', { value: 'season' }, 'Сезон'));
+  const period = h('select', { 'aria-label': 'Период карточки' });
+  const division = h('select', { 'aria-label': 'Дивизион карточки' });
+  const team = h('select', { 'aria-label': 'Команда карточки' });
+  const status = h('p', { class: 'profile-note', role: 'status' });
+  const form = h('div', { class: 'feature-controls' });
+  const label = (text, control) => h('label', {}, h('span', {}, text), control);
+  let selectedKind = 'month';
+  const periods = () => {
+    const values = [...new Set(profile.entries.map(e => selectedKind === 'month' ? e.game.date.slice(0, 7) : seasonOf(e.game.date)))].sort().reverse();
+    period.replaceChildren(...values.map(value => h('option', { value }, selectedKind === 'month' ? new Date(value + '-15T12:00:00Z').toLocaleDateString('ru-RU', { month: 'long', year: 'numeric', timeZone: 'UTC' }) : seasonTitle(value))));
+  };
+  const periodValue = () => period.value || (selectedKind === 'month' ? profile.entries[0].game.date.slice(0, 7) : seasonOf(profile.entries[0].game.date));
+  const selectedEntries = () => profile.entries.filter(e => (selectedKind === 'month' ? e.game.date.slice(0, 7) : seasonOf(e.game.date)) === periodValue());
+  const teams = () => {
+    const values = [...new Set(selectedEntries().filter(e => e.game.division === division.value).map(e => e.team.name))];
+    team.replaceChildren(h('option', { value: '' }, 'Все команды'), ...values.map(value => h('option', { value }, value)));
+    status.replaceChildren('На карточке — суммы по опубликованным матчам выбранного периода.');
+  };
+  const divisions = () => {
+    const values = [...new Set(selectedEntries().map(e => e.game.division))].filter(key => DIVS[key]);
+    division.replaceChildren(...values.map(value => h('option', { value }, divOf(value).name))); teams();
+  };
+  kind.addEventListener('change', () => { selectedKind = kind.value; periods(); divisions(); });
+  period.addEventListener('change', divisions); division.addEventListener('change', teams);
+  const create = h('button', { type: 'button', class: 'profile-button', on: { click: () => window.ublPeriodCards?.open({ profile, period: { kind: selectedKind, value: periodValue(), division: division.value, team: team.value } }) } }, 'Сформировать карточку');
+  periods(); divisions();
+  form.append(label('Тип периода', kind), label('Период', period), label('Дивизион', division), label('Команда', team), create);
+  return h('details', { class: 'period-controls' }, h('summary', {}, 'Карточка за месяц / сезон'), form, status);
+}
+function leaderboardRows(profiles, { division, season, metric, minGames = 3, minAttempts = 20 }) {
+  const ranking = [];
+  for (const profile of profiles.values()) {
+    const entries = profile.entries.filter(e => e.game.division === division && seasonOf(e.game.date) === season);
+    const games = new Set(entries.map(e => e.game.gameId)).size;
+    if (!games) continue;
+    const points = entries.map(e => num(e.player.points)).filter(v => v !== null);
+    let value, attempts = null;
+    if (metric === 'points') { if (!points.length) continue; value = points.reduce((a, b) => a + b, 0); }
+    else if (metric === 'average') { if (games < minGames || points.length < minGames) continue; value = points.reduce((a, b) => a + b, 0) / points.length; }
+    else {
+      const pairs = metric === 'fg2' ? [['fg2','fg2a']] : metric === 'fg3' ? [['fg3','fg3a']] : metric === 'ft' ? [['ft','fta']] : [['fg2','fg2a'],['fg3','fg3a']];
+      const complete = entries.filter(e => pairs.every(pair => pair.every(key => num(e.player[key]) !== null)));
+      attempts = sum(complete, e => sum(pairs, pair => e.player[pair[1]]));
+      if (attempts < minAttempts || attempts === 0) continue;
+      value = sum(complete, e => sum(pairs, pair => e.player[pair[0]])) / attempts * 100;
+    }
+    ranking.push({ profile, entries, games, value, attempts });
+  }
+  ranking.sort((a, b) => b.value - a.value || a.profile.name.localeCompare(b.profile.name, 'ru') || a.profile.key.localeCompare(b.profile.key));
+  for (let i = 0; i < ranking.length; i++) ranking[i].rank = i && Math.abs(ranking[i].value - ranking[i - 1].value) < 1e-9 ? ranking[i - 1].rank : i + 1;
+  return ranking;
+}
+function renderLeaders(profiles) {
+  document.title = 'Лидеры · УБЛ Highlights';
+  const entries = [...profiles.values()].flatMap(p => p.entries);
+  const seasons = [...new Set(entries.map(e => seasonOf(e.game.date)))].sort().reverse();
+  const divisions = Object.keys(DIVS).filter(d => entries.some(e => e.game.division === d));
+  const label = (title, input) => h('label', {}, h('span', {}, title), input);
+  const division = h('select', { 'aria-label': 'Дивизион лидеров' }, ...divisions.map(d => h('option', { value: d }, divOf(d).name)));
+  const season = h('select', { 'aria-label': 'Сезон лидеров' }, ...seasons.map(s => h('option', { value: s }, seasonTitle(s))));
+  const metric = h('select', { 'aria-label': 'Показатель рейтинга' }, ...[['average','Очки за матч'],['points','Очки всего'],['fg','С игры, %'],['fg2','2-очковые, %'],['fg3','3-очковые, %'],['ft','Штрафные, %']].map(([value,title]) => h('option', { value }, title)));
+  const minGames = h('input', { type: 'number', min: 1, max: 100, value: 2, 'aria-label': 'Минимум матчей' });
+  const minAttempts = h('input', { type: 'number', min: 1, max: 10000, value: 20, 'aria-label': 'Минимум попыток' });
+  const box = h('div', { class: 'leaders-results' });
+  const draw = () => {
+    const key = metric.value || 'average';
+    const rows = leaderboardRows(profiles, { division: division.value || divisions[0], season: season.value || seasons[0], metric: key,
+      minGames: Math.max(1, Number(minGames.value) || 2), minAttempts: Math.max(1, Number(minAttempts.value) || 20) });
+    const qualifier = key === 'average' ? `Минимум матчей с очками: ${Math.max(1, Number(minGames.value) || 2)}` : key === 'points' ? 'Сумма очков за выбранный сезон' : `Минимум попыток: ${Math.max(1, Number(minAttempts.value) || 20)}`;
+    box.replaceChildren(h('p', { class: 'profile-note' }, qualifier), rows.length ? h('table', { class: 'leaders-table' },
+      h('thead', {}, h('tr', {}, ...['Место','Игрок','Матчи',key === 'points' ? 'Очки' : key === 'average' ? 'За матч' : 'Точность'].map(t => h('th', { scope: 'col' }, t)))),
+      h('tbody', {}, ...rows.map(row => h('tr', {}, h('td', {}, String(row.rank)), h('td', {},
+        h('a', { class: 'profile-link', href: profileRoute('player', row.profile.name, row.profile.personId) }, row.profile.name),
+        h('small', {}, [...new Set(row.entries.map(e => e.team.name))].join(' · '))), h('td', {}, String(row.games)),
+        h('td', {}, h('strong', {}, formatStat(row.value) + (row.attempts === null ? '' : '%')), row.attempts === null ? null : h('small', {}, `${row.attempts} попыток`)))))) : h('p', { class: 'note' }, 'Нет игроков, подходящих под эти условия. Уменьшите минимум или выберите другой дивизион.'));
+  };
+  for (const input of [division, season, metric, minGames, minAttempts]) input.addEventListener('change', draw);
+  view(sectionNav('leaders'), h('div', { class: 'directory-heading' }, h('h1', {}, 'Лидеры'),
+    h('p', { class: 'profile-note' }, 'По опубликованным матчам на сайте. Это не рейтинг по всем играм чемпионата.')),
+    h('div', { class: 'feature-controls leader-filters' }, label('Дивизион', division), label('Сезон', season), label('Показатель', metric), label('Мин. матчей для среднего', minGames), label('Мин. попыток для точности', minAttempts)), box);
+  draw(); window.scrollTo(0, 0);
+}
+
+const profileRoute = (kind, name, id) => `#/${kind}/${encodeURIComponent(kind === 'player' ? identityFor(name, id) : profileKey(name))}`;
+const profileLink = (kind, name, id) => h('a', { class: 'profile-link', href: profileRoute(kind, name, id) }, name);
 const formatStat = value => value == null ? '—' : value.toLocaleString('ru-RU', { maximumFractionDigits: 1 });
 function sectionNav(active) {
   return h('nav', { class: 'section-nav', 'aria-label': 'Разделы сайта' },
-    ...[['games', '#/', 'Матчи'], ['teams', '#/teams', 'Команды'], ['players', '#/players', 'Игроки']].map(([key, href, label]) =>
+    ...[['games', '#/', 'Матчи'], ['teams', '#/teams', 'Команды'], ['players', '#/players', 'Игроки'], ['leaders', '#/leaders', 'Лидеры']].filter(([key]) => key !== 'leaders' || FEATURES.leaders).map(([key, href, label]) =>
       h('a', { href, 'aria-current': key === active ? 'page' : null }, label)));
 }
 
-/** Имена — единственный общий идентификатор в текущих выгрузках. Номер игрока может меняться. */
+/** Известные PersonID разделяют тёзок и объединяют варианты имени одного человека. */
 function collectProfiles() {
   const players = new Map(), teams = new Map();
+  profileNames.clear();
   for (const summary of state.index ?? []) {
     const detail = state.games.get(String(summary.gameId));
     const game = detail ? { ...detail, division: detail.division || summary.division } : summary;
@@ -428,16 +611,27 @@ function collectProfiles() {
       const entry = { game, team, opponent: game.teams.find((_, other) => other !== index), loaded: !!detail };
       club.entries.push(entry);
       for (const player of detail ? team.players : []) {
-        const id = profileKey(player.name);
+        const personId = stableId(player.personId);
+        const id = personId || profileKey(player.name);
         if (!id) continue;
-        if (!players.has(id)) players.set(id, { key: id, name: player.name, entries: [] });
+        if (!players.has(id)) players.set(id, { key: id, personId: personId ? Number(personId) : null, name: player.displayName || player.name, names: new Set(), entries: [] });
+        players.get(id).names.add(profileKey(player.name));
+        if (player.displayName) players.get(id).names.add(profileKey(player.displayName));
+        for (const alias of player.aliases ?? []) players.get(id).names.add(profileKey(alias));
+        if (personId) {
+          for (const alias of [player.name, player.displayName, ...player.aliases ?? []].filter(Boolean).map(profileKey)) {
+            if (!profileNames.has(alias)) profileNames.set(alias, new Set());
+            profileNames.get(alias).add(personId);
+          }
+        }
         const row = { ...entry, player };
         players.get(id).entries.push(row);
-        if (!club.players.has(id)) club.players.set(id, { key: id, name: player.name, entries: [] });
+        if (!club.players.has(id)) club.players.set(id, { key: id, personId: personId ? Number(personId) : null, name: player.displayName || player.name, entries: [] });
         club.players.get(id).entries.push(row);
       }
     });
   }
+  favorites.players = [...new Set(favorites.players.map(key => profileNames.get(key)?.size === 1 ? [...profileNames.get(key)][0] : key))];
   for (const collection of [players, teams]) for (const item of collection.values()) item.entries.sort((a, b) => compareGames(a.game, b.game));
   return { players, teams };
 }
@@ -493,6 +687,9 @@ function coverageNotice() {
 
 const portraitGames = new Map();
 async function loadPlayerPhoto(entries) {
+  const direct = entries.find(e => Number.isSafeInteger(Number(e.player.personId)) && Number(e.player.personId) > 0 && new RegExp(`^assets/cards/people/${Number(e.player.personId)}-[0-9]+\\.jpg$`).test(e.player.photo || ''));
+  if (direct) return direct.player.photo;
+  if (entries.length && entries.every(e => Object.hasOwn(e.player, 'photo') && Number.isSafeInteger(Number(e.player.personId)) && Number(e.player.personId) > 0)) return null;
   let personId;
   for (const entry of entries) {
     const id = Number(entry.game.gameId);
@@ -536,11 +733,11 @@ function profileHeader(kind, profile, ...content) {
     return h('section', { class: 'profile-hero player-profile-hero' },
       h('div', { class: 'player-profile-heading' }, playerPortrait(profile), h('div', { class: 'player-profile-info' },
         h('h1', {}, h('span', { class: 'player-last-name' }, last), ' ', first.length ? h('span', { class: 'player-first-name' }, first.join(' ')) : null), ...content)),
-      h('div', { class: 'player-profile-footer' }, metrics([stats.games % 100 >= 11 && stats.games % 100 <= 14 ? 'Матчей' : stats.games % 10 === 1 ? 'Матч' : stats.games % 10 >= 2 && stats.games % 10 <= 4 ? 'Матча' : 'Матчей', stats.games], ['Видео', stats.videos]), shareProfile(profileRoute(kind, profile.name))));
+      h('div', { class: 'player-profile-footer' }, metrics([stats.games % 100 >= 11 && stats.games % 100 <= 14 ? 'Матчей' : stats.games % 10 === 1 ? 'Матч' : stats.games % 10 >= 2 && stats.games % 10 <= 4 ? 'Матча' : 'Матчей', stats.games], ['Видео', stats.videos]), shareProfile(profileRoute(kind, profile.name, profile.personId)), favoriteButton(kind, profile)));
   }
   return h('section', { class: 'profile-hero' }, h('p', { class: 'eyebrow' }, 'Профиль команды'),
     h('h1', {}, kind === 'team' ? teamName(profile.team) : profile.name), ...content,
-    shareProfile(profileRoute(kind, profile.name)));
+    shareProfile(profileRoute(kind, profile.name, profile.personId)), favoriteButton(kind, profile));
 }
 function videoLink(entry) {
   const { game, team, player } = entry;
@@ -615,6 +812,7 @@ function renderPlayer(profile) {
   const videos = profile.entries.filter(entry => safeUrl(entry.player.url));
   view(sectionNav('players'), h('a', { class: 'back', href: '#/players' }, '← Все игроки'), coverageNotice(),
     profileHeader('player', profile, h('div', { class: 'profile-teams' }, ...teams.map(team => profileLink('team', team.name)))),
+    FEATURES.periodCards ? periodCardControls(profile) : null,
     h('section', { class: 'profile-section' }, h('h2', {}, 'Статистика по матчам'),
       h('p', { class: 'profile-note history-mobile-hint' }, 'Нажмите на матч, чтобы раскрыть броски.'), historyTable(profile.entries, stats.total, stats.percentages)),
     h('section', { class: 'profile-section' }, h('h2', {}, 'Все хайлайты'), videos.length ? h('div', { class: 'profile-grid' }, ...videos.map(entry =>
@@ -640,7 +838,7 @@ function renderTeam(profile) {
 
 function directoryCard(kind, profile) {
   const stats = kind === 'player' ? profile.stats ?? playerTotals(profile.entries) : null;
-  return h('a', { class: 'profile-card directory-card', href: profileRoute(kind, profile.name) },
+  return h('a', { class: 'profile-card directory-card', href: profileRoute(kind, profile.name, profile.personId) },
     h('h2', {}, kind === 'team' ? teamName(profile.team) : profile.name),
     kind === 'player' ? h('p', { class: 'profile-note' }, [...new Set(profile.entries.map(entry => entry.team.name))].join(' · ')) : null,
     h('div', { class: 'directory-stats' }, h('span', {}, `Матчи: ${stats ? stats.games : profile.entries.length}`),
@@ -686,17 +884,30 @@ async function render() {
   const [, kind, arg] = location.hash.split('/');
   document.title = 'УБЛ · Highlights';
   try {
-    if (['player', 'team', 'players', 'teams'].includes(kind)) {
+    if (kind === 'leaders' && !FEATURES.leaders) {
+      const index = await loadIndex();
+      if (version !== renderVersion) return;
+      if (typeof history !== 'undefined') history.replaceState(null, '', '#/');
+      renderList(index, 'all'); window.hlAnalytics?.page(); return;
+    }
+    if (['player', 'team', 'players', 'teams', 'leaders'].includes(kind)) {
       const isPlayer = kind === 'player' || kind === 'players';
       view(sectionNav(isPlayer ? 'players' : 'teams'), h('p', { class: 'note', role: 'status' }, 'Загружаем статистику опубликованных матчей…'), skeleton(3));
       // При неполной прошлой загрузке повторяем только недоступные файлы.
-      if (state.allSettled && state.index?.some(game => !state.games.has(String(game.gameId)))) state.all = null;
-      await ensureAllGames();
+      if (state.allSettled && state.index?.some(game => !state.games.has(String(game.gameId)))) { state.all = null; state.profileIndex = null; }
+      const collections = await ensureProfileIndex();
       if (version !== renderVersion) return;
-      const profiles = collectProfiles()[isPlayer ? 'players' : 'teams'];
+      if (kind === 'leaders') { renderLeaders(collections.players); window.hlAnalytics?.page(); return; }
+      const profiles = collections[isPlayer ? 'players' : 'teams'];
       if (kind === 'players' || kind === 'teams') renderDirectory(isPlayer ? 'player' : 'team', profiles, kind === 'teams' && arg ? decodeURIComponent(arg) : 'all');
       else {
-        const profile = profiles.get(profileKey(decodeURIComponent(arg ?? '')));
+        const key = profileKey(decodeURIComponent(arg ?? ''));
+        const candidates = kind === 'player' ? [...profiles.values()].filter(p => p.names?.has(key)) : [];
+        const profile = stableId(key) ? profiles.get(stableId(key)) : candidates.length === 1 ? candidates[0] : candidates.length > 1 ? null : profiles.get(key);
+        if (kind === 'player' && candidates.length > 1 && !stableId(key)) {
+          view(sectionNav('players'), h('h1', {}, 'Выберите игрока'), h('p', { class: 'profile-note' }, 'С таким именем есть несколько игроков. Выберите по команде.'), h('div', { class: 'profile-grid' }, ...candidates.map(p => directoryCard('player', p)))); return;
+        }
+        if (kind === 'player' && profile?.personId && typeof history !== 'undefined') history.replaceState(null, '', profileRoute('player', profile.name, profile.personId));
         if (profile) isPlayer ? renderPlayer(profile) : renderTeam(profile);
         else view(sectionNav(isPlayer ? 'players' : 'teams'), coverageNotice(), stateBox('Профиль не найден', 'Проверьте ссылку или найдите профиль в общем списке.', h('a', { class: 'back', href: isPlayer ? '#/players' : '#/teams' }, isPlayer ? '← Все игроки' : '← Все команды')));
       }
@@ -707,8 +918,15 @@ async function render() {
       view(h('a', { class: 'back', href: state.listRoute }, '← Все игры'), h('div', { class: 'skel tall' }));
       const game = await loadGame(decodeURIComponent(arg));
       await enrichGame(game);
+      await enrichPlayerIdentities(game);
       if (version !== renderVersion) return;
       renderGame(game);
+      void ensureProfileIndex().then(() => {
+        if (version !== renderVersion) return;
+        const update = matchUpdated(state.games.get(String(game.gameId)) || game);
+        const hero = app.querySelector?.('.hero');
+        if (update && hero && !hero.querySelector('.match-updated')) hero.append(update);
+      }).catch(() => {});
       window.hlAnalytics?.page(game);
       return;
     }

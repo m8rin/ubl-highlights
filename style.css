@@ -307,3 +307,48 @@ td small.miss { display: flex; align-items: center; gap: 4px; margin-top: 2px; c
 .match-infographic { display: flex; margin: 0; }
 .match-infographic .profile-button { background: #ffffff10; font-size: 14px; padding: 8px 14px; border-radius: 8px; }
 @media (max-width: 700px) { .full-stats > a, .full-stats > .match-infographic { flex: 1 1 0; } .match-infographic .profile-button { width: 100%; } }
+
+/* Favorites, period cards and leaders share the compact profile styling. */
+.section-nav { overflow-x: auto; scrollbar-width: thin; }
+.section-nav a { flex-shrink: 0; }
+.favorite-control { margin-left: auto; display: flex; flex-direction: column; align-items: flex-end; gap: 5px; }
+.favorite-button { min-height: 36px; border: 1px solid var(--line); border-radius: 7px; color: var(--text); background: #ffffff08; padding: 7px 12px; font-size: 14px; }
+.favorite-button[aria-pressed="true"] { color: #ffe295; border-color: #dfb856; background: #dfb85612; }
+.favorite-status { max-width: 250px; font-size: 12px; color: var(--muted); }
+.favorite-status:empty { display: none; }
+.my-matches-control { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+.my-matches-control button[aria-pressed="true"] { color: #ffe295; border-color: #dfb856; }
+.period-controls { margin-top: 16px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); padding: 14px 16px; }
+.period-controls summary { cursor: pointer; font-size: 17px; }
+.period-controls[open] summary { margin-bottom: 14px; }
+.feature-controls { display: flex; align-items: flex-end; flex-wrap: wrap; gap: 12px; }
+.feature-controls label { display: flex; flex: 1 1 140px; min-width: 0; flex-direction: column; gap: 6px; }
+.feature-controls label > span { font-size: 13px; color: var(--muted); }
+.feature-controls select, .feature-controls input { width: 100%; min-width: 0; min-height: 42px; border: 1px solid var(--line); border-radius: 7px; background: var(--bg); color: var(--text); padding: 8px 10px; font: inherit; }
+.period-controls .profile-note { margin-top: 12px; }
+.leader-filters { padding: 16px; border: 1px solid var(--line); background: var(--panel); border-radius: var(--radius); margin-top: 16px; }
+.leaders-results { margin-top: 18px; }
+.leaders-results > p { margin-bottom: 12px; }
+.leaders-table { width: 100%; min-width: 0; table-layout: auto; }
+.leaders-table th, .leaders-table td { padding: 12px; }
+.leaders-table th:nth-child(2), .leaders-table td:nth-child(2) { text-align: left; white-space: normal; }
+.leaders-table td:nth-child(2) { overflow-wrap: anywhere; }
+.leaders-table td small { display: block; color: var(--muted); font-size: 12px; margin-top: 4px; white-space: normal; }
+.leaders-table strong { font-size: 21px; font-weight: 500; }
+.update-badge { display: inline-block; border: 1px solid #ffffff3d; border-radius: 5px; padding: 3px 7px; font-size: 12px; color: #e2fbff; background: #ffffff10; margin-top: 8px; }
+.match-updated { margin-top: 12px; text-align: center; font-size: 12px; color: var(--muted); }
+@media(max-width:700px) {
+  .section-nav { gap: 0; }
+  .section-nav a { padding: 10px 12px; font-size: 15px; }
+  .player-profile-footer .favorite-control { margin-left: 0; }
+  .player-profile-footer .share { order: 2; }
+  .favorite-button { font-size: 12px; padding: 7px 10px; }
+  .feature-controls label { flex-basis: calc(50% - 6px); }
+  .feature-controls button { width: 100%; }
+  .leaders-table th, .leaders-table td { padding: 10px 6px; font-size: 14px; }
+  .leaders-table th { font-size: 11px; }
+  .leaders-table td:first-child { width: 32px; }
+  .leaders-table td:nth-child(3) { width: 42px; }
+  .leaders-table td:last-child { width: 70px; }
+  .leaders-table strong { font-size: 19px; }
+}

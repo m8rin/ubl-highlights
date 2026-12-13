@@ -27,11 +27,13 @@ jobs:
         run: node scripts/sync-player-cards.mjs
       - name: Fetch official match infographics
         run: node scripts/sync-match-cards.mjs
+      - name: Build profiles and publication metadata
+        run: node scripts/build-profile-index.mjs
       - name: Save updated data
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add cards match-cards assets/cards
+          git add cards match-cards profiles assets/cards
           if ! git diff --cached --quiet; then
             git commit -m 'Update player card data and photos'
             git pull --rebase origin main
@@ -41,7 +43,7 @@ jobs:
         run: |
           mkdir _site
           cp *.html *.js *.css *.png CNAME _site/
-          cp -r games assets cards match-cards _site/
+          cp -r games assets cards match-cards profiles _site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

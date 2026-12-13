@@ -21,7 +21,7 @@ function app(fetch = async () => { throw new Error('offline'); }, browser = {}) 
     window: { addEventListener() {}, scrollTo() {} }, location: { hash: '#/' }, requestAnimationFrame() {}, fetch, AbortSignal, console, ...browser,
   });
   vm.runInContext(source, context);
-  return { ...vm.runInContext('({ state, normalize, gameTime, compareGames, enrichGame, enrichGames, calendarFor, renderList, renderResults, renderGame, sorted, render, profileKey, profileRoute, collectProfiles, playerTotals, renderPlayer, renderTeam, renderDirectory, ensureAllGames, loadGame, shareProfile, ensureProfileIndex, favoriteButton, favoriteGame, leaderboardRows, updateBadge })', context), root };
+  return { ...vm.runInContext('({ state, normalize, gameTime, compareGames, enrichGame, enrichGames, calendarFor, renderList, renderResults, renderGame, sorted, render, profileKey, profileRoute, collectProfiles, playerTotals, renderPlayer, renderTeam, renderDirectory, ensureAllGames, loadGame, shareProfile, ensureProfileIndex, ensureSearchIndex, matches, favoriteButton, favoriteGame, leaderboardRows, updateBadge })', context), root };
 }
 const json = value => ({ ok: true, json: async () => value });
 const game = (gameId = 1, extra = {}) => ({ gameId, date: '2026-11-29', teams: [{ name: 'Дом', score: 56 }, { name: 'Гости', score: 87 }], ...extra });
@@ -445,9 +445,9 @@ test('ID: тёзки разделены, изменение имени не ра
 
 test('индекс: профиль открывается двумя запросами, без загрузки отдельных файлов матчей', async()=>{
   const calls=[],raw=game(1,{teams:[{name:'Дом',players:[{personId:11,name:'Игрок Иван',points:7,photo:'assets/cards/people/11-1.jpg'}]}]});
-  const api=app(async url=>{calls.push(url);if(url==='games/index.json')return json([game()]);if(url==='profiles/index.json')return json({version:1,games:[raw]});throw Error('Лишний запрос: '+url);},{location:{hash:'#/player/11'}});
+  const api=app(async url=>{calls.push(url);if(url==='profiles/matches.json')return json({version:1,games:[game()]});if(url==='profiles/index.json')return json({version:1,games:[raw]});throw Error('Лишний запрос: '+url);},{location:{hash:'#/player/11'}});
   await api.render();
-  assert.ok(textIn(api.root).includes('Игрок'));assert.deepEqual(calls,['games/index.json','profiles/index.json']);
+  assert.ok(textIn(api.root).includes('Игрок'));assert.deepEqual(calls,['profiles/matches.json','profiles/index.json']);
 });
 
 test('ID: старая ссылка полного тёзки показывает выбор, а не случайный профиль',async()=>{
@@ -483,4 +483,48 @@ test('метки обновления не появляются для неиз�
   const api=app();assert.equal(api.updateBadge(game()),null);
   const updated=api.updateBadge(game(1,{publication:{videosUpdatedAt:new Date().toISOString()}}));assert.equal(textIn(updated),'Видео добавлено');
   const old=api.updateBadge(game(1,{publication:{videosUpdatedAt:'2020-01-01'}}));assert.equal(old,null);
+});
+
+test('главная использует один краткий индекс и локальные эмблемы без загрузки профилей и InfoBasket', async () => {
+  const calls = [];
+  const row = game(1, {time:'13:00', teams:[{name:'Дом',score:56,teamId:11,logo:'assets/cards/teams/11.png'}, {name:'Гости',score:87,teamId:22,logo:'assets/cards/teams/22.png'}]});
+  const api = app(async url => { calls.push(url); if (url === 'profiles/matches.json') return json({version:1,games:[row]}); throw Error('Лишняя загрузка'); });
+  await api.render();
+  await new Promise(resolve => setImmediate(resolve));
+  assert.deepEqual(calls, ['profiles/matches.json']);
+  assert.deepEqual(nodesIn(api.root).filter(node => node.tag === 'img').map(node => node.attrs.src), ['assets/cards/teams/11.png','assets/cards/teams/22.png']);
+  assert.ok(textIn(api.root).includes('13:00'));
+});
+
+test('поиск загружает компактные имена один раз, сохраняет ID избранного и не подменяет статистику', async () => {
+  const calls = [], row = game();
+  const search = {...row,teams:[{name:'Дом',players:[{name:'Иванов И.',personId:11,aliases:['Иванов Иван']}]}]};
+  const api = app(async url => { calls.push(url); if (url === 'profiles/search.json') return json({version:1,games:[search]}); throw Error('Лишняя загрузка'); },
+    {localStorage:{getItem:()=>JSON.stringify({players:['11'],teams:[]})}});
+  api.state.index = [api.normalize(row,1)];
+  await Promise.all([api.ensureSearchIndex(), api.ensureSearchIndex()]);
+  assert.deepEqual(calls,['profiles/search.json']);
+  assert.equal(api.matches(row,'иванов иван'),'Иванов И.');
+  assert.equal(api.favoriteGame(row),true);
+  assert.equal(api.state.games.size,0);
+});
+
+test('страница матча показывается до ответа дополнительных источников, поздний ответ не меняет другой маршрут', {timeout:1000}, async () => {
+  let release;
+  const delayed = new Promise(resolve => { release = resolve; });
+  const location = {hash:'#/game/1'};
+  const row = game(1,{title:'Готовый матч',teams:[{name:'Дом',score:56,players:[{name:'Игрок',points:7}]},{name:'Гости',score:87,players:[]}]});
+  const api = app(async url => {
+    if(url === 'games/1.json') return json(row);
+    if(url === 'profiles/matches.json') return json({version:1,games:[row]});
+    return delayed;
+  },{location});
+  await api.render();
+  assert.ok(textIn(api.root).includes('Игрок'));
+  location.hash='#/';
+  await api.render();
+  assert.ok(nodesIn(api.root).some(node=>node.className==='card'));
+  release(json({}));
+  await new Promise(resolve=>setImmediate(resolve));
+  assert.ok(nodesIn(api.root).some(node=>node.className==='card'));
 });

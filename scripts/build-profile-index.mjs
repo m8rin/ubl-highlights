@@ -13,7 +13,7 @@ export function attachIdentities(game, snapshot){
     const sources=snapshot.teams.filter(t=>norm(t.name)===norm(team.name)||(id(team.teamId)&&id(t.teamId)===id(team.teamId)));
     if(sources.length!==1)return team;
     const source=sources[0];
-    return {...team,teamId:source.teamId,players:(team.players??[]).map(player=>{
+    return {...team,teamId:source.teamId,logo:/^assets\/cards\/teams\/[0-9]+\.png$/.test(source.logo??'')?source.logo:team.logo,players:(team.players??[]).map(player=>{
       const found=source.players.filter(p=>id(player.personId)?id(p.personId)===id(player.personId):norm(`${p.lastName} ${p.firstName}`)===norm(player.name)&&(!player.number||number(p.number)===number(player.number)));
       if(found.length!==1||!id(found[0].personId))return player;
       const p=found[0], metric=label=>p.metrics?.find(m=>m.label===label)?.value??null;
@@ -29,13 +29,19 @@ export function publicationMeta(game, previous, initialized, now){
     updatedAt:previous?.hash===hash?previous.updatedAt??null:initialized?now:null,
     videosUpdatedAt:initialized&&previous&&videos.some(v=>!oldVideos.has(v))?now:previous?.videosUpdatedAt??null};
 }
-export async function build(){
+async function writeChanged(root, relative, value){
+  const file=path.join(root,relative), content=JSON.stringify(value);
+  if(await readFile(file,'utf8').catch(()=>null)===content)return false;
+  await mkdir(path.dirname(file),{recursive:true});
+  await writeFile(file+'.tmp',content);await rename(file+'.tmp',file);return true;
+}
+export async function build({projectRoot:root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..'),now=new Date().toISOString()}={}){
   const index=JSON.parse(await readFile(path.join(root,'games/index.json'),'utf8'));
   const old=await readFile(path.join(root,'profiles/index.json'),'utf8').then(JSON.parse).catch(()=>null);
   const oldGames=new Map((old?.games??[]).map(g=>[String(g.gameId),g]));
   const aliases=new Map();
   for(const g of old?.games??[])for(const t of g.teams)for(const p of t.players??[]){const key=id(p.personId);if(!key)continue;if(!aliases.has(key))aliases.set(key,new Set());for(const name of [p.name,p.displayName,...p.aliases??[]])if(name)aliases.get(key).add(name);}
-  const games=[],now=new Date().toISOString();let identified=0,total=0;
+  const games=[];let identified=0,total=0;
   for(const entry of index){
     let game=JSON.parse(await readFile(path.join(root,`games/${entry.gameId}.json`),'utf8'));
     const snapshot=await readFile(path.join(root,`cards/${entry.gameId}.json`),'utf8').then(JSON.parse).catch(()=>null);
@@ -48,10 +54,15 @@ export async function build(){
     const publication=publicationMeta(game,oldGames.get(String(game.gameId))?.publication,!!old,now);
     games.push({...game,publication});
   }
-  const result={version:1,generatedAt:now,games};
-  await mkdir(path.join(root,'profiles'),{recursive:true});
-  await writeFile(path.join(root,'profiles/index.json.tmp'),JSON.stringify(result));
-  await rename(path.join(root,'profiles/index.json.tmp'),path.join(root,'profiles/index.json'));
+  const unchanged=JSON.stringify(old?.games)===JSON.stringify(games);
+  const result={version:1,generatedAt:unchanged?old.generatedAt:now,games};
+  await writeChanged(root,'profiles/index.json',result);
+  const matches=games.map(({gameId,date,time,title,division,missing,publication,teams})=>({gameId,date,time,title,division,missing,
+    publication:{publishedAt:publication.publishedAt,updatedAt:publication.updatedAt,videosUpdatedAt:publication.videosUpdatedAt,videoCount:publication.videos.length},
+    teams:teams.map(({name,score,teamId,logo})=>({name,score,teamId,logo}))}));
+  await writeChanged(root,'profiles/matches.json',{version:1,games:matches});
+  await writeChanged(root,'profiles/search.json',{version:1,games:games.map(({gameId,date,teams})=>({gameId,date,
+    teams:teams.map(({name,players=[]})=>({name,players:players.map(({name,personId,displayName,aliases})=>({name,personId,displayName,aliases}))}))}))});
   console.log(`Профили: ${games.length} матчей, ID у ${identified}/${total} записей игроков.`);
   return result;
 }

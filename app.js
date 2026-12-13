@@ -29,6 +29,7 @@ function h(tag, attrs = {}, ...kids) {
 }
 const colorVars = key => { const d = divOf(key); return { '--c': d.color, '--on': d.on }; };
 const safeUrl = url => typeof url === 'string' && /^https:\/\//i.test(url);
+const localLogo = url => typeof url === 'string' && /^assets\/cards\/teams\/[0-9]+\.png$/.test(url);
 const num = value => (typeof value === 'number' && Number.isFinite(value) ? value : null);
 const sum = (rows, pick) => rows.reduce((total, row) => total + (pick(row) ?? 0), 0);
 const fold = text => String(text ?? '').toLowerCase().replace(/ё/g, 'е');
@@ -84,15 +85,16 @@ function saveMetadata(key, date, value) {
 function teamName(team, tag = 'span') {
   const initials = team.name.split(/[\s-]+/).filter(Boolean).map(word => [...word][0]).slice(0, 2).join('').toUpperCase();
   const logo = h('span', { class: 'team-logo', 'aria-hidden': 'true' }, h('span', { class: 'team-initials' }, initials));
-  const src = safeUrl(team.logo) ? team.logo : teamLogoUrl(team.teamId);
+  const src = localLogo(team.logo) || safeUrl(team.logo) ? team.logo : teamLogoUrl(team.teamId);
   if (src) {
     const image = h('img', { alt: '', width: 28, height: 28, decoding: 'async', referrerpolicy: 'no-referrer', on: { error: event => {
       // Ответы стороннего сервера непрозрачны для worker: битую картинку определяет браузер.
-      if (typeof navigator !== 'undefined') navigator.serviceWorker?.controller?.postMessage({ type: 'forget-team-logo', url: src });
+      if (!localLogo(src) && typeof navigator !== 'undefined') navigator.serviceWorker?.controller?.postMessage({ type: 'forget-team-logo', url: src });
       event.currentTarget.remove();
     } } });
     logo.append(image);
-    void logoCacheReady.then(cached => image.setAttribute('src', cached ? `__team-logo__?url=${encodeURIComponent(src)}` : src));
+    if (localLogo(src)) image.setAttribute('src', src);
+    else void logoCacheReady.then(cached => image.setAttribute('src', cached ? `__team-logo__?url=${encodeURIComponent(src)}` : src));
   }
   return h(tag, { class: 'team-name' }, logo, h('span', {}, team.name));
 }
@@ -110,9 +112,19 @@ function normalize(raw, gameId) {
   }));
   return { publication: raw?.publication, gameId: raw?.gameId ?? gameId, date: String(raw?.date ?? ''), time: gameTime(raw?.time), title: String(raw?.title ?? ''), division: raw?.division || '', missing: num(raw?.missing) ?? 0, teams };
 }
+function attachMatchMetadata(game) {
+  const summary = state.index?.find(row => String(row.gameId) === String(game.gameId));
+  if (summary?.date !== game.date) return;
+  game.time ??= summary.time;
+  game.publication ??= summary.publication;
+  for (const team of game.teams) {
+    const source = summary.teams.find(row => profileKey(row.name) === profileKey(team.name));
+    if (source) { team.teamId ??= source.teamId; team.logo = source.logo || team.logo; }
+  }
+}
 /** Дополняет старые публикации временем по Уфе и эмблемами, не меняя счёт и статистику. */
 async function enrichGame(game) {
-  if (game.time && game.teams.length && game.teams.every(team => safeUrl(team.logo) || teamLogoUrl(team.teamId))) return;
+  if (game.time && game.teams.length && game.teams.every(team => localLogo(team.logo) || safeUrl(team.logo) || teamLogoUrl(team.teamId))) return;
   const key = String(game.gameId);
   if (!state.metadata.has(key)) state.metadata.set(key, (async () => {
     const cached = readMetadata(key, game.date);
@@ -147,7 +159,11 @@ async function loadGame(id) {
   if (!state.games.has(key)) {
     state.loading ??= new Map();
     if (!state.loading.has(key)) state.loading.set(key, (async () => {
-      try { state.games.set(key, normalize(await load(`games/${encodeURIComponent(key)}.json`), key)); }
+      try {
+        const game = normalize(await load(`games/${encodeURIComponent(key)}.json`), key);
+        attachMatchMetadata(game);
+        state.games.set(key, game);
+      }
       finally { state.loading.delete(key); }
     })());
     await state.loading.get(key);
@@ -156,7 +172,12 @@ async function loadGame(id) {
 }
 async function loadIndex() {
   if (state.index) return state.index;
-  const rows = await load('games/index.json');
+  let rows;
+  try {
+    const data = await load('profiles/matches.json');
+    if (data.version !== 1 || !Array.isArray(data.games)) throw Error('Нет краткого индекса');
+    rows = data.games;
+  } catch { rows = await load('games/index.json'); }
   state.index = (Array.isArray(rows) ? rows : []).map(row => normalize(row, row.gameId)).sort(compareGames);
   return state.index;
 }
@@ -202,7 +223,8 @@ function gameCard(game, found) {
 function matches(game, query) {
   if (!query) return true;
   if ([game.title, ...game.teams.map(team => team.name)].some(text => fold(text).includes(query))) return true;
-  return state.games.get(String(game.gameId))?.teams.flatMap(team => team.players).find(p => fold(p.name).includes(query))?.name ?? false;
+  const detail = state.searchGames?.get(String(game.gameId)) || state.games.get(String(game.gameId));
+  return detail?.teams.flatMap(team => team.players ?? []).find(p => [p.name,p.displayName,...p.aliases??[]].some(name => fold(name).includes(query)))?.name ?? false;
 }
 function inDivision(game, divKey) {
   return divKey === 'all' || game.division === (divKey === 'none' ? '' : divKey);
@@ -287,14 +309,16 @@ function renderList(index, divKey) {
   input.addEventListener('input', async () => {
     state.query = input.value;
     renderResults(results, index, divKey);
-    if (fold(state.query.trim()).length >= 2 && !state.all) { await ensureProfileIndex(); if (input.isConnected) renderResults(results, index, divKey); }
+    if (fold(state.query.trim()).length >= 2) {
+      try { await ensureSearchIndex(); if (input.isConnected) renderResults(results, index, divKey); } catch { /* Поиск по командам остаётся доступен. */ }
+    }
   });
   view(
     sectionNav('games'),
     h('div', { class: 'my-matches-control' }, h('button', { type: 'button', class: 'profile-button', 'aria-pressed': String(!!state.onlyFavorites), on: { click: async () => {
       state.onlyFavorites = !state.onlyFavorites; state.date = 'all';
       const route = location.hash;
-      try { await ensureProfileIndex(); if (location.hash === route) renderList(state.index, divKey); } catch (error) { if (location.hash === route) failure(error); }
+      try { if (state.onlyFavorites) await ensureSearchIndex(); if (location.hash === route) renderList(state.index, divKey); } catch (error) { if (location.hash === route) failure(error); }
     } } }, state.onlyFavorites ? '★ Избранное' : '☆ Избранное'), h('span', { class: 'profile-note' }, state.onlyFavorites ? 'Показаны только матчи избранных игроков и команд. Чтобы увидеть все матчи, нажмите «Избранное» ещё раз.' : 'Игроки и команды из избранного')),
     state.onlyFavorites && !index.length ? h('p', { class: 'note' }, 'Пока нет подходящих матчей. Добавьте игрока или команду в избранное кнопкой ☆ в профиле.') : null,
     h('nav', { class: 'tabs', 'aria-label': 'Дивизионы' }, ...known.map(tab => h('a', { class: 'tab', href: tab.key === 'all' ? '#/' : `#/division/${tab.key}`, vars: tab.key === 'all' ? { '--c': '#ffffff', '--on': '#00244d' } : colorVars(tab.div), 'aria-current': tab.key === divKey ? 'page' : null },
@@ -303,10 +327,9 @@ function renderList(index, divKey) {
     h('label', { class: 'search' }, searchIcon(), input),
     results);
   renderResults(results, index, divKey);
-  if (state.query.trim().length >= 2) void ensureProfileIndex().then(() => { if (results.isConnected) renderResults(results, index, divKey); }).catch(() => {});
+  if (state.query.trim().length >= 2 || state.onlyFavorites) void ensureSearchIndex().then(() => { if (results.isConnected) renderResults(results, index, divKey); }).catch(() => {});
   window.scrollTo(0, state.back ? state.scroll : 0);
   state.back = false;
-  if (!state.profileIndex) void ensureProfileIndex().then(() => { if (results.isConnected) renderResults(results, index, divKey); }).catch(() => {});
 }
 /** Иконка-предупреждение (треугольник с восклицательным знаком). */
 function warnIcon() {
@@ -383,7 +406,7 @@ function teamTable(team, stats, redraw, game) {
     h('h3', {}, h('a', { class: 'profile-link', href: profileRoute('team', team.name) }, teamName(team))),
     h('div', { class: 'scroll' }, h('table', {}, h('thead', {}, head), h('tbody', {}, ...rows), total)));
 }
-function renderGame(game) {
+function renderGame(game, scroll = true) {
   const stats = game.teams.some(team => team.players.some(p => num(p.points) !== null));
   const [a, b] = game.teams;
   const scored = a && b && a.score !== null && b.score !== null;
@@ -407,7 +430,7 @@ function renderGame(game) {
     game.missing > 0 ? h('aside', { class: 'warn', role: 'note' }, warnIcon(), h('p', {}, h('b', {}, 'Часть хайлайтов отсутствует или нарезана неточно: '),
       'обнаружены проблемы со статистикой, таймкоды бросков не совпадают с трансляцией')) : null,
     tables);
-  window.scrollTo(0, 0);
+  if (scroll) window.scrollTo(0, 0);
 }
 
 /* ---------- Игроки и команды ---------- */
@@ -449,8 +472,28 @@ function favoriteButton(kind, profile) {
   return h('div', { class: 'favorite-control' }, button, status);
 }
 function favoriteGame(game) {
-  const detail = state.games.get(String(game.gameId)) || game;
+  const detail = state.searchGames?.get(String(game.gameId)) || state.games.get(String(game.gameId)) || game;
   return detail.teams.some(team => favorites.teams.includes(profileKey(team.name)) || (team.players ?? []).some(p => favorites.players.includes(identityFor(p.name, p.personId))));
+}
+async function ensureSearchIndex() {
+  if (state.profileIndex) { await state.profileIndex; return; }
+  if (state.searchIndex) return state.searchIndex;
+  state.searchIndex = (async () => {
+    const index = await loadIndex();
+    try {
+      const data = await load('profiles/search.json');
+      if (data.version !== 1 || !Array.isArray(data.games) || data.games.length !== index.length) throw Error('Неполный поиск');
+      const dates = new Map(index.map(game => [String(game.gameId), game.date]));
+      const games = new Map();
+      for (const game of data.games) {
+        const key = String(game.gameId);
+        if (dates.get(key) !== game.date || games.has(key) || !Array.isArray(game.teams)) throw Error('Поиск устарел');
+        games.set(key, game);
+      }
+      state.searchGames = games;
+    } catch { await ensureProfileIndex(); }
+  })().catch(error => { state.searchIndex = null; throw error; });
+  return state.searchIndex;
 }
 async function ensureProfileIndex() {
   if (state.profileIndex) return state.profileIndex;
@@ -491,7 +534,7 @@ function updateBadge(game) {
   const meta = state.games.get(String(game.gameId))?.publication || game.publication;
   const recent = date => { const age = Date.now() - Date.parse(date); return age >= 0 && age < 7 * 86400000; };
   if (recent(meta?.videosUpdatedAt)) return h('span', { class: 'update-badge' }, 'Видео добавлено');
-  if (recent(meta?.publishedAt)) return h('span', { class: 'update-badge' }, meta.videos?.length ? 'Новые хайлайты' : 'Новый матч');
+  if (recent(meta?.publishedAt)) return h('span', { class: 'update-badge' }, (meta.videoCount ?? meta.videos?.length) ? 'Новые хайлайты' : 'Новый матч');
   return null;
 }
 function matchUpdated(game) {
@@ -917,15 +960,14 @@ async function render() {
     if (kind === 'game' && arg) {
       view(h('a', { class: 'back', href: state.listRoute }, '← Все игры'), h('div', { class: 'skel tall' }));
       const game = await loadGame(decodeURIComponent(arg));
-      await enrichGame(game);
-      await enrichPlayerIdentities(game);
       if (version !== renderVersion) return;
       renderGame(game);
-      void ensureProfileIndex().then(() => {
-        if (version !== renderVersion) return;
-        const update = matchUpdated(state.games.get(String(game.gameId)) || game);
-        const hero = app.querySelector?.('.hero');
-        if (update && hero && !hero.querySelector('.match-updated')) hero.append(update);
+      void Promise.all([(async () => {
+        await loadIndex().catch(() => {});
+        attachMatchMetadata(game);
+        await enrichGame(game);
+      })(), enrichPlayerIdentities(game)]).then(() => {
+        if (version === renderVersion) renderGame(game, false);
       }).catch(() => {});
       window.hlAnalytics?.page(game);
       return;

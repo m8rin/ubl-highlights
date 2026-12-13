@@ -1,10 +1,10 @@
-import { readFile, writeFile, mkdir, rename, stat } from 'node:fs/promises';
+import { writeFile, mkdir, rename, stat } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { competitions, planCardSync } from './card-sync-plan.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const origin = 'https://reg.infobasket.su';
-const competitions = { pretend: 151286, razvitie: 151287, start: 151288 };
 export const metrics = [['Points','ОЧКИ'],['Rebound','ПОДБОРЫ'],['Assist','ПЕРЕДАЧИ'],['Steal','ПЕРЕХВАТЫ'],['Blocks','БЛОКШОТЫ']];
 const id = value => Number.isSafeInteger(Number(value)) && Number(value) > 0 ? Number(value) : null;
 export function snapshot(raw, entry) {
@@ -33,11 +33,11 @@ async function save(file, content) {
   await writeFile(file+'.tmp',content); await rename(file+'.tmp',file);
 }
 const inFlight = new Map();
-async function image(url, relative) {
-  if (inFlight.has(relative)) return inFlight.get(relative);
+async function image(url, relative, projectRoot=root, refreshMedia=false) {
+  const file=path.join(projectRoot,relative);
+  if (inFlight.has(file)) return inFlight.get(file);
   const task = (async()=>{
-    const file=path.join(root,relative);
-    if (!process.argv.includes('--refresh-media') && (await stat(file).catch(()=>null))?.size > 100) return relative;
+    if (!refreshMedia && (await stat(file).catch(()=>null))?.size > 100) return relative;
     try {
       const r=await request(url), bytes=Buffer.from(await r.arrayBuffer());
       // Serve every downloaded image as PNG/JPEG, never save a remote SVG/HTML script.
@@ -46,30 +46,32 @@ async function image(url, relative) {
       await save(file,bytes); return relative;
     } catch { return (await stat(file).catch(()=>null))?.size > 100 ? relative : ''; }
   })();
-  inFlight.set(relative,task); return task;
+  inFlight.set(file,task); return task;
 }
-export async function sync() {
-  const index=JSON.parse(await readFile(path.join(root,'games/index.json'),'utf8'));
-  let queue=index.filter(e=>competitions[e.division] && id(e.gameId)), updated=0, failed=0, missingPhotos=0;
+export async function sync({projectRoot=root,args=process.argv.slice(2)}={}) {
+  const {queue,skipped,seeded,mode}=await planCardSync({root:projectRoot,kind:'player',args});
+  console.log(`Карточки игроков: режим ${mode}, к загрузке ${queue.length}, из кэша ${skipped}`);
+  let updated=0, failed=0, missingPhotos=0;
   await Promise.all(Array.from({length:3},async()=>{
     while(queue.length) {
-      const entry=queue.shift(), comp=competitions[entry.division];
+      const {entry,sourceHash}=queue.shift(), comp=competitions[entry.division];
       try {
         const raw=await (await request(`${origin}/Widget/GetOnline/${entry.gameId}?format=json&lang=ru`)).json();
         const game=snapshot(raw,entry);
+        game.sourceHash=sourceHash;
         for(const t of game.teams) {
-          t.logo=await image(`${origin}/Widget/GetTeamLogo/${t.teamId}?compId=${comp}`,`assets/cards/teams/${t.teamId}.png`);
+          t.logo=await image(`${origin}/Widget/GetTeamLogo/${t.teamId}?compId=${comp}`,`assets/cards/teams/${t.teamId}.png`,projectRoot,args.includes('--refresh-media'));
           for(const p of t.players) {
-            p.photo=await image(`${origin}/Widget/GetPersonPhoto/${p.personId}?d=1&compId=${comp}&teamId=${t.teamId}`,`assets/cards/people/${p.personId}-${t.teamId}.jpg`);
+            p.photo=await image(`${origin}/Widget/GetPersonPhoto/${p.personId}?d=1&compId=${comp}&teamId=${t.teamId}`,`assets/cards/people/${p.personId}-${t.teamId}.jpg`,projectRoot,args.includes('--refresh-media'));
             if(!p.photo) missingPhotos++;
           }
         }
-        await save(path.join(root,`cards/${entry.gameId}.json`),JSON.stringify(game,null,2)+'\n');
+        await save(path.join(projectRoot,`cards/${entry.gameId}.json`),JSON.stringify(game,null,2)+'\n');
         updated++; console.log(`Карточки: ${entry.gameId}, ${game.teams.map(t=>t.players.length).join('+')} игроков`);
       } catch(e) { failed++; console.error(`Матч ${entry.gameId}: ${e.message}. Прежние данные сохранены.`); }
     }
   }));
-  console.log(JSON.stringify({updated,failed,missingPhotos}));
+  console.log(JSON.stringify({updated,failed,missingPhotos,skipped,seeded}));
   if(!updated && failed) throw Error('Не удалось обновить ни одного матча');
 }
 if (process.argv[1] && path.resolve(process.argv[1])===fileURLToPath(import.meta.url)) await sync();

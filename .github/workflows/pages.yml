@@ -3,6 +3,15 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      card_refresh:
+        description: 'Обновление карточек: новые/изменённые, последние 14 дней или все матчи'
+        type: choice
+        default: incremental
+        options:
+          - incremental
+          - recent
+          - all
   schedule:
     - cron: '17 6,18 * * *'
 permissions:
@@ -16,6 +25,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    env:
+      CARD_SYNC_MODE: ${{ github.event_name == 'schedule' && 'recent' || github.event.inputs.card_refresh || 'incremental' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -23,10 +34,10 @@ jobs:
           node-version: '22'
       - run: npm ci --ignore-scripts
       - run: node --test tests/*.test.cjs
-      - name: Fetch official player stats and photos
-        run: node scripts/sync-player-cards.mjs
-      - name: Fetch official match infographics
-        run: node scripts/sync-match-cards.mjs
+      - name: Update selected player stats and photos
+        run: node scripts/sync-player-cards.mjs --mode="$CARD_SYNC_MODE"
+      - name: Update selected match infographics
+        run: node scripts/sync-match-cards.mjs --mode="$CARD_SYNC_MODE"
       - name: Build profiles and publication metadata
         run: node scripts/build-profile-index.mjs
       - name: Save updated data
@@ -35,7 +46,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add cards match-cards profiles assets/cards
           if ! git diff --cached --quiet; then
-            git commit -m 'Update player card data and photos'
+            git commit -m 'Update cached card data and profiles'
             git pull --rebase origin main
             git push
           fi

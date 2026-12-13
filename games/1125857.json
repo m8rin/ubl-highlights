@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-13",
+  "gameId": 1125857,
+  "title": "LEO – Башнефть-Добыча",
+  "teams": [
+    {
+      "name": "LEO",
+      "score": 58,
+      "players": [
+        {
+          "number": "1",
+          "name": "Хакимов Роман",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 3,
+          "fg3": 1,
+          "fg3a": 5,
+          "ft": 0,
+          "fta": 0,
+          "missing": 1,
+          "url": "https://yadi.sk/i/kzhWGp0MW4VWtg"
+        },
+        {
+          "number": "7",
+          "name": "Кобызев Никита",
+          "points": 9,
+          "fg2": 4,
+          "fg2a": 8,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 1,
+          "fta": 4,
+          "url": "https://yadi.sk/i/qF-JBHMsEqjmOw"
+        },
+        {
+          "number": "11",
+          "name": "Туктаров Артур",
+          "points": 6,
+          "fg2": 2,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 4,
+          "ft": 2,
+          "fta": 2,
+          "url": "https://yadi.sk/i/F5kY7RCH8gQk4g"
+        },
+        {
+          "number": "13",
+          "name": "Соболев Антон",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "18",
+          "name": "Крустс Степан",
+          "points": 26,
+          "fg2": 7,
+          "fg2a": 17,
+          "fg3": 4,
+          "fg3a": 14,
+          "ft": 0,
+          "fta": 0,
+          "missing": 1,
+          "url": "https://yadi.sk/i/Q8s4qkUkT9tFSA"
+        },
+        {
+          "number": "21",
+          "name": "Султанов Эдуард",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/C8lXH7ChTEJviQ"
+        },
+        {
+          "number": "23",
+          "name": "Мануров Вадим",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 1,
+          "fg3a": 5,
+          "ft": 0,
+          "fta": 2,
+          "url": "https://yadi.sk/i/N6Ob8P4rGC_oXw"
+        },
+        {
+          "number": "91",
+          "name": "Носорев Владислав",
+          "points": 9,
+          "fg2": 3,
+          "fg2a": 7,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 3,
+          "fta": 4,
+          "url": "https://yadi.sk/i/-6AhL54xzfzaGg"
+        }
+      ]
+    },
+    {
+      "name": "Башнефть-Добыча",
+      "score": 84,
+      "players": [
+        {
+          "number": "1",
+          "name": "Асилов Тимур",
+          "points": 7,
+          "fg2": 2,
+          "fg2a": 6,
+          "fg3": 1,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/L_DgLx8Afwz5_g"
+        },
+        {
+          "number": "4",
+          "name": "Авдюшкин Егор",
+          "points": 13,
+          "fg2": 6,
+          "fg2a": 7,
+          "fg3": 0,
+          "fg3a": 4,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/XG1Zcl3hIDinFA"
+        },
+        {
+          "number": "10",
+          "name": "Анисимов Владислав",
+          "points": 15,
+          "fg2": 4,
+          "fg2a": 6,
+          "fg3": 2,
+          "fg3a": 8,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/NFtLJ_H2gArF3A"
+        },
+        {
+          "number": "12",
+          "name": "Шагиев Салават",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 4,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "13",
+          "name": "Кудачкин Игорь",
+          "points": 22,
+          "fg2": 8,
+          "fg2a": 11,
+          "fg3": 2,
+          "fg3a": 8,
+          "ft": 0,
+          "fta": 0,
+          "missing": 1,
+          "url": "https://yadi.sk/i/63n29TT0pbPhgw"
+        },
+        {
+          "number": "15",
+          "name": "Баянов Тимур",
+          "points": 10,
+          "fg2": 3,
+          "fg2a": 5,
+          "fg3": 1,
+          "fg3a": 4,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/O94Buvk7u9QPIw"
+        },
+        {
+          "number": "19",
+          "name": "Валиев Азат",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "20",
+          "name": "Сухорук Кирилл",
+          "points": 11,
+          "fg2": 5,
+          "fg2a": 5,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 1,
+          "fta": 1,
+          "missing": 1,
+          "url": "https://yadi.sk/i/9COjm2d4CcaHHg"
+        },
+        {
+          "number": "21",
+          "name": "Архипов Михаил",
+          "points": 6,
+          "fg2": 3,
+          "fg2a": 5,
+          "fg3": 0,
+          "fg3a": 8,
+          "ft": 0,
+          "fta": 4,
+          "url": "https://yadi.sk/i/zEXlbLznHMp0xQ"
+        }
+      ]
+    }
+  ],
+  "division": "razvitie",
+  "missing": 4
+}

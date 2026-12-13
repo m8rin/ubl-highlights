@@ -16,6 +16,23 @@
     ]
   },
   {
+    "gameId": 1125857,
+    "date": "2026-12-13",
+    "title": "LEO – Башнефть-Добыча",
+    "division": "razvitie",
+    "missing": 4,
+    "teams": [
+      {
+        "name": "LEO",
+        "score": 58
+      },
+      {
+        "name": "Башнефть-Добыча",
+        "score": 84
+      }
+    ]
+  },
+  {
     "gameId": 1125803,
     "date": "2026-12-12",
     "title": "Kumpan Terra – БК \"Чемпион-юниор\"",

@@ -35,9 +35,19 @@ jobs:
       - run: npm ci --ignore-scripts
       - run: node --test tests/*.test.cjs
       - name: Update selected player stats and photos
+        id: player_cards
+        continue-on-error: true
         run: node scripts/sync-player-cards.mjs --mode="$CARD_SYNC_MODE"
       - name: Update selected match infographics
+        id: match_cards
+        continue-on-error: true
         run: node scripts/sync-match-cards.mjs --mode="$CARD_SYNC_MODE"
+      - name: Report card update problems
+        if: steps.player_cards.outcome == 'failure' || steps.match_cards.outcome == 'failure'
+        run: |
+          echo '::warning::Card update failed. Publishing available data; existing cached cards are preserved.'
+          echo '### Card update needs attention' >> "$GITHUB_STEP_SUMMARY"
+          echo 'The site is published with available data. Check the player and match card update logs; retry the update when the source recovers.' >> "$GITHUB_STEP_SUMMARY"
       - name: Build profiles and publication metadata
         run: node scripts/build-profile-index.mjs
       - name: Save updated data
@@ -47,9 +57,35 @@ jobs:
           git add cards match-cards profiles assets/cards
           if ! git diff --cached --quiet; then
             git commit -m 'Update cached card data and profiles'
-            git pull --rebase origin main
-            git push
           fi
+          for attempt in 1 2 3; do
+            git fetch origin main
+            if ! git rebase origin/main; then
+              # Profiles are generated. Keep the upstream version during rebase,
+              # then rebuild it from the combined game/card data below.
+              conflicts=$(git diff --name-only --diff-filter=U)
+              if [ -z "$conflicts" ] || printf '%s\n' "$conflicts" | grep -qv '^profiles/'; then
+                git rebase --abort
+                exit 1
+              fi
+              while IFS= read -r file; do
+                git restore --source=HEAD --staged --worktree -- "$file"
+              done <<< "$conflicts"
+              GIT_EDITOR=true git rebase --continue
+            fi
+            node scripts/build-profile-index.mjs
+            git add profiles
+            if ! git diff --cached --quiet; then
+              git commit -m 'Rebuild profiles after integrating latest games'
+            fi
+            if git push origin HEAD:main; then
+              break
+            fi
+            if [ "$attempt" -eq 3 ]; then
+              echo '::error::Could not save generated data after three attempts.'
+              exit 1
+            fi
+          done
       - name: Prepare static site
         run: |
           mkdir _site

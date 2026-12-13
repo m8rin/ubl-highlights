@@ -33,6 +33,22 @@
     ]
   },
   {
+    "gameId": 1125856,
+    "date": "2026-12-13",
+    "title": "Бк Чемпион – M1GOS",
+    "division": "razvitie",
+    "teams": [
+      {
+        "name": "Бк Чемпион",
+        "score": 86
+      },
+      {
+        "name": "M1GOS",
+        "score": 75
+      }
+    ]
+  },
+  {
     "gameId": 1125803,
     "date": "2026-12-12",
     "title": "Kumpan Terra – БК \"Чемпион-юниор\"",

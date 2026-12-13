@@ -18,8 +18,12 @@ export async function asset(relative,signal,required=false) {
     const r=await fetch(new URL(relative,base),{signal}); if(!r.ok) throw Error('Файл изображения недоступен');
     const b=await r.blob(); if(b.size>8000000) throw Error('Слишком большое изображение');
     const value=await new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(reader.result);reader.onerror=reject;reader.readAsDataURL(b);});
+    // Validate before caching: a successful HTTP response can still contain an
+    // image the browser cannot decode. Optional media then uses the template fallback.
+    const img=new Image();img.src=value;await img.decode();
+    signal?.throwIfAborted();
     assetCache.set(relative,value); return value;
-  } catch(e) { if(signal.aborted || required) throw e; return ''; }
+  } catch(e) { if(signal?.aborted) throw e; if(required) throw Error('Не удалось загрузить изображение оформления карточки. Повторите попытку.',{cause:e}); return ''; }
 }
 export async function generate(entry,signal) {
   const id=Number(entry.game.gameId); if(!Number.isSafeInteger(id)||id<=0) throw Error('Неверный номер матча.');

@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "gameId": 1125854,
+  "date": "2026-12-13",
+  "time": "13:00",
+  "division": "razvitie",
+  "stats": {
+    "teams": [
+      {
+        "name": "Молодость",
+        "score": 62,
+        "logo": "assets/cards/match/9fb94651c2608a106b93bb1f3c30031c61de9a1f1ef793276e2b7fb3ec4a3462.png"
+      },
+      {
+        "name": "Юрматы",
+        "score": 87,
+        "logo": "assets/cards/match/ee227e1292094f29bd88df7b373de77675a4f0a2e6bce04376c3e6138962ec1c.png"
+      }
+    ],
+    "periods": [
+      "14:18",
+      "16:26",
+      "15:19",
+      "17:24"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "40%",
+          "54%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "18%",
+          "26%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "71%",
+          "90%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "49",
+          "47"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "12",
+          "21"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Токарь",
+            "firstName": "Никита",
+            "value": "18",
+            "photo": "assets/cards/match/e9ee34ef0ded82f390121f23c9ebcfdb9044e36e2cd2accde749301362b62630.jpg"
+          },
+          {
+            "lastName": "Мухутдинов",
+            "firstName": "Раушан",
+            "value": "13",
+            "photo": "assets/cards/match/10999a5134d5c6da76b30b46fb467fb0dbe247c1d5417e43ef302d9d43db79f6.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Хафизов",
+            "firstName": "Данил",
+            "value": "8",
+            "photo": "assets/cards/match/eb54f4a30c094bba507b4fa0b8c2cd124f55c8a08a052dc357e5757ab1d1ae8b.jpg"
+          },
+          {
+            "lastName": "Ермаков",
+            "firstName": "Артем",
+            "value": "7",
+            "photo": "assets/cards/match/dbf69ed38b7a520e8d7b97c71db8d14a7bba8a095152df58cb4c56c298ce6562.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Токарь",
+            "firstName": "Никита",
+            "value": "5",
+            "photo": "assets/cards/match/e9ee34ef0ded82f390121f23c9ebcfdb9044e36e2cd2accde749301362b62630.jpg"
+          },
+          {
+            "lastName": "Мухутдинов",
+            "firstName": "Раушан",
+            "value": "4",
+            "photo": "assets/cards/match/10999a5134d5c6da76b30b46fb467fb0dbe247c1d5417e43ef302d9d43db79f6.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

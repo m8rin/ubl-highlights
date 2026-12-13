@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-13",
+  "gameId": 1125855,
+  "title": "Феникс – R2 oil",
+  "teams": [
+    {
+      "name": "Феникс",
+      "score": 76,
+      "players": [
+        {
+          "number": "4",
+          "name": "Якупов Алмаз",
+          "points": 26,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 8,
+          "fg3a": 17,
+          "ft": 0,
+          "fta": 2,
+          "url": "https://yadi.sk/i/KxZ_s8hz1O_vSw"
+        },
+        {
+          "number": "5",
+          "name": "Андриянов Никита",
+          "points": 10,
+          "fg2": 2,
+          "fg2a": 3,
+          "fg3": 2,
+          "fg3a": 6,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/QK3p7RsNv79piw"
+        },
+        {
+          "number": "7",
+          "name": "Вязовцев Виктор",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/iRjmKuqTpGkvlw"
+        },
+        {
+          "number": "9",
+          "name": "Бажин Максим",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 1,
+          "fg3a": 7,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/0gXg1N5RrSSOcA"
+        },
+        {
+          "number": "11",
+          "name": "Сакин Булат",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 6,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/-DgcY061pZUdNA"
+        },
+        {
+          "number": "13",
+          "name": "Султанов Алмаз",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "15",
+          "name": "Прохоров Александр",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "17",
+          "name": "Коломейцев Владислав",
+          "points": 22,
+          "fg2": 3,
+          "fg2a": 5,
+          "fg3": 5,
+          "fg3a": 7,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/ZhHfDMk-wDfbLA"
+        },
+        {
+          "number": "22",
+          "name": "Ахметов Денис",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 1,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/xD9L4ut_yw_oOw"
+        },
+        {
+          "number": "24",
+          "name": "Гиззатуллин Руслан",
+          "points": 2,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 2,
+          "fta": 2
+        },
+        {
+          "number": "26",
+          "name": "Козлов Дмитрий",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 2,
+          "url": "https://yadi.sk/i/LcvrzVV9btM1fQ"
+        },
+        {
+          "number": "50",
+          "name": "Почекутов Егор",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 5,
+          "ft": 0,
+          "fta": 2,
+          "url": "https://yadi.sk/i/hAaUevwBadnm5g"
+        }
+      ]
+    },
+    {
+      "name": "R2 oil",
+      "score": 57,
+      "players": [
+        {
+          "number": "2",
+          "name": "Мударисов Рамиль",
+          "points": 11,
+          "fg2": 2,
+          "fg2a": 4,
+          "fg3": 1,
+          "fg3a": 2,
+          "ft": 4,
+          "fta": 4,
+          "url": "https://yadi.sk/i/j4GXz911VnsL5A"
+        },
+        {
+          "number": "3",
+          "name": "Привалов Михаил",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 1,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/L0sFKuxn7iSdLA"
+        },
+        {
+          "number": "5",
+          "name": "Баранцев Арсений",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 2,
+          "url": "https://yadi.sk/i/ABPyiE2Af0AD3w"
+        },
+        {
+          "number": "7",
+          "name": "Власов Егор",
+          "points": 9,
+          "fg2": 2,
+          "fg2a": 2,
+          "fg3": 1,
+          "fg3a": 1,
+          "ft": 2,
+          "fta": 4,
+          "url": "https://yadi.sk/i/LR-9DeRdnqGdIg"
+        },
+        {
+          "number": "9",
+          "name": "Усенко Роман",
+          "points": 11,
+          "fg2": 4,
+          "fg2a": 8,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 3,
+          "fta": 5,
+          "url": "https://yadi.sk/i/20ctNlTV3gGVLg"
+        },
+        {
+          "number": "10",
+          "name": "Баранцев Евгений",
+          "points": 3,
+          "fg2": 1,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/fxld8mLNZgPQjA"
+        },
+        {
+          "number": "11",
+          "name": "Огальцов Максим",
+          "points": 5,
+          "fg2": 2,
+          "fg2a": 6,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 1,
+          "fta": 1,
+          "url": "https://yadi.sk/i/4ke9YLCEooxdQg"
+        },
+        {
+          "number": "12",
+          "name": "Валов Андрей",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 5,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/mhOfAnnAaXbkgQ"
+        },
+        {
+          "number": "14",
+          "name": "Азаматов Ильсур",
+          "points": 5,
+          "fg2": 2,
+          "fg2a": 5,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/aAQqxFO2IEv_Pw"
+        },
+        {
+          "number": "17",
+          "name": "Устюгов Степан",
+          "points": 4,
+          "fg2": 1,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 2,
+          "fta": 2,
+          "url": "https://yadi.sk/i/T1YzQK9jfdCakg"
+        },
+        {
+          "number": "22",
+          "name": "Матвеев Дмитрий",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        }
+      ]
+    }
+  ],
+  "division": "razvitie"
+}

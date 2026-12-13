@@ -49,6 +49,22 @@
     ]
   },
   {
+    "gameId": 1125855,
+    "date": "2026-12-13",
+    "title": "Феникс – R2 oil",
+    "division": "razvitie",
+    "teams": [
+      {
+        "name": "Феникс",
+        "score": 76
+      },
+      {
+        "name": "R2 oil",
+        "score": 57
+      }
+    ]
+  },
+  {
     "gameId": 1125803,
     "date": "2026-12-12",
     "title": "Kumpan Terra – БК \"Чемпион-юниор\"",

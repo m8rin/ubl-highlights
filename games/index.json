@@ -1,5 +1,21 @@
 [
   {
+    "gameId": 1125891,
+    "date": "2026-12-19",
+    "title": "УКРТБ – Витязь-УАПО",
+    "division": "pretend",
+    "teams": [
+      {
+        "name": "УКРТБ",
+        "score": 69
+      },
+      {
+        "name": "Витязь-УАПО",
+        "score": 83
+      }
+    ]
+  },
+  {
     "gameId": 1125890,
     "date": "2026-12-19",
     "title": "Avers Stones – БГАУ",

@@ -112,6 +112,22 @@
     ]
   },
   {
+    "gameId": 1125804,
+    "date": "2026-12-19",
+    "title": "RILI Basket – Double shot",
+    "division": "start",
+    "teams": [
+      {
+        "name": "RILI Basket",
+        "score": 59
+      },
+      {
+        "name": "Double shot",
+        "score": 87
+      }
+    ]
+  },
+  {
     "gameId": 1125858,
     "date": "2026-12-13",
     "title": "Старички – Динамо-юниор",

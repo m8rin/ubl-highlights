@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-19",
+  "gameId": 1125804,
+  "title": "RILI Basket – Double shot",
+  "teams": [
+    {
+      "name": "RILI Basket",
+      "score": 59,
+      "players": [
+        {
+          "number": "1",
+          "name": "Рыскулов Сынгиз",
+          "points": 13,
+          "fg2": 2,
+          "fg2a": 8,
+          "fg3": 3,
+          "fg3a": 12,
+          "ft": 0,
+          "fta": 1,
+          "url": "https://yadi.sk/i/8qArB6zc3rF8XA"
+        },
+        {
+          "number": "3",
+          "name": "Газин Линар",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "5",
+          "name": "Саидов Амиран",
+          "points": 5,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 1,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/0ZQOYgkD2U9R2g"
+        },
+        {
+          "number": "7",
+          "name": "Алентьев Николай",
+          "points": 10,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 2,
+          "fg3a": 4,
+          "ft": 4,
+          "fta": 6,
+          "url": "https://yadi.sk/i/aadIic-pZYbRyQ"
+        },
+        {
+          "number": "9",
+          "name": "Исангулов Мират",
+          "points": 6,
+          "fg2": 2,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 2,
+          "fta": 3,
+          "url": "https://yadi.sk/i/On2QeGG_EycnAg"
+        },
+        {
+          "number": "13",
+          "name": "Баймурзин Эмиль",
+          "points": 20,
+          "fg2": 7,
+          "fg2a": 9,
+          "fg3": 2,
+          "fg3a": 7,
+          "ft": 0,
+          "fta": 2,
+          "url": "https://yadi.sk/i/3LmON93GoN1W_w"
+        },
+        {
+          "number": "27",
+          "name": "Андреев Богдан",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "30",
+          "name": "Сабитов Шамиль",
+          "points": 5,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 1,
+          "fg3a": 3,
+          "ft": 2,
+          "fta": 4,
+          "url": "https://yadi.sk/i/IWWf9EjZ_xIAjg"
+        }
+      ]
+    },
+    {
+      "name": "Double shot",
+      "score": 87,
+      "players": [
+        {
+          "number": "3",
+          "name": "Юсупов Данил",
+          "points": 18,
+          "fg2": 9,
+          "fg2a": 12,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/gUPhHaihyWWUhA"
+        },
+        {
+          "number": "4",
+          "name": "Малахов Евгений",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "8",
+          "name": "Еремин Кирилл",
+          "points": 10,
+          "fg2": 5,
+          "fg2a": 7,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/QMDEJohpsJDRvA"
+        },
+        {
+          "number": "9",
+          "name": "Хайретдинов Данил",
+          "points": 6,
+          "fg2": 3,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/OR44its7euWH5A"
+        },
+        {
+          "number": "10",
+          "name": "Халилов Тагир",
+          "points": 6,
+          "fg2": 0,
+          "fg2a": 5,
+          "fg3": 2,
+          "fg3a": 4,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/tE11icQjljg0Eg"
+        },
+        {
+          "number": "11",
+          "name": "Мясников Макар",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 1,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/sYxPN-iK3w22Jg"
+        },
+        {
+          "number": "12",
+          "name": "Зиннуров Тагир",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "15",
+          "name": "Файзуллин Равиль",
+          "points": 15,
+          "fg2": 0,
+          "fg2a": 3,
+          "fg3": 5,
+          "fg3a": 7,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/_EJ6_P54fTSwNQ"
+        },
+        {
+          "number": "20",
+          "name": "Курапов Валерий",
+          "points": 7,
+          "fg2": 2,
+          "fg2a": 4,
+          "fg3": 1,
+          "fg3a": 4,
+          "ft": 0,
+          "fta": 2,
+          "url": "https://yadi.sk/i/pZXPEY34HU22IQ"
+        },
+        {
+          "number": "23",
+          "name": "Вафин Булат",
+          "points": 8,
+          "fg2": 4,
+          "fg2a": 7,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/Yd9XAsm8JXiidg"
+        },
+        {
+          "number": "33",
+          "name": "Синявский Тимофей",
+          "points": 6,
+          "fg2": 3,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/tRAASF7fxK8Rog"
+        },
+        {
+          "number": "69",
+          "name": "Костицин Кирилл",
+          "points": 8,
+          "fg2": 3,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 2,
+          "fta": 2,
+          "url": "https://yadi.sk/i/efj_SQQOL0RDnw"
+        }
+      ]
+    }
+  ],
+  "division": "start"
+}

@@ -23,13 +23,21 @@ export async function deploymentChanged(hash,api){
   const [status]=await api(`deployments/${deployment.id}/statuses?per_page=1`);
   return status?.state!=='success'||status.description!==prefix+hash;
 }
-export async function recordDeployment(hash,sha,api,pageUrl){
+export async function recordDeployment(hash,sha,api,pageUrl,{attempts=12,wait=()=>new Promise(resolve=>setTimeout(resolve,5000))}={}){
   if(!validHash(hash)||!/^[a-f0-9]{40}$/.test(sha??''))throw Error('Некорректные данные публикации');
   const [deployment]=await api('deployments?environment=github-pages&per_page=1');
   if(!deployment||deployment.sha!==sha)throw Error('Последняя публикация относится к другому коммиту');
-  const [status]=await api(`deployments/${deployment.id}/statuses?per_page=1`);
-  if(status?.state!=='success')throw Error('Публикация ещё не завершена успешно');
-  await api(`deployments/${deployment.id}/statuses`,{state:'success',description:prefix+hash,environment:'github-pages',environment_url:pageUrl||status.environment_url,log_url:status.log_url,auto_inactive:false});
+  // Pages may finish before the deployments REST API exposes its success status.
+  for(let attempt=0;attempt<attempts;attempt++){
+    const [status]=await api(`deployments/${deployment.id}/statuses?per_page=1`);
+    if(status?.state==='success'){
+      await api(`deployments/${deployment.id}/statuses`,{state:'success',description:prefix+hash,environment:'github-pages',environment_url:pageUrl||status.environment_url,log_url:status.log_url,auto_inactive:false});
+      return;
+    }
+    if(['failure','error','inactive'].includes(status?.state)||attempt===attempts-1)break;
+    await wait();
+  }
+  throw Error('Публикация ещё не завершена успешно');
 }
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){
   const mode=process.argv[2],hash=process.env.SITE_HASH;

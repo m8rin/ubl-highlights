@@ -55,7 +55,7 @@ test('проверка деплоя учитывает только текущу
   for(const state of ['failure','in_progress','inactive']){
     status={...status,state,description:`Site sha256: ${hash}`};
     assert.equal(await deploymentChanged(hash,api),true);
-    await assert.rejects(recordDeployment(hash,sha,api),/не завершена/);
+    await assert.rejects(recordDeployment(hash,sha,api,undefined,{attempts:1}),/не завершена/);
   }
   assert.equal(calls.filter(call=>call.body).length,0);
   status={...status,state:'success'};
@@ -66,4 +66,23 @@ test('проверка деплоя учитывает только текущу
   latest=null;assert.equal(await deploymentChanged(hash,api),true);
   await assert.rejects(deploymentChanged('bad',api),/контрольная сумма/);
   await assert.rejects(deploymentChanged(hash,async()=>{throw Error('rate limit');}),/rate limit/);
+});
+
+test('метка публикации ожидает отложенный успех API; конечная ошибка не создаёт метку',async()=>{
+  const {recordDeployment}=await import('../scripts/deployment-state.mjs');
+  const hash='a'.repeat(64),sha='b'.repeat(40),posted=[];
+  const states=['queued','in_progress','success'];let waits=0;
+  const api=async(resource,body)=>{
+    if(resource.startsWith('deployments?'))return [{id:1,sha}];
+    if(body){posted.push(body);return body;}
+    return [{state:states.shift(),environment_url:'https://example.test'}];
+  };
+  await recordDeployment(hash,sha,api,undefined,{wait:async()=>{waits++;}});
+  assert.equal(waits,2);assert.equal(posted.length,1);
+  assert.equal(posted[0].description,`Site sha256: ${hash}`);
+  const failed=async(resource,body)=>{
+    assert.equal(body,undefined,'неудачный деплой не получает метку успеха');
+    return resource.startsWith('deployments?')?[{id:2,sha}]:[{state:'failure'}];
+  };
+  await assert.rejects(recordDeployment(hash,sha,failed,undefined,{wait:async()=>assert.fail('терминальная ошибка не требует ожидания')}),/не завершена/);
 });

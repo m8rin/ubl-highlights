@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-19",
+  "gameId": 1125808,
+  "title": "Юрматы NEXT – Kumpan Terra",
+  "teams": [
+    {
+      "name": "Юрматы NEXT",
+      "score": 64,
+      "players": [
+        {
+          "number": "7",
+          "name": "Ермаков Артем",
+          "points": 17,
+          "fg2": 2,
+          "fg2a": 3,
+          "fg3": 3,
+          "fg3a": 9,
+          "ft": 4,
+          "fta": 4,
+          "url": "https://yadi.sk/i/voTDARDcw9lkRw"
+        },
+        {
+          "number": "11",
+          "name": "Бураншин Салават",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 4,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "20",
+          "name": "Гизатуллин Саид",
+          "points": 5,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 1,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/EL8VrVzs0gvp1Q"
+        },
+        {
+          "number": "25",
+          "name": "Файрушин Тимур",
+          "points": 8,
+          "fg2": 4,
+          "fg2a": 6,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 1,
+          "url": "https://yadi.sk/i/XJLY13Csp_-MGA"
+        },
+        {
+          "number": "26",
+          "name": "Селиверстов Савелий",
+          "points": 4,
+          "fg2": 1,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 2,
+          "fta": 6,
+          "url": "https://yadi.sk/i/5C_L95ZemyFnSQ"
+        },
+        {
+          "number": "28",
+          "name": "Сафаргалин Самат",
+          "points": 8,
+          "fg2": 3,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 2,
+          "fta": 2,
+          "url": "https://yadi.sk/i/VkH04Hi29INpKw"
+        },
+        {
+          "number": "30",
+          "name": "Ахметов Амир",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "33",
+          "name": "Квашук Климент",
+          "points": 2,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 2,
+          "fta": 2
+        },
+        {
+          "number": "36",
+          "name": "Сергун Ярослав",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "44",
+          "name": "Васильев Роман",
+          "points": 6,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 2,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/VYu8gU4-LnxrsQ"
+        },
+        {
+          "number": "66",
+          "name": "Бараев Тагир",
+          "points": 14,
+          "fg2": 1,
+          "fg2a": 3,
+          "fg3": 4,
+          "fg3a": 5,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/qju-QqJfHE8bjA"
+        },
+        {
+          "number": "67",
+          "name": "Салимов Рустам",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        }
+      ]
+    },
+    {
+      "name": "Kumpan Terra",
+      "score": 82,
+      "players": [
+        {
+          "number": "1",
+          "name": "Шендер Вячеслав",
+          "points": 17,
+          "fg2": 5,
+          "fg2a": 8,
+          "fg3": 2,
+          "fg3a": 4,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/sfn43xWT5Q3ayw"
+        },
+        {
+          "number": "2",
+          "name": "Абдрахманов Тимур",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/fygqzL0cZIDFug"
+        },
+        {
+          "number": "3",
+          "name": "Шишкин Иван",
+          "points": 16,
+          "fg2": 8,
+          "fg2a": 13,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/ojlUmIZakM1q_Q"
+        },
+        {
+          "number": "4",
+          "name": "Кузнецов Константин",
+          "points": 6,
+          "fg2": 3,
+          "fg2a": 7,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 2,
+          "url": "https://yadi.sk/i/BPLJyUG4kGPfoA"
+        },
+        {
+          "number": "7",
+          "name": "Джомечиа Тиамбе",
+          "points": 7,
+          "fg2": 2,
+          "fg2a": 5,
+          "fg3": 1,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/r7McnE5yP_ymMg"
+        },
+        {
+          "number": "9",
+          "name": "Кириллов Константин",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 1,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/xdzzuNoN5dxM0Q"
+        },
+        {
+          "number": "10",
+          "name": "Чувалов Роман",
+          "points": 25,
+          "fg2": 5,
+          "fg2a": 8,
+          "fg3": 4,
+          "fg3a": 6,
+          "ft": 3,
+          "fta": 4,
+          "url": "https://yadi.sk/i/BuJZUcfwikbw-w"
+        },
+        {
+          "number": "24",
+          "name": "Салоу Абдул",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "26",
+          "name": "Фоминых Егор",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "28",
+          "name": "Шакиров Дамир",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "30",
+          "name": "Власов Михаил",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "0",
+          "name": "Владимиров Андрей",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/AKRyRq0n4nJTMA"
+        }
+      ]
+    }
+  ],
+  "division": "start"
+}

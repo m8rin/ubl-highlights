@@ -16,6 +16,22 @@
     ]
   },
   {
+    "gameId": 1125808,
+    "date": "2026-12-19",
+    "title": "Юрматы NEXT – Kumpan Terra",
+    "division": "start",
+    "teams": [
+      {
+        "name": "Юрматы NEXT",
+        "score": 64
+      },
+      {
+        "name": "Kumpan Terra",
+        "score": 82
+      }
+    ]
+  },
+  {
     "gameId": 1125858,
     "date": "2026-12-13",
     "title": "Старички – Динамо-юниор",

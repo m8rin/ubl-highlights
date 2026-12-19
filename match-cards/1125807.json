@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "gameId": 1125807,
+  "date": "2026-12-19",
+  "time": "14:30",
+  "division": "start",
+  "stats": {
+    "teams": [
+      {
+        "name": "БК \"Чемпион-юниор\"",
+        "score": 65,
+        "logo": "assets/cards/match/39ab0fc9ecadfa4e42bf7aa1d52d4588038f1750917ac8529089e709ba98316e.png"
+      },
+      {
+        "name": "Уфанет",
+        "score": 60,
+        "logo": "assets/cards/match/f65a415811dfb1b42241e1dd16bcf9fd6f9d44d82911076bed9ecf9c90011fac.png"
+      }
+    ],
+    "periods": [
+      "12:9",
+      "15:24",
+      "23:14",
+      "15:13"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "47%",
+          "43%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "28%",
+          "35%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "64%",
+          "50%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "41",
+          "38"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "12",
+          "11"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Шабаков",
+            "firstName": "Ринат",
+            "value": "29",
+            "photo": "assets/cards/match/a9bf8f3704f8323075cb31ff304a5588836a6f9f718821b8a8818356d9115b40.jpg"
+          },
+          {
+            "lastName": "Султанбаев",
+            "firstName": "Артур",
+            "value": "22",
+            "photo": "assets/cards/match/5f3f0eb6828f5733e5438c01b2b35c3ebbeb9dc50a33b3c816b80f0fd44b8eed.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Шабаков",
+            "firstName": "Ринат",
+            "value": "10",
+            "photo": "assets/cards/match/a9bf8f3704f8323075cb31ff304a5588836a6f9f718821b8a8818356d9115b40.jpg"
+          },
+          {
+            "lastName": "Аюпов",
+            "firstName": "Рубин",
+            "value": "10",
+            "photo": "assets/cards/match/efd3d681aed7e0c81ce0cdc824112f51bf2719f7eccb8f8919e0d3b61d3c2d0b.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Антипин",
+            "firstName": "Роман",
+            "value": "4",
+            "photo": "assets/cards/match/a5decef0f591513e82ed5c8a4efbe43d5f77c87eca7db2cd7082a9af81c8b488.jpg"
+          },
+          {
+            "lastName": "Бахтиев",
+            "firstName": "Ильгиз",
+            "value": "3",
+            "photo": "assets/cards/match/fe305b4d1ff8c18d4eedbfef4cb471ca85dd10299847af130ae446d9d112bb32.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  "sourceHash": "a0e8c879f0a8989ec56d1b686a5b21bf4b3d1d5e4e3f03c9cace9e428297f4bd"
+}

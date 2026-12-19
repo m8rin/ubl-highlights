@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "gameId": 1125890,
+  "date": "2026-12-19",
+  "time": "16:00",
+  "division": "pretend",
+  "stats": {
+    "teams": [
+      {
+        "name": "Avers Stones",
+        "score": 59,
+        "logo": "assets/cards/match/451d6617891ed748bd0702c0ded3fcfbee6428decbc08ffdf42ca806958b69bc.png"
+      },
+      {
+        "name": "БГАУ",
+        "score": 55,
+        "logo": "assets/cards/match/88465fe5ba0d840148227f7301e1f94f1fa9d3240feb9b5a39713a90a9d274dc.png"
+      }
+    ],
+    "periods": [
+      "13:13",
+      "9:16",
+      "19:19",
+      "18:7"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "41%",
+          "33%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "20%",
+          "30%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "50%",
+          "47%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "56",
+          "44"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "9",
+          "12"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Ильяшенко",
+            "firstName": "Семён",
+            "value": "11",
+            "photo": "assets/cards/match/e420b2e760ec2095f1771949e94becc5d3dc96bcfbe7af72e7b71f0896e62e6f.jpg"
+          },
+          {
+            "lastName": "Кригер",
+            "firstName": "Кирилл",
+            "value": "14",
+            "photo": "assets/cards/match/f7c3c4a59c480548711a6f57b475ca3df4a5a30d4928207dd26752b002c35ef5.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Лаврухин",
+            "firstName": "Максим",
+            "value": "14",
+            "photo": "assets/cards/match/29b70f14c661b1239eec73bcd48924765bef49302b5365696498cc469b03e639.jpg"
+          },
+          {
+            "lastName": "Кригер",
+            "firstName": "Кирилл",
+            "value": "8",
+            "photo": "assets/cards/match/f7c3c4a59c480548711a6f57b475ca3df4a5a30d4928207dd26752b002c35ef5.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Шапошников",
+            "firstName": "Егор",
+            "value": "3",
+            "photo": "assets/cards/match/91acdba6fe5bbcaed92cc11d22823c5a5fd5a9f26ea93c0fa69328868e512845.jpg"
+          },
+          {
+            "lastName": "Кригер",
+            "firstName": "Кирилл",
+            "value": "3",
+            "photo": "assets/cards/match/f7c3c4a59c480548711a6f57b475ca3df4a5a30d4928207dd26752b002c35ef5.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  "sourceHash": "631a23df4ffb45c03d80a9bb0e6136954615fcddf7ac421f7bc0a5d967ab582b"
+}

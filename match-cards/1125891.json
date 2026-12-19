@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "gameId": 1125891,
+  "date": "2026-12-19",
+  "time": "14:30",
+  "division": "pretend",
+  "stats": {
+    "teams": [
+      {
+        "name": "УКРТБ",
+        "score": 69,
+        "logo": "assets/cards/match/57bcfb095faf356fa4d42f5d484da82fab988a66b145ec295af896cfa67ae6ee.png"
+      },
+      {
+        "name": "Витязь-УАПО",
+        "score": 83,
+        "logo": "assets/cards/match/0134217e611f1cd8cd76f8f540f827839c976909b29c99b7b69fe5755059a276.png"
+      }
+    ],
+    "periods": [
+      "9:23",
+      "19:16",
+      "19:22",
+      "22:22"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "37%",
+          "54%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "22%",
+          "7%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "69%",
+          "61%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "45",
+          "58"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "8",
+          "20"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Федоров",
+            "firstName": "Иван",
+            "value": "35",
+            "photo": "assets/cards/match/51db2a1f4f5286eb2765ba94272222df7562c2ba5fa5c4c1bd8fe00dac610961.jpg"
+          },
+          {
+            "lastName": "Галимов",
+            "firstName": "Азат",
+            "value": "18",
+            "photo": "assets/cards/match/483768e53e4462387f7d2a0180278a589cf79e0720b2ff5ef25a6ede46b76d24.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Насыров",
+            "firstName": "Дамир",
+            "value": "10",
+            "photo": "assets/cards/match/bd61a1fdf2d74c29f100dac8ab65f88535907a19d1d1dcc7dce071e8915b72b0.jpg"
+          },
+          {
+            "lastName": "Трубин",
+            "firstName": "Юрий",
+            "value": "14",
+            "photo": "assets/cards/match/895dfbdb43752cc5f325ae68ac2560f616ab484f532f5018a59f71cf494bde4a.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Губачев",
+            "firstName": "Михаил",
+            "value": "3",
+            "photo": "assets/cards/match/faa0cebe4cb83feb1bf4305627ef7aa981f589fc2b73e0eadb234f249da178ec.jpg"
+          },
+          {
+            "lastName": "Ахмедин",
+            "firstName": "Рамазан",
+            "value": "3",
+            "photo": "assets/cards/match/c2f3dbd6e22505f8d99335d31d297037aa3acb7d3edd67f28f9eaa222a172af3.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  "sourceHash": "c639655864cac0822ff7e5e7ddee452828f7c56742db5c701d8d8a3d6f679696"
+}

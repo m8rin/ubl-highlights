@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "gameId": 1125806,
+  "date": "2026-12-19",
+  "time": "10:00",
+  "division": "start",
+  "stats": {
+    "teams": [
+      {
+        "name": "Арслан - БГПУ",
+        "score": 72,
+        "logo": "assets/cards/match/7a9900c375abedc7ea09d0e000c3aebb480378916376ad3017e301f88db7b380.png"
+      },
+      {
+        "name": "УФСИН по РБ",
+        "score": 46,
+        "logo": "assets/cards/match/f0c20916f46c12f966815f08d809769b2d530242559962faf06e8782c11a89a3.png"
+      }
+    ],
+    "periods": [
+      "20:11",
+      "13:14",
+      "22:8",
+      "17:13"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "61%",
+          "36%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "27%",
+          "19%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "57%",
+          "50%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "45",
+          "38"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "15",
+          "10"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Салов",
+            "firstName": "Данил",
+            "value": "23",
+            "photo": "assets/cards/match/ca16c7dd5c5d3c52117a30e248176f9a06b2e512331c10c23c9da5712e1762fa.jpg"
+          },
+          {
+            "lastName": "Бебенин",
+            "firstName": "Алексей",
+            "value": "9",
+            "photo": "assets/cards/match/59081ecb24762d6309e0d48169d8ed5454699891e0c857540efcc6a3c33fb0fd.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Фаткулин",
+            "firstName": "Алан",
+            "value": "10",
+            "photo": "assets/cards/match/67ac336e67428805738e24e0141237ae84aa7d6fa503452b0918e451a191181e.jpg"
+          },
+          {
+            "lastName": "Салихов",
+            "firstName": "Денис",
+            "value": "8",
+            "photo": "assets/cards/match/5182039f3a48febbfa1021ac58f3cfcaf6f0a27e7280aa52954bbb9e5dba3171.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Горбатиков",
+            "firstName": "Архип",
+            "value": "7",
+            "photo": "assets/cards/match/eee3846ae036fb1df66b0f332393368f20ca8a56b1625b2dd93a63c3748d0cbb.jpg"
+          },
+          {
+            "lastName": "Батталов",
+            "firstName": "Радмир",
+            "value": "4",
+            "photo": "assets/cards/match/86c36ec237f6ec48dfdb3aafbe67685bd51b3fc21842da4d606c45447ccf9c23.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  "sourceHash": "5ee64deb0f8424109c63fddf79f085cb452ba3c94cab3b2c86eb63c4ea6e5d4c"
+}

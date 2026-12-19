@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-19",
+  "gameId": 1125806,
+  "title": "Арслан - БГПУ – УФСИН по РБ",
+  "teams": [
+    {
+      "name": "Арслан - БГПУ",
+      "score": 72,
+      "players": [
+        {
+          "number": "1",
+          "name": "Заболотный Тимофей",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 5,
+          "fg3": 0,
+          "fg3a": 5,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/5WvInwpZt0vd2Q"
+        },
+        {
+          "number": "2",
+          "name": "Салов Данил",
+          "points": 23,
+          "fg2": 8,
+          "fg2a": 12,
+          "fg3": 1,
+          "fg3a": 7,
+          "ft": 4,
+          "fta": 6,
+          "url": "https://yadi.sk/i/XuS2XzYS5OrJ4w"
+        },
+        {
+          "number": "4",
+          "name": "Фазлиахметов Кирилл",
+          "points": 10,
+          "fg2": 2,
+          "fg2a": 5,
+          "fg3": 2,
+          "fg3a": 4,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/2B8_6L2A2fTEMg"
+        },
+        {
+          "number": "6",
+          "name": "Кот Степан",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 1,
+          "url": "https://yadi.sk/i/PH-SGuBjLd-eFg"
+        },
+        {
+          "number": "7",
+          "name": "Козырев Матвей",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 1,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/lZKPxqf7WgrnSg"
+        },
+        {
+          "number": "10",
+          "name": "Гумеров Артур",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/3DIOoh8pher1CA"
+        },
+        {
+          "number": "13",
+          "name": "Трофимов Роман",
+          "points": 3,
+          "fg2": 1,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/hYJu7-lvuhIFwA"
+        },
+        {
+          "number": "14",
+          "name": "Горбатиков Архип",
+          "points": 10,
+          "fg2": 2,
+          "fg2a": 4,
+          "fg3": 2,
+          "fg3a": 4,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/fJilhPG9craqgQ"
+        },
+        {
+          "number": "15",
+          "name": "Фаткулин Алан",
+          "points": 13,
+          "fg2": 5,
+          "fg2a": 6,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 3,
+          "fta": 5,
+          "url": "https://yadi.sk/i/CGmetZWruclfSw"
+        }
+      ]
+    },
+    {
+      "name": "УФСИН по РБ",
+      "score": 46,
+      "players": [
+        {
+          "number": "1",
+          "name": "Шарафутдинов Альфир",
+          "points": 6,
+          "fg2": 2,
+          "fg2a": 6,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 2,
+          "fta": 2,
+          "url": "https://yadi.sk/i/SnDO-vMZKFNejw"
+        },
+        {
+          "number": "2",
+          "name": "Полушкин Эдуард",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/UIorIlPUk3gGbA"
+        },
+        {
+          "number": "3",
+          "name": "Салихов Денис",
+          "points": 7,
+          "fg2": 2,
+          "fg2a": 4,
+          "fg3": 1,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 2,
+          "url": "https://yadi.sk/i/td0cEL3TIX2gIQ"
+        },
+        {
+          "number": "7",
+          "name": "Лобов Георгий",
+          "points": 8,
+          "fg2": 1,
+          "fg2a": 4,
+          "fg3": 2,
+          "fg3a": 4,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/qQAPihm_nVhSfQ"
+        },
+        {
+          "number": "8",
+          "name": "Галлямов Рамиль",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "12",
+          "name": "Батыршин Рамиль",
+          "points": 5,
+          "fg2": 2,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/dygv-Ahs31PA0g"
+        },
+        {
+          "number": "14",
+          "name": "Батталов Радмир",
+          "points": 5,
+          "fg2": 1,
+          "fg2a": 5,
+          "fg3": 1,
+          "fg3a": 9,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/ZF5jRal6NNIKfg"
+        },
+        {
+          "number": "19",
+          "name": "Фазуллин Даниль",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 5,
+          "fg3": 0,
+          "fg3a": 4,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/oVoJGl8PIGnrvw"
+        },
+        {
+          "number": "27",
+          "name": "Бебенин Алексей",
+          "points": 9,
+          "fg2": 1,
+          "fg2a": 3,
+          "fg3": 2,
+          "fg3a": 9,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/aWJclpALcacjXA"
+        }
+      ]
+    }
+  ],
+  "division": "start"
+}

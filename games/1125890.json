@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-19",
+  "gameId": 1125890,
+  "title": "Avers Stones – БГАУ",
+  "teams": [
+    {
+      "name": "Avers Stones",
+      "score": 59,
+      "players": [
+        {
+          "number": "2",
+          "name": "Ильяшенко Семён",
+          "points": 11,
+          "fg2": 0,
+          "fg2a": 4,
+          "fg3": 2,
+          "fg3a": 8,
+          "ft": 5,
+          "fta": 8,
+          "url": "https://yadi.sk/i/_GSHw78rFuABtg"
+        },
+        {
+          "number": "6",
+          "name": "Косинцев Никита",
+          "points": 4,
+          "fg2": 1,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 2,
+          "fta": 2,
+          "url": "https://yadi.sk/i/pDGVNPcxS3nUyQ"
+        },
+        {
+          "number": "7",
+          "name": "Новиков Николай",
+          "points": 8,
+          "fg2": 1,
+          "fg2a": 2,
+          "fg3": 2,
+          "fg3a": 6,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/Fc70Z0s9e496nw"
+        },
+        {
+          "number": "9",
+          "name": "Фокин Дмитрий",
+          "points": 7,
+          "fg2": 3,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 5,
+          "ft": 1,
+          "fta": 4,
+          "url": "https://yadi.sk/i/PHAwDVCEeesk4g"
+        },
+        {
+          "number": "12",
+          "name": "Ульмаскулов Тамерлан",
+          "points": 8,
+          "fg2": 1,
+          "fg2a": 6,
+          "fg3": 2,
+          "fg3a": 8,
+          "ft": 0,
+          "fta": 2,
+          "url": "https://yadi.sk/i/fROkoLVKb2giEw"
+        },
+        {
+          "number": "13",
+          "name": "Мазин Павел",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "17",
+          "name": "Хохлов Никита",
+          "points": 6,
+          "fg2": 3,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/CoovG3nQtNgn3A"
+        },
+        {
+          "number": "23",
+          "name": "Лаврухин Максим",
+          "points": 7,
+          "fg2": 3,
+          "fg2a": 6,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/l1Zh8OBJ4lGi8Q"
+        },
+        {
+          "number": "24",
+          "name": "Имашев Айдар",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "44",
+          "name": "Шапошников Егор",
+          "points": 8,
+          "fg2": 3,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 2,
+          "fta": 4,
+          "url": "https://yadi.sk/i/jYxu2tOppdIRxQ"
+        }
+      ]
+    },
+    {
+      "name": "БГАУ",
+      "score": 55,
+      "players": [
+        {
+          "number": "1",
+          "name": "Чарльз Мбоне",
+          "points": 12,
+          "fg2": 4,
+          "fg2a": 10,
+          "fg3": 1,
+          "fg3a": 3,
+          "ft": 1,
+          "fta": 4,
+          "url": "https://yadi.sk/i/c2fE7uqa-bB3Pg"
+        },
+        {
+          "number": "7",
+          "name": "Кагарманов Никита",
+          "points": 10,
+          "fg2": 3,
+          "fg2a": 6,
+          "fg3": 1,
+          "fg3a": 3,
+          "ft": 1,
+          "fta": 4,
+          "url": "https://yadi.sk/i/vwJ-027g_Ty7zQ"
+        },
+        {
+          "number": "8",
+          "name": "Молоух Мефире Рамадан Омар",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 7,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/BE8ltctYj1BZTQ"
+        },
+        {
+          "number": "32",
+          "name": "Гумеров Тагир",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 5,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/Z9F-7WTdUJDexQ"
+        },
+        {
+          "number": "33",
+          "name": "Аубакиров Гайсар",
+          "points": 12,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 2,
+          "fg3a": 5,
+          "ft": 4,
+          "fta": 6,
+          "url": "https://yadi.sk/i/xZhBhd0lZcEt8g"
+        },
+        {
+          "number": "47",
+          "name": "Завьялов Илья",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "88",
+          "name": "Позолотин Михаил",
+          "points": 1,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 1,
+          "fta": 2
+        },
+        {
+          "number": "91",
+          "name": "Кригер Кирилл",
+          "points": 14,
+          "fg2": 3,
+          "fg2a": 8,
+          "fg3": 2,
+          "fg3a": 5,
+          "ft": 2,
+          "fta": 3,
+          "url": "https://yadi.sk/i/HesVl0AVme-iPw"
+        },
+        {
+          "number": "99",
+          "name": "Воронин Артур",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0
+        }
+      ]
+    }
+  ],
+  "division": "pretend"
+}

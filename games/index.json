@@ -1,5 +1,21 @@
 [
   {
+    "gameId": 1125890,
+    "date": "2026-12-19",
+    "title": "Avers Stones – БГАУ",
+    "division": "pretend",
+    "teams": [
+      {
+        "name": "Avers Stones",
+        "score": 59
+      },
+      {
+        "name": "БГАУ",
+        "score": 55
+      }
+    ]
+  },
+  {
     "gameId": 1125858,
     "date": "2026-12-13",
     "title": "Старички – Динамо-юниор",

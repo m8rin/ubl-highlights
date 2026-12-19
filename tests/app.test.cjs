@@ -21,7 +21,7 @@ function app(fetch = async () => { throw new Error('offline'); }, browser = {}) 
     window: { addEventListener() {}, scrollTo() {} }, location: { hash: '#/' }, requestAnimationFrame() {}, fetch, AbortSignal, console, ...browser,
   });
   vm.runInContext(source, context);
-  return { ...vm.runInContext('({ state, normalize, gameTime, compareGames, enrichGame, enrichGames, calendarFor, renderList, renderResults, renderGame, sorted, render, profileKey, profileRoute, collectProfiles, playerTotals, renderPlayer, renderTeam, renderDirectory, ensureAllGames, loadGame, shareProfile, ensureProfileIndex, ensureSearchIndex, matches, favoriteButton, favoriteGame, leaderboardRows, updateBadge })', context), root };
+  return { ...vm.runInContext('({ state, normalize, gameTime, compareGames, enrichGame, enrichGames, calendarFor, renderList, renderResults, renderGame, sorted, render, profileKey, profileRoute, collectProfiles, playerTotals, renderPlayer, renderTeam, renderDirectory, ensureAllGames, loadGame, shareProfile, ensureProfileIndex, ensureSearchIndex, matches, favoriteButton, favoriteGame, leaderboardRows })', context), root };
 }
 const json = value => ({ ok: true, json: async () => value });
 const game = (gameId = 1, extra = {}) => ({ gameId, date: '2026-11-29', teams: [{ name: 'Дом', score: 56 }, { name: 'Гости', score: 87 }], ...extra });
@@ -477,12 +477,6 @@ test('лидеры: отбор по дивизиону и сезону, сред
   const avg=api.leaderboardRows(profiles,{...opts,metric:'average'});assert.equal(avg.length,1);assert.equal(avg[0].value,15);
   const fg=api.leaderboardRows(profiles,{...opts,metric:'fg'});assert.equal(fg.length,1);assert.equal(fg[0].value,20);assert.equal(fg[0].attempts,10);
   const total=api.leaderboardRows(profiles,{...opts,metric:'points'});assert.deepEqual(plain(total.map(r=>r.rank)),[1,1]);
-});
-
-test('метки обновления не появляются для неизвестной даты первой публикации',()=>{
-  const api=app();assert.equal(api.updateBadge(game()),null);
-  const updated=api.updateBadge(game(1,{publication:{videosUpdatedAt:new Date().toISOString()}}));assert.equal(textIn(updated),'Видео добавлено');
-  const old=api.updateBadge(game(1,{publication:{videosUpdatedAt:'2020-01-01'}}));assert.equal(old,null);
 });
 
 test('главная использует один краткий индекс и локальные эмблемы без загрузки профилей и InfoBasket', async () => {

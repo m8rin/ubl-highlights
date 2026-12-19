@@ -217,7 +217,7 @@ function gameCard(game, found) {
     h('div', { class: 'card-head' }, h('span', {}, divOf(game.division).name), matchDateTime(game)),
     h('div', { class: 'card-body' },
       a && b ? [side(a, b), side(b, a)] : h('p', { class: 'title' }, game.title || `Матч ${game.gameId}`),
-      updateBadge(game), found ? h('p', { class: 'found' }, `Игрок: ${found}`) : null));
+      found ? h('p', { class: 'found' }, `Игрок: ${found}`) : null));
 }
 /** Совпадение запроса с командой/названием или (если игры уже загружены) с игроком; возвращает `true` или имя игрока. */
 function matches(game, query) {
@@ -529,13 +529,6 @@ async function enrichPlayerIdentities(game) {
       }
     }
   } catch { /* При недоступной выгрузке остаются совместимые ссылки по имени. */ }
-}
-function updateBadge(game) {
-  const meta = state.games.get(String(game.gameId))?.publication || game.publication;
-  const recent = date => { const age = Date.now() - Date.parse(date); return age >= 0 && age < 7 * 86400000; };
-  if (recent(meta?.videosUpdatedAt)) return h('span', { class: 'update-badge' }, 'Видео добавлено');
-  if (recent(meta?.publishedAt)) return h('span', { class: 'update-badge' }, (meta.videoCount ?? meta.videos?.length) ? 'Новые хайлайты' : 'Новый матч');
-  return null;
 }
 function matchUpdated(game) {
   const date = game.publication?.updatedAt;

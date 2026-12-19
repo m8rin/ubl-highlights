@@ -335,7 +335,6 @@ td small.miss { display: flex; align-items: center; gap: 4px; margin-top: 2px; c
 .leaders-table td:nth-child(2) { overflow-wrap: anywhere; }
 .leaders-table td small { display: block; color: var(--muted); font-size: 12px; margin-top: 4px; white-space: normal; }
 .leaders-table strong { font-size: 21px; font-weight: 500; }
-.update-badge { display: inline-block; border: 1px solid #ffffff3d; border-radius: 5px; padding: 3px 7px; font-size: 12px; color: #e2fbff; background: #ffffff10; margin-top: 8px; }
 .match-updated { margin-top: 12px; text-align: center; font-size: 12px; color: var(--muted); }
 @media(max-width:700px) {
   .section-nav { gap: 0; }

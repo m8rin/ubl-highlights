@@ -4,6 +4,10 @@ on:
     branches: [main]
   workflow_dispatch:
     inputs:
+      force_deploy:
+        description: 'Опубликовать повторно, даже если содержимое не изменилось'
+        type: boolean
+        default: false
       card_refresh:
         description: 'Обновление карточек: новые/изменённые, последние 14 дней или все матчи'
         type: choice
@@ -16,6 +20,7 @@ on:
     - cron: '17 6,18 * * *'
 permissions:
   contents: write
+  deployments: read
   pages: write
   id-token: write
 concurrency:
@@ -25,6 +30,9 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    outputs:
+      site_hash: ${{ steps.package.outputs.hash }}
+      changed: ${{ steps.site_diff.outputs.changed }}
     env:
       CARD_SYNC_MODE: ${{ github.event_name == 'schedule' && 'recent' || github.event.inputs.card_refresh || 'incremental' }}
     steps:
@@ -86,22 +94,52 @@ jobs:
               exit 1
             fi
           done
-      - name: Prepare static site
-        run: |
-          mkdir _site
-          cp *.html *.js *.css *.png CNAME _site/
-          cp -r games assets cards match-cards profiles _site/
+      - name: Restore optimized images
+        uses: actions/cache@v4
+        with:
+          path: .site-image-cache
+          key: site-images-v2-${{ runner.os }}-${{ hashFiles('package-lock.json', 'scripts/prepare-site.mjs', 'assets/cards/people/**', 'assets/cards/teams/**', 'assets/cards/match/**') }}
+          restore-keys: site-images-v2-${{ runner.os }}-
+      - name: Prepare optimized static site
+        id: package
+        run: node scripts/prepare-site.mjs
+      - name: Compare with current successful deployment
+        id: site_diff
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SITE_HASH: ${{ steps.package.outputs.hash }}
+          FORCE_DEPLOY: ${{ github.event.inputs.force_deploy || 'false' }}
+        run: node scripts/deployment-state.mjs check
       - uses: actions/configure-pages@v5
+        if: steps.site_diff.outputs.changed == 'true'
       - uses: actions/upload-pages-artifact@v3
+        if: steps.site_diff.outputs.changed == 'true'
         with:
           path: _site
   deploy:
     needs: build
+    if: needs.build.outputs.changed == 'true'
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      deployments: write
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - uses: actions/checkout@v4
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Record successfully published content
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SITE_HASH: ${{ needs.build.outputs.site_hash }}
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: node scripts/deployment-state.mjs record

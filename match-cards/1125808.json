@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "gameId": 1125808,
+  "date": "2026-12-19",
+  "time": "16:00",
+  "division": "start",
+  "stats": {
+    "teams": [
+      {
+        "name": "Юрматы NEXT",
+        "score": 64,
+        "logo": "assets/cards/match/ee227e1292094f29bd88df7b373de77675a4f0a2e6bce04376c3e6138962ec1c.png"
+      },
+      {
+        "name": "Kumpan Terra",
+        "score": 82,
+        "logo": "assets/cards/match/4bbc872db397b9b98ede45cbb6ed2a74c5446e2ada266f588b7d90da57db3816.png"
+      }
+    ],
+    "periods": [
+      "12:19",
+      "19:26",
+      "19:12",
+      "14:25"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "50%",
+          "52%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "32%",
+          "42%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "67%",
+          "50%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "27",
+          "45"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "5",
+          "11"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Ермаков",
+            "firstName": "Артем",
+            "value": "17",
+            "photo": "assets/cards/match/fd1b10e5009197745a36d79d21dce4a396a1bb0f3771d1f2490d114a6be84790.jpg"
+          },
+          {
+            "lastName": "Чувалов",
+            "firstName": "Роман",
+            "value": "25",
+            "photo": "assets/cards/match/086ad48869c5e95af1b1c66d5e0739689ff2bdbe63eb517ff2107d9d000ec563.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Файрушин",
+            "firstName": "Тимур",
+            "value": "8",
+            "photo": "assets/cards/match/46c4b9b279e97c9144c3101ae35d68be9438a41a7b133834b3359977173460a9.jpg"
+          },
+          {
+            "lastName": "Шишкин",
+            "firstName": "Иван",
+            "value": "11",
+            "photo": "assets/cards/match/38638b68ba45e5910306b2890149a878a11866d7e3dec87cd0bc1010f7a5cbcd.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Ахметов",
+            "firstName": "Амир",
+            "value": "2",
+            "photo": "assets/cards/match/2542dc23f7f0e13bec25c18a21e9ae103b2f49d974502f110b959f5960b8cd15.jpg"
+          },
+          {
+            "lastName": "Джомечиа",
+            "firstName": "Тиамбе",
+            "value": "5",
+            "photo": "assets/cards/match/e01570f37534bc77137d56ecd20628d07c34269fc814842b57d1fcb01ecd3288.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  "sourceHash": "7831926870c01f7390aa9cd7fe9386839f6e56092a341711807fc6eeee53ab1f"
+}

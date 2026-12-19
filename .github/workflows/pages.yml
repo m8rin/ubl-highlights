@@ -129,17 +129,28 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
+    outputs:
+      page_url: ${{ steps.deployment.outputs.page_url }}
+  record_deployment:
+    # Environment deployment status becomes successful only after the deploy job ends.
+    # This job must not declare an environment or it would create another deployment.
+    needs: [build, deploy]
+    if: needs.deploy.result == 'success'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      deployments: write
+    steps:
+      - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - name: Record successfully published content
-        continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
           SITE_HASH: ${{ needs.build.outputs.site_hash }}
-          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+          PAGE_URL: ${{ needs.deploy.outputs.page_url }}
         run: node scripts/deployment-state.mjs record

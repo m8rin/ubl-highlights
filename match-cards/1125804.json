@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "gameId": 1125804,
+  "date": "2026-12-19",
+  "time": "13:00",
+  "division": "start",
+  "stats": {
+    "teams": [
+      {
+        "name": "RILI Basket",
+        "score": 59,
+        "logo": "assets/cards/match/6ceaaa6992438bb679f588d14ae240ec0a6524a76d25e45ea59db3e42b40de69.png"
+      },
+      {
+        "name": "Double shot",
+        "score": 87,
+        "logo": "assets/cards/match/56ed9c994429ba3c161150eeb80f32ae408c5088d7eb711251d6a0d3be5880a2.png"
+      }
+    ],
+    "periods": [
+      "8:30",
+      "12:16",
+      "19:16",
+      "20:25"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "48%",
+          "59%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "32%",
+          "39%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "50%",
+          "50%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "31",
+          "39"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "11",
+          "17"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Баймурзин",
+            "firstName": "Эмиль",
+            "value": "20",
+            "photo": "assets/cards/match/ac0b16ff0d009b11557ba7a74ce53c74a7f5fd886828c79ec108fcc4094f28ef.jpg"
+          },
+          {
+            "lastName": "Юсупов",
+            "firstName": "Данил",
+            "value": "18",
+            "photo": "assets/cards/match/adb556fb2641e285bd0d36bd0c4214ecc6838155f6020f5048632bb41c276c5c.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Алентьев",
+            "firstName": "Николай",
+            "value": "8",
+            "photo": "assets/cards/match/cbdf982cb32ea9d37f2e412a10a2b52ad12c95c0a3a7dcc08bba062f2fe1e165.jpg"
+          },
+          {
+            "lastName": "Юсупов",
+            "firstName": "Данил",
+            "value": "16",
+            "photo": "assets/cards/match/adb556fb2641e285bd0d36bd0c4214ecc6838155f6020f5048632bb41c276c5c.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Баймурзин",
+            "firstName": "Эмиль",
+            "value": "4",
+            "photo": "assets/cards/match/ac0b16ff0d009b11557ba7a74ce53c74a7f5fd886828c79ec108fcc4094f28ef.jpg"
+          },
+          {
+            "lastName": "Юсупов",
+            "firstName": "Данил",
+            "value": "3",
+            "photo": "assets/cards/match/adb556fb2641e285bd0d36bd0c4214ecc6838155f6020f5048632bb41c276c5c.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  "sourceHash": "ad6a29fbc8027b458303d9c7fb482883b5adeea9570c5a847dc81d7ecef9d6c6"
+}

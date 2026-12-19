@@ -1,0 +1,277 @@
+{
+  "date": "2026-12-19",
+  "gameId": 1125805,
+  "title": "Минздрав РБ – Джентльмены",
+  "teams": [
+    {
+      "name": "Минздрав РБ",
+      "score": 63,
+      "players": [
+        {
+          "number": "3",
+          "name": "Хайруллин Тимур",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "4",
+          "name": "Скочилов Павел",
+          "points": 11,
+          "fg2": 2,
+          "fg2a": 6,
+          "fg3": 1,
+          "fg3a": 5,
+          "ft": 4,
+          "fta": 6,
+          "url": "https://yadi.sk/i/G41uiBW-b9TUUQ"
+        },
+        {
+          "number": "5",
+          "name": "Каипов Артур",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/QOqDA2IjohIgNA"
+        },
+        {
+          "number": "8",
+          "name": "Саитов Ильдус",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "9",
+          "name": "Пономарев Илья",
+          "points": 14,
+          "fg2": 4,
+          "fg2a": 10,
+          "fg3": 2,
+          "fg3a": 6,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/cks9yE5K_4cDZw"
+        },
+        {
+          "number": "12",
+          "name": "Гизатуллин Данис",
+          "points": 18,
+          "fg2": 7,
+          "fg2a": 10,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 4,
+          "fta": 6,
+          "url": "https://yadi.sk/i/QgFbUfs8ms0Dcw"
+        },
+        {
+          "number": "18",
+          "name": "Хованский Алексей",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 5,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/8pG16c55DhuERg"
+        },
+        {
+          "number": "23",
+          "name": "Файзуллин Аяз",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "24",
+          "name": "Зараев Ренат",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 2,
+          "url": "https://yadi.sk/i/EuUCdhdE6SOisw"
+        },
+        {
+          "number": "71",
+          "name": "Рафиков Рамиль",
+          "points": 10,
+          "fg2": 5,
+          "fg2a": 8,
+          "fg3": 0,
+          "fg3a": 6,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/VSbY-vOKCLkcZA"
+        },
+        {
+          "number": "78",
+          "name": "Галяутдинов Азат",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/Yz8gENXzbQpgQQ"
+        }
+      ]
+    },
+    {
+      "name": "Джентльмены",
+      "score": 74,
+      "players": [
+        {
+          "number": "1",
+          "name": "Галяутдинов Идель",
+          "points": 14,
+          "fg2": 2,
+          "fg2a": 5,
+          "fg3": 3,
+          "fg3a": 10,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/oGrm1C1haNenLw"
+        },
+        {
+          "number": "3",
+          "name": "Гиндуллин Булат",
+          "points": 8,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 2,
+          "fg3a": 6,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/IruC_GpkuyB1eQ"
+        },
+        {
+          "number": "6",
+          "name": "Шагапов Айнур",
+          "points": 3,
+          "fg2": 1,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 1,
+          "fta": 1,
+          "url": "https://yadi.sk/i/jFsCv-anoKHOhA"
+        },
+        {
+          "number": "7",
+          "name": "Галлямов Жан",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "8",
+          "name": "Шарабаров Вячеслав",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "14",
+          "name": "Хрычев Вадим",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "29",
+          "name": "Насибуллин Ринат",
+          "points": 13,
+          "fg2": 5,
+          "fg2a": 9,
+          "fg3": 1,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/QXDoChW4W7krMw"
+        },
+        {
+          "number": "47",
+          "name": "Ахмадуллин Булат",
+          "points": 16,
+          "fg2": 5,
+          "fg2a": 6,
+          "fg3": 2,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/mVtBzDcrq3usvQ"
+        },
+        {
+          "number": "69",
+          "name": "Еникеев Алмаз",
+          "points": 16,
+          "fg2": 6,
+          "fg2a": 11,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 4,
+          "fta": 7,
+          "url": "https://yadi.sk/i/J7oyFg8C-gxSfQ"
+        },
+        {
+          "number": "77",
+          "name": "Камалетдинов Венер",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 1,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/tSKRWts3SB4ZUA"
+        },
+        {
+          "number": "91",
+          "name": "Недоспасов Андрей",
+          "points": 1,
+          "fg2": 0,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 1,
+          "fta": 2
+        }
+      ]
+    }
+  ],
+  "division": "start"
+}

@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-19",
+  "gameId": 1125807,
+  "title": "БК \"Чемпион-юниор\" – Уфанет",
+  "teams": [
+    {
+      "name": "БК \"Чемпион-юниор\"",
+      "score": 65,
+      "players": [
+        {
+          "number": "2",
+          "name": "Калюжный Арсений",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "3",
+          "name": "Репьевский Иван",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 1,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 2
+        },
+        {
+          "number": "14",
+          "name": "Тагиров Эрик",
+          "points": 14,
+          "fg2": 7,
+          "fg2a": 11,
+          "fg3": 0,
+          "fg3a": 5,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/nuy23PKQkJII6Q"
+        },
+        {
+          "number": "30",
+          "name": "Хабибуллин Рамзан",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 1,
+          "fg3a": 5,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/CieG_Of87i4_mw"
+        },
+        {
+          "number": "60",
+          "name": "Игнатов Юрий",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/aum5KB4rz01fdA"
+        },
+        {
+          "number": "66",
+          "name": "Володин Глеб",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/og6tPr5tvValNw"
+        },
+        {
+          "number": "69",
+          "name": "Шабаков Ринат",
+          "points": 29,
+          "fg2": 3,
+          "fg2a": 5,
+          "fg3": 6,
+          "fg3a": 14,
+          "ft": 5,
+          "fta": 5,
+          "url": "https://yadi.sk/i/MitZac6wn_GrkA"
+        },
+        {
+          "number": "86",
+          "name": "Антипин Роман",
+          "points": 10,
+          "fg2": 4,
+          "fg2a": 10,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 2,
+          "fta": 4,
+          "url": "https://yadi.sk/i/a6UM_nJuqcslbQ"
+        }
+      ]
+    },
+    {
+      "name": "Уфанет",
+      "score": 60,
+      "players": [
+        {
+          "number": "3",
+          "name": "Аюпов Рубин",
+          "points": 1,
+          "fg2": 0,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 1,
+          "fta": 2
+        },
+        {
+          "number": "4",
+          "name": "Бахтиев Ильгиз",
+          "points": 15,
+          "fg2": 6,
+          "fg2a": 11,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 3,
+          "fta": 4,
+          "url": "https://yadi.sk/i/VZ2zlGiSqrREVg"
+        },
+        {
+          "number": "7",
+          "name": "Тарасов Богдан",
+          "points": 6,
+          "fg2": 2,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 2,
+          "fta": 6,
+          "url": "https://yadi.sk/i/XL7xZirq05Opyg"
+        },
+        {
+          "number": "11",
+          "name": "Султанбаев Артур",
+          "points": 22,
+          "fg2": 5,
+          "fg2a": 12,
+          "fg3": 4,
+          "fg3a": 12,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/tGrDwFKpE5DJrg"
+        },
+        {
+          "number": "24",
+          "name": "Бакиров Самат",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "25",
+          "name": "Макаров Иван",
+          "points": 6,
+          "fg2": 2,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 2,
+          "fta": 4,
+          "url": "https://yadi.sk/i/EF5umyI_XS8EJg"
+        },
+        {
+          "number": "29",
+          "name": "Садретдинов Артур",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "30",
+          "name": "Индейкин Александр",
+          "points": 10,
+          "fg2": 2,
+          "fg2a": 6,
+          "fg3": 2,
+          "fg3a": 4,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/DW2wtx-94KcWwQ"
+        }
+      ]
+    }
+  ],
+  "division": "start"
+}

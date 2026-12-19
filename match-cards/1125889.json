@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "gameId": 1125889,
+  "date": "2026-12-19",
+  "time": "10:00",
+  "division": "pretend",
+  "stats": {
+    "teams": [
+      {
+        "name": "Уфабаскет",
+        "score": 80,
+        "logo": "assets/cards/match/1ec449bcd8274961997827ac33c9f06c323f4c58bf67a1f60ca1def53c3953e1.png"
+      },
+      {
+        "name": "Башнефть-Переработка",
+        "score": 69,
+        "logo": "assets/cards/match/44c02bb7cfcf5d9f40ad6afe10bb4a0f7a7dbfd8aba758c605908311399b6d45.png"
+      }
+    ],
+    "periods": [
+      "18:18",
+      "19:21",
+      "30:14",
+      "13:16"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "34%",
+          "43%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "38%",
+          "28%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "50%",
+          "83%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "56",
+          "46"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "23",
+          "14"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Родионов",
+            "firstName": "Илья",
+            "value": "22",
+            "photo": "assets/cards/match/36206723b6bb95c2fc16494e1a57d6b59ba8ad42230457ccc2d2636c119cb436.jpg"
+          },
+          {
+            "lastName": "Сафаргалин",
+            "firstName": "Айбулат",
+            "value": "22",
+            "photo": "assets/cards/match/10fe6a73bc4ad3a4eb856d0bbb3f7603c31d7efb26762157e588191c278945ca.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Сарваев",
+            "firstName": "Алмаз",
+            "value": "14",
+            "photo": "assets/cards/match/c1af2c2cb39259dd374f8f013c2d7b5c2b39d377f822d3c7be24565e00bda6dc.png"
+          },
+          {
+            "lastName": "Арсланов",
+            "firstName": "Альберт",
+            "value": "8",
+            "photo": "assets/cards/match/08cbf5e3135f7c11278353d6ec803d4b7661358ee6d1a81e8b0c3b6110b12722.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Огнев",
+            "firstName": "Артем",
+            "value": "6",
+            "photo": "assets/cards/match/53babe78fc1b2ca747e85fc0493b9d24946918da63ba64a72fc3d9b432efffaa.jpg"
+          },
+          {
+            "lastName": "Арсланов",
+            "firstName": "Альберт",
+            "value": "5",
+            "photo": "assets/cards/match/08cbf5e3135f7c11278353d6ec803d4b7661358ee6d1a81e8b0c3b6110b12722.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  "sourceHash": "cd71f8996b292edd4c1fc76ee4839fc23d3c6781c82629ca5cd039c6f2ed44fb"
+}

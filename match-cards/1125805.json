@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "gameId": 1125805,
+  "date": "2026-12-19",
+  "time": "11:30",
+  "division": "start",
+  "stats": {
+    "teams": [
+      {
+        "name": "Минздрав РБ",
+        "score": 63,
+        "logo": "assets/cards/match/01bdd846fef0a9b5c302d88f3f4bf08563bbd6232623850398670b45c882b178.png"
+      },
+      {
+        "name": "Джентльмены",
+        "score": 74,
+        "logo": "assets/cards/match/6cba72a5fc06f8538853d8f0d24fe120a69536b7a6e6861b1faaee4ab64c09b3.png"
+      }
+    ],
+    "periods": [
+      "12:11",
+      "12:23",
+      "20:19",
+      "19:21"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "50%",
+          "53%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "14%",
+          "32%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "57%",
+          "58%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "38",
+          "45"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "8",
+          "22"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Гизатуллин",
+            "firstName": "Данис",
+            "value": "18",
+            "photo": "assets/cards/match/ad474b99a781050edbe99461106d4f3e54647c35c05511eec337dfb1bc1ef68e.jpg"
+          },
+          {
+            "lastName": "Ахмадуллин",
+            "firstName": "Булат",
+            "value": "16",
+            "photo": "assets/cards/match/6f0fbc0a7b9225127a85b04d6c5aae5bc2135276ab8ca0b4c809e365b068977f.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Гизатуллин",
+            "firstName": "Данис",
+            "value": "11",
+            "photo": "assets/cards/match/ad474b99a781050edbe99461106d4f3e54647c35c05511eec337dfb1bc1ef68e.jpg"
+          },
+          {
+            "lastName": "Еникеев",
+            "firstName": "Алмаз",
+            "value": "16",
+            "photo": "assets/cards/match/5929140826ba5d5fd357f29ffee3664955d034d5b676f7ed3af55d5c1427759b.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Хованский",
+            "firstName": "Алексей",
+            "value": "3",
+            "photo": "assets/cards/match/7e00292d3204b29b953fb6fc78b5aa530af7cc7efadd98ab4d798f8670ec8be3.jpg"
+          },
+          {
+            "lastName": "Насибуллин",
+            "firstName": "Ринат",
+            "value": "5",
+            "photo": "assets/cards/match/4394be2b125a523fe39bbd81f3c50664267c5a49d722ee3871cc16d1c1c75331.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  "sourceHash": "146576003767b0d87f7e1c58f3cfc3dd5a12f45516e55e6a58d1c402cee3efd3"
+}

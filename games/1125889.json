@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-19",
+  "gameId": 1125889,
+  "title": "Уфабаскет – Башнефть-Переработка",
+  "teams": [
+    {
+      "name": "Уфабаскет",
+      "score": 80,
+      "players": [
+        {
+          "number": "2",
+          "name": "Сарваев Алмаз",
+          "points": 7,
+          "fg2": 3,
+          "fg2a": 6,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/vs5Wwqyw1Rc5zw"
+        },
+        {
+          "number": "4",
+          "name": "Галимов Айдар",
+          "points": 6,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 2,
+          "fg3a": 4,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/O_56CpSTbD6xKA"
+        },
+        {
+          "number": "6",
+          "name": "Томилин Игнат",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 1,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/TycTz_Wbdg7O_Q"
+        },
+        {
+          "number": "10",
+          "name": "Кочнев Игорь",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 1,
+          "fg3a": 5,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/NNRLH3O5G7OdTQ"
+        },
+        {
+          "number": "11",
+          "name": "Огнев Артем",
+          "points": 9,
+          "fg2": 1,
+          "fg2a": 2,
+          "fg3": 2,
+          "fg3a": 5,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/ymyCfL5jdxSV_Q"
+        },
+        {
+          "number": "12",
+          "name": "Родионов Илья",
+          "points": 22,
+          "fg2": 4,
+          "fg2a": 8,
+          "fg3": 4,
+          "fg3a": 9,
+          "ft": 2,
+          "fta": 4,
+          "url": "https://yadi.sk/i/NvdhypGhshO2FQ"
+        },
+        {
+          "number": "13",
+          "name": "Медведев Сергей",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "14",
+          "name": "Горев Евгений",
+          "points": 10,
+          "fg2": 2,
+          "fg2a": 6,
+          "fg3": 1,
+          "fg3a": 3,
+          "ft": 3,
+          "fta": 6,
+          "url": "https://yadi.sk/i/GfAZobs6OJgu1Q"
+        },
+        {
+          "number": "15",
+          "name": "Голиков Никита",
+          "points": 7,
+          "fg2": 2,
+          "fg2a": 7,
+          "fg3": 1,
+          "fg3a": 4,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/q-xUVMH3hj3yRQ"
+        },
+        {
+          "number": "16",
+          "name": "Хадыев Ильмир",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "19",
+          "name": "Тихонов Артур",
+          "points": 13,
+          "fg2": 2,
+          "fg2a": 5,
+          "fg3": 3,
+          "fg3a": 5,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/Di_2Ke7f6N9Vow"
+        },
+        {
+          "number": "0",
+          "name": "Аббазов Руслан",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0
+        }
+      ]
+    },
+    {
+      "name": "Башнефть-Переработка",
+      "score": 69,
+      "players": [
+        {
+          "number": "7",
+          "name": "Мякишев Владислав",
+          "points": 5,
+          "fg2": 2,
+          "fg2a": 5,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/-zjY0R1Udc-qwg"
+        },
+        {
+          "number": "8",
+          "name": "Фатхуллин Денис",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "9",
+          "name": "Сафаргалин Айбулат",
+          "points": 22,
+          "fg2": 2,
+          "fg2a": 8,
+          "fg3": 5,
+          "fg3a": 11,
+          "ft": 3,
+          "fta": 4,
+          "url": "https://yadi.sk/i/-fMj0A69DnwSuQ"
+        },
+        {
+          "number": "15",
+          "name": "Арсланов Альберт",
+          "points": 11,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 3,
+          "fg3a": 10,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/bXvqmu174IUrVg"
+        },
+        {
+          "number": "29",
+          "name": "Кирсанов Константин",
+          "points": 15,
+          "fg2": 5,
+          "fg2a": 8,
+          "fg3": 1,
+          "fg3a": 3,
+          "ft": 2,
+          "fta": 2,
+          "url": "https://yadi.sk/i/C1py7A2LOAxQhA"
+        },
+        {
+          "number": "88",
+          "name": "Яковлев Дмитрий",
+          "points": 14,
+          "fg2": 3,
+          "fg2a": 7,
+          "fg3": 2,
+          "fg3a": 11,
+          "ft": 2,
+          "fta": 2,
+          "url": "https://yadi.sk/i/4VXhYNCzzPoFxw"
+        },
+        {
+          "number": "99",
+          "name": "Игнатов Егор",
+          "points": 2,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 2,
+          "fta": 2
+        }
+      ]
+    }
+  ],
+  "division": "pretend"
+}

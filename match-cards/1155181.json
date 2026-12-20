@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "gameId": 1155181,
+  "date": "2026-12-20",
+  "time": "10:00",
+  "division": "razvitie",
+  "stats": {
+    "teams": [
+      {
+        "name": "LEO",
+        "score": 55,
+        "logo": "assets/cards/match/8c228fc5d3830867ae39740847f152716be480c2e59e82dae1bfc69a920def73.png"
+      },
+      {
+        "name": "M1GOS",
+        "score": 90,
+        "logo": "assets/cards/match/5708d65325e0d51f1c346e5e88ea1d70421a19b970718493f03923826076460f.png"
+      }
+    ],
+    "periods": [
+      "19:23",
+      "7:26",
+      "13:16",
+      "16:25"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "38%",
+          "48%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "18%",
+          "44%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "13%",
+          "47%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "51",
+          "53"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "18",
+          "15"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Крустс",
+            "firstName": "Степан",
+            "value": "20",
+            "photo": "assets/cards/match/a35c768d9fa16981d3ce7810506a96f9c1ce6711e571b60458cd1c5630d7fa75.jpg"
+          },
+          {
+            "lastName": "Нухов",
+            "firstName": "Илья",
+            "value": "29",
+            "photo": "assets/cards/match/8f313b08e8c4e247867765a805e87e6a381c3d2d7acc5376c29edc88ebb26890.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Яковлев",
+            "firstName": "Артем",
+            "value": "11",
+            "photo": "assets/cards/match/5c912e5ea9825d5feeb79dba3a1e3dead56b6c8adcec4a4f21ce1f9be5a80224.jpg"
+          },
+          {
+            "lastName": "Аскаров",
+            "firstName": "Марсель",
+            "value": "15",
+            "photo": "assets/cards/match/4b8788bd1983db4fa4a3bad29949385b59a9d9465ab3ad601122f2ed8312a31f.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Туктаров",
+            "firstName": "Артур",
+            "value": "7",
+            "photo": "assets/cards/match/24f914fe571ead994e70dec815cee5110f6bdf4a40830c70927eff4aa129726c.jpg"
+          },
+          {
+            "lastName": "Нухов",
+            "firstName": "Илья",
+            "value": "5",
+            "photo": "assets/cards/match/8f313b08e8c4e247867765a805e87e6a381c3d2d7acc5376c29edc88ebb26890.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  "sourceHash": "14e138d574b217ab591ef1c318381d55844e32c7ad53bcfa04c5cb51c504c6a8"
+}

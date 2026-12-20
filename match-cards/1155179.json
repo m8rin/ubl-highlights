@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "gameId": 1155179,
+  "date": "2026-12-20",
+  "time": "13:00",
+  "division": "razvitie",
+  "stats": {
+    "teams": [
+      {
+        "name": "Динамо-юниор",
+        "score": 120,
+        "logo": "assets/cards/match/4689c98cfde05ae8a45556f656079e893bc7f3bf517e690e3c2eb5a8a9470be7.png"
+      },
+      {
+        "name": "Бк Чемпион",
+        "score": 41,
+        "logo": "assets/cards/match/39ab0fc9ecadfa4e42bf7aa1d52d4588038f1750917ac8529089e709ba98316e.png"
+      }
+    ],
+    "periods": [
+      "31:14",
+      "30:14",
+      "31:6",
+      "28:7"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "56%",
+          "50%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "33%",
+          "24%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "68%",
+          "0%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "48",
+          "35"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "37",
+          "11"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Гуреев",
+            "firstName": "Дмитрий",
+            "value": "31",
+            "photo": "assets/cards/match/e33eb34abeea4656fb82bfcad72048b71bc330b0ace43f7db6c144575be1583a.jpg"
+          },
+          {
+            "lastName": "Шайхинуров",
+            "firstName": "Тимур",
+            "value": "19",
+            "photo": "assets/cards/match/78120899d741999e54c143030405c79682f4f02a9ed032aa93c5d58fe13010cc.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Жаданов",
+            "firstName": "Максим",
+            "value": "12",
+            "photo": "assets/cards/match/05770d2588f2deb5e0c670afb087f30fa4f27e262299c4d73ae236a059a356b3.jpg"
+          },
+          {
+            "lastName": "Ашур",
+            "firstName": "Роман",
+            "value": "7",
+            "photo": "assets/cards/match/6409f973f8e079d50f96c5657756cabcb3c36944a9f45350f1d5fb31dd5caf52.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Осокин",
+            "firstName": "Степан",
+            "value": "11",
+            "photo": "assets/cards/match/72c9322fba78a85cc71463d937f79bcf60c145706bd6d96aa1809ffd8962e43c.jpg"
+          },
+          {
+            "lastName": "Ашур",
+            "firstName": "Роман",
+            "value": "4",
+            "photo": "assets/cards/match/6409f973f8e079d50f96c5657756cabcb3c36944a9f45350f1d5fb31dd5caf52.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  "sourceHash": "1c80566b45a015c3df8a213a6f2dc0f33a432a80bec0b0cc6fc45ff7ef6339e3"
+}

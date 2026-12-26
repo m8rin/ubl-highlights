@@ -48,6 +48,22 @@
     ]
   },
   {
+    "gameId": 1125809,
+    "date": "2026-12-26",
+    "title": "Джентльмены – RILI Basket",
+    "division": "start",
+    "teams": [
+      {
+        "name": "Джентльмены",
+        "score": 95
+      },
+      {
+        "name": "RILI Basket",
+        "score": 72
+      }
+    ]
+  },
+  {
     "gameId": 1155181,
     "date": "2026-12-20",
     "title": "LEO – M1GOS",

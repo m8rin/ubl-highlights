@@ -1,0 +1,234 @@
+{
+  "date": "2026-12-26",
+  "gameId": 1125813,
+  "title": "Уфанет – Юрматы NEXT",
+  "teams": [
+    {
+      "name": "Уфанет",
+      "score": 53,
+      "players": [
+        {
+          "number": "4",
+          "name": "Бахтиев Ильгиз",
+          "points": 5,
+          "fg2": 2,
+          "fg2a": 13,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/E23FUrF6tD1erw"
+        },
+        {
+          "number": "7",
+          "name": "Тарасов Богдан",
+          "points": 8,
+          "fg2": 3,
+          "fg2a": 5,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 2,
+          "fta": 2,
+          "url": "https://yadi.sk/i/1RFMK3qPDxthHw"
+        },
+        {
+          "number": "8",
+          "name": "Ощепков Кирилл",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 5,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/ggg3e-Xre89FtA"
+        },
+        {
+          "number": "11",
+          "name": "Султанбаев Артур",
+          "points": 22,
+          "fg2": 3,
+          "fg2a": 11,
+          "fg3": 2,
+          "fg3a": 9,
+          "ft": 10,
+          "fta": 12,
+          "url": "https://yadi.sk/i/1-Kaii4eAkmOUw"
+        },
+        {
+          "number": "25",
+          "name": "Макаров Иван",
+          "points": 11,
+          "fg2": 4,
+          "fg2a": 6,
+          "fg3": 0,
+          "fg3a": 4,
+          "ft": 3,
+          "fta": 6,
+          "url": "https://yadi.sk/i/-hkKDLPCvZuqMg"
+        },
+        {
+          "number": "29",
+          "name": "Садретдинов Артур",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 1,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/buon6tqEb4uw0Q"
+        }
+      ]
+    },
+    {
+      "name": "Юрматы NEXT",
+      "score": 81,
+      "players": [
+        {
+          "number": "9",
+          "name": "Гадельяров Айназ",
+          "points": 9,
+          "fg2": 4,
+          "fg2a": 9,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/Gm4iMZ_9gUcDww"
+        },
+        {
+          "number": "11",
+          "name": "Бураншин Салават",
+          "points": 5,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 1,
+          "fg3a": 7,
+          "ft": 2,
+          "fta": 2,
+          "url": "https://yadi.sk/i/w3yWIEF2Jg5NRA"
+        },
+        {
+          "number": "12",
+          "name": "Фахретдинов Эмиль",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "17",
+          "name": "Янбаев Жасур",
+          "points": 9,
+          "fg2": 4,
+          "fg2a": 6,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 1,
+          "fta": 3,
+          "url": "https://yadi.sk/i/U-I4v6KNsmBuRQ"
+        },
+        {
+          "number": "20",
+          "name": "Гизатуллин Саид",
+          "points": 9,
+          "fg2": 3,
+          "fg2a": 6,
+          "fg3": 1,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/aE641KztLw9xEg"
+        },
+        {
+          "number": "25",
+          "name": "Файрушин Тимур",
+          "points": 6,
+          "fg2": 3,
+          "fg2a": 5,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/YXsvJ4rFsZbmBw"
+        },
+        {
+          "number": "26",
+          "name": "Селиверстов Савелий",
+          "points": 9,
+          "fg2": 3,
+          "fg2a": 6,
+          "fg3": 1,
+          "fg3a": 5,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/bD_Ekr5GSEQ4AQ"
+        },
+        {
+          "number": "28",
+          "name": "Сафаргалин Самат",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 6,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/yZq_j5eihoPitg"
+        },
+        {
+          "number": "30",
+          "name": "Ахметов Амир",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 8,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 2,
+          "url": "https://yadi.sk/i/QWjWK3TEklVhhw"
+        },
+        {
+          "number": "44",
+          "name": "Васильев Роман",
+          "points": 7,
+          "fg2": 2,
+          "fg2a": 3,
+          "fg3": 1,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/reSG0lRXQK-jlA"
+        },
+        {
+          "number": "66",
+          "name": "Бараев Тагир",
+          "points": 19,
+          "fg2": 5,
+          "fg2a": 7,
+          "fg3": 2,
+          "fg3a": 6,
+          "ft": 3,
+          "fta": 3,
+          "url": "https://yadi.sk/i/BtE-scnMaP8dHw"
+        },
+        {
+          "number": "67",
+          "name": "Салимов Рустам",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        }
+      ]
+    }
+  ],
+  "division": "start"
+}

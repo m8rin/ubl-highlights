@@ -1,5 +1,21 @@
 [
   {
+    "gameId": 1125813,
+    "date": "2026-12-26",
+    "title": "Уфанет – Юрматы NEXT",
+    "division": "start",
+    "teams": [
+      {
+        "name": "Уфанет",
+        "score": 53
+      },
+      {
+        "name": "Юрматы NEXT",
+        "score": 81
+      }
+    ]
+  },
+  {
     "gameId": 1125811,
     "date": "2026-12-26",
     "title": "Ghetto Basket – БК \"Чемпион-юниор\"",

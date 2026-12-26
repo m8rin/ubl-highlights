@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "gameId": 1125809,
+  "date": "2026-12-26",
+  "time": "16:00",
+  "division": "start",
+  "stats": {
+    "teams": [
+      {
+        "name": "Джентльмены",
+        "score": 95,
+        "logo": "assets/cards/match/6cba72a5fc06f8538853d8f0d24fe120a69536b7a6e6861b1faaee4ab64c09b3.png"
+      },
+      {
+        "name": "RILI Basket",
+        "score": 72,
+        "logo": "assets/cards/match/6ceaaa6992438bb679f588d14ae240ec0a6524a76d25e45ea59db3e42b40de69.png"
+      }
+    ],
+    "periods": [
+      "29:12",
+      "14:20",
+      "15:22",
+      "37:18"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "59%",
+          "51%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "43%",
+          "13%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "70%",
+          "43%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "56",
+          "36"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "22",
+          "13"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Еникеев",
+            "firstName": "Алмаз",
+            "value": "46",
+            "photo": "assets/cards/match/5929140826ba5d5fd357f29ffee3664955d034d5b676f7ed3af55d5c1427759b.jpg"
+          },
+          {
+            "lastName": "Байгускаров",
+            "firstName": "Данил",
+            "value": "24",
+            "photo": "assets/cards/match/fa1dad3186d2c8b47b0b3719b244f4eb1ed47d918c5a1ef71e62de4fcad295e9.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Еникеев",
+            "firstName": "Алмаз",
+            "value": "15",
+            "photo": "assets/cards/match/5929140826ba5d5fd357f29ffee3664955d034d5b676f7ed3af55d5c1427759b.jpg"
+          },
+          {
+            "lastName": "Исангулов",
+            "firstName": "Мират",
+            "value": "8",
+            "photo": "assets/cards/match/d40ef9e3241febf32edc442a85bb899baa32c730a7e2266e02b66c666b98e3e5.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Гиндуллин",
+            "firstName": "Булат",
+            "value": "4",
+            "photo": "assets/cards/match/2d230f48bc723fedb3fcd86bced4a9bb01ade16c495df67c34784df3c6360bc4.jpg"
+          },
+          {
+            "lastName": "Байгускаров",
+            "firstName": "Данил",
+            "value": "6",
+            "photo": "assets/cards/match/fa1dad3186d2c8b47b0b3719b244f4eb1ed47d918c5a1ef71e62de4fcad295e9.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  "sourceHash": "d0fc754c4d415d8c47e723e0b0b18b30a1dd4c49af91f143c533a291de6f8242"
+}

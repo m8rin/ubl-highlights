@@ -1,5 +1,21 @@
 [
   {
+    "gameId": 1125811,
+    "date": "2026-12-26",
+    "title": "Ghetto Basket – БК \"Чемпион-юниор\"",
+    "division": "start",
+    "teams": [
+      {
+        "name": "Ghetto Basket",
+        "score": 83
+      },
+      {
+        "name": "БК \"Чемпион-юниор\"",
+        "score": 85
+      }
+    ]
+  },
+  {
     "gameId": 1155181,
     "date": "2026-12-20",
     "title": "LEO – M1GOS",

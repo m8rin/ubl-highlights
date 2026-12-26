@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "gameId": 1125813,
+  "date": "2026-12-26",
+  "time": "14:30",
+  "division": "start",
+  "stats": {
+    "teams": [
+      {
+        "name": "Уфанет",
+        "score": 53,
+        "logo": "assets/cards/match/f65a415811dfb1b42241e1dd16bcf9fd6f9d44d82911076bed9ecf9c90011fac.png"
+      },
+      {
+        "name": "Юрматы NEXT",
+        "score": 81,
+        "logo": "assets/cards/match/ee227e1292094f29bd88df7b373de77675a4f0a2e6bce04376c3e6138962ec1c.png"
+      }
+    ],
+    "periods": [
+      "7:25",
+      "11:15",
+      "18:22",
+      "17:19"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "33%",
+          "51%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "20%",
+          "17%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "73%",
+          "58%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "51",
+          "49"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "15",
+          "20"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Султанбаев",
+            "firstName": "Артур",
+            "value": "22",
+            "photo": "assets/cards/match/5f3f0eb6828f5733e5438c01b2b35c3ebbeb9dc50a33b3c816b80f0fd44b8eed.jpg"
+          },
+          {
+            "lastName": "Бараев",
+            "firstName": "Тагир",
+            "value": "19",
+            "photo": "assets/cards/match/6824fd6319275222e898a42fbcddf64e11cf9ce4180a1e7f6fcba8608f751a51.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Бахтиев",
+            "firstName": "Ильгиз",
+            "value": "14",
+            "photo": "assets/cards/match/fe305b4d1ff8c18d4eedbfef4cb471ca85dd10299847af130ae446d9d112bb32.jpg"
+          },
+          {
+            "lastName": "Файрушин",
+            "firstName": "Тимур",
+            "value": "7",
+            "photo": "assets/cards/match/46c4b9b279e97c9144c3101ae35d68be9438a41a7b133834b3359977173460a9.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Макаров",
+            "firstName": "Иван",
+            "value": "7",
+            "photo": "assets/cards/match/efd16d4a7e60af95e9f7dd0e050a8d02fa21d3a5dc2803eb75e187471ff1124c.jpg"
+          },
+          {
+            "lastName": "Гадельяров",
+            "firstName": "Айназ",
+            "value": "5",
+            "photo": "assets/cards/match/4eea223cb6843a69ca8f996b71484118071bb9cdd3aa444121117418dcb57dfe.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  "sourceHash": "27a0be0c933def6881ed2911b47f705c2ad7bd789e5b0a53a9f770f8c88477b3"
+}

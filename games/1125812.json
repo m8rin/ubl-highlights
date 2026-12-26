@@ -1,0 +1,268 @@
+{
+  "date": "2026-12-26",
+  "gameId": 1125812,
+  "title": "Kumpan Terra – Арслан - БГПУ",
+  "teams": [
+    {
+      "name": "Kumpan Terra",
+      "score": 98,
+      "players": [
+        {
+          "number": "1",
+          "name": "Шендер Вячеслав",
+          "points": 19,
+          "fg2": 8,
+          "fg2a": 11,
+          "fg3": 1,
+          "fg3a": 6,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/mlCTCCt1RXHIpw"
+        },
+        {
+          "number": "2",
+          "name": "Абдрахманов Тимур",
+          "points": 9,
+          "fg2": 3,
+          "fg2a": 6,
+          "fg3": 1,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 2,
+          "url": "https://yadi.sk/i/p1W5iLnZd5XHcA"
+        },
+        {
+          "number": "3",
+          "name": "Шишкин Иван",
+          "points": 16,
+          "fg2": 8,
+          "fg2a": 11,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 1,
+          "url": "https://yadi.sk/i/sQ1p1lacoxkF1w"
+        },
+        {
+          "number": "4",
+          "name": "Кузнецов Константин",
+          "points": 12,
+          "fg2": 6,
+          "fg2a": 8,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 2,
+          "url": "https://yadi.sk/i/P1ZWO58TuMc-ag"
+        },
+        {
+          "number": "9",
+          "name": "Кириллов Константин",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/2d-RqWJkE0-uOQ"
+        },
+        {
+          "number": "10",
+          "name": "Чувалов Роман",
+          "points": 15,
+          "fg2": 4,
+          "fg2a": 9,
+          "fg3": 2,
+          "fg3a": 2,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/gcfxqCpkt9lTGw"
+        },
+        {
+          "number": "24",
+          "name": "Салоу Абдул",
+          "points": 6,
+          "fg2": 3,
+          "fg2a": 6,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/xYPGWdJzWeK-ug"
+        },
+        {
+          "number": "26",
+          "name": "Фоминых Егор",
+          "points": 12,
+          "fg2": 6,
+          "fg2a": 7,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/LYwvW9ViwE3xnA"
+        },
+        {
+          "number": "28",
+          "name": "Шакиров Дамир",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "30",
+          "name": "Власов Михаил",
+          "points": 1,
+          "fg2": 0,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 1,
+          "fta": 2
+        },
+        {
+          "number": "0",
+          "name": "Владимиров Андрей",
+          "points": 6,
+          "fg2": 2,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 2,
+          "fta": 2,
+          "url": "https://yadi.sk/i/-WejDRICy2trVQ"
+        }
+      ]
+    },
+    {
+      "name": "Арслан - БГПУ",
+      "score": 59,
+      "players": [
+        {
+          "number": "1",
+          "name": "Заболотный Тимофей",
+          "points": 15,
+          "fg2": 3,
+          "fg2a": 5,
+          "fg3": 3,
+          "fg3a": 10,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/ndZ_0JZfpFa2zA"
+        },
+        {
+          "number": "2",
+          "name": "Салов Данил",
+          "points": 21,
+          "fg2": 5,
+          "fg2a": 11,
+          "fg3": 3,
+          "fg3a": 13,
+          "ft": 2,
+          "fta": 2,
+          "url": "https://yadi.sk/i/m3Jo6_2X-yfPAw"
+        },
+        {
+          "number": "4",
+          "name": "Фазлиахметов Кирилл",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 1,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/CLHKgRnzJ6DJNQ"
+        },
+        {
+          "number": "5",
+          "name": "Банников Артемий",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "6",
+          "name": "Кот Степан",
+          "points": 2,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 2,
+          "fta": 2
+        },
+        {
+          "number": "7",
+          "name": "Козырев Матвей",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/YwPjt1UO1_4Ddg"
+        },
+        {
+          "number": "11",
+          "name": "Щербаков Петр",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 5,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/vxFPF2KKvebppA"
+        },
+        {
+          "number": "13",
+          "name": "Трофимов Роман",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 3,
+          "url": "https://yadi.sk/i/qMtW9y3sFoE3kA"
+        },
+        {
+          "number": "14",
+          "name": "Горбатиков Архип",
+          "points": 4,
+          "fg2": 2,
+          "fg2a": 4,
+          "fg3": 0,
+          "fg3a": 4,
+          "ft": 0,
+          "fta": 2,
+          "url": "https://yadi.sk/i/mIZZr2S2g4hKgA"
+        },
+        {
+          "number": "15",
+          "name": "Фаткулин Алан",
+          "points": 6,
+          "fg2": 3,
+          "fg2a": 5,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/84wi01olvNMWJA"
+        }
+      ]
+    }
+  ],
+  "division": "start"
+}

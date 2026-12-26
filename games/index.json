@@ -16,6 +16,22 @@
     ]
   },
   {
+    "gameId": 1125812,
+    "date": "2026-12-26",
+    "title": "Kumpan Terra – Арслан - БГПУ",
+    "division": "start",
+    "teams": [
+      {
+        "name": "Kumpan Terra",
+        "score": 98
+      },
+      {
+        "name": "Арслан - БГПУ",
+        "score": 59
+      }
+    ]
+  },
+  {
     "gameId": 1125811,
     "date": "2026-12-26",
     "title": "Ghetto Basket – БК \"Чемпион-юниор\"",

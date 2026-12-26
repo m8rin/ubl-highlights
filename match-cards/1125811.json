@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "gameId": 1125811,
+  "date": "2026-12-26",
+  "time": "10:00",
+  "division": "start",
+  "stats": {
+    "teams": [
+      {
+        "name": "Ghetto Basket",
+        "score": 83,
+        "logo": "assets/cards/match/d47d0c189e2fb37b41de9bb9661ace4fb20d6270af7079f0ce01f9ffe92c2ed1.png"
+      },
+      {
+        "name": "БК \"Чемпион-юниор\"",
+        "score": 85,
+        "logo": "assets/cards/match/39ab0fc9ecadfa4e42bf7aa1d52d4588038f1750917ac8529089e709ba98316e.png"
+      }
+    ],
+    "periods": [
+      "11:28",
+      "16:18",
+      "25:21",
+      "21:6",
+      "10:12"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "45%",
+          "56%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "15%",
+          "24%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "61%",
+          "56%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "67",
+          "49"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "22",
+          "13"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Брындин",
+            "firstName": "Роман",
+            "value": "26",
+            "photo": "assets/cards/match/dff9c845da62917d1aca4185be7d2635ed7ced5ee5e04eb5277c7f0b27a5ae49.jpg"
+          },
+          {
+            "lastName": "Казаков",
+            "firstName": "Федор",
+            "value": "32",
+            "photo": "assets/cards/match/d99c8b3947fed11d69ef016ea426dd864a2cf14245727541e52082d8c8f4e285.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Красноперов",
+            "firstName": "Даниил",
+            "value": "19",
+            "photo": "assets/cards/match/c87bb5830fee4983a4e9a3d070cf38ee0358dc58af4a405d6386b286a98cf481.jpg"
+          },
+          {
+            "lastName": "Ишмаев",
+            "firstName": "Гордей",
+            "value": "11",
+            "photo": "assets/cards/match/26599be9830d5c4011851c917fbe4ba405ed26d0008c0191e68413b28152af17.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Красноперов",
+            "firstName": "Даниил",
+            "value": "9",
+            "photo": "assets/cards/match/c87bb5830fee4983a4e9a3d070cf38ee0358dc58af4a405d6386b286a98cf481.jpg"
+          },
+          {
+            "lastName": "Казаков",
+            "firstName": "Федор",
+            "value": "4",
+            "photo": "assets/cards/match/d99c8b3947fed11d69ef016ea426dd864a2cf14245727541e52082d8c8f4e285.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  "sourceHash": "b9beef7a4df9c49824d632d7d0104f7fb0b8e3b6294648b3ffad7b9254b38f1c"
+}

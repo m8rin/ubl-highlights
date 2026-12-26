@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "gameId": 1125810,
+  "date": "2026-12-26",
+  "time": "11:30",
+  "division": "start",
+  "stats": {
+    "teams": [
+      {
+        "name": "УФСИН по РБ",
+        "score": 46,
+        "logo": "assets/cards/match/f0c20916f46c12f966815f08d809769b2d530242559962faf06e8782c11a89a3.png"
+      },
+      {
+        "name": "Минздрав РБ",
+        "score": 56,
+        "logo": "assets/cards/match/01bdd846fef0a9b5c302d88f3f4bf08563bbd6232623850398670b45c882b178.png"
+      }
+    ],
+    "periods": [
+      "7:9",
+      "5:16",
+      "14:13",
+      "20:18"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "26%",
+          "43%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "22%",
+          "21%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "100%",
+          "40%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "56",
+          "43"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "14",
+          "17"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Лобов",
+            "firstName": "Георгий",
+            "value": "18",
+            "photo": "assets/cards/match/5e7637834ab6ee2796e0308f34d5e89df98e7b2d1b41bc1b005169214e4bbfec.jpg"
+          },
+          {
+            "lastName": "Пономарев",
+            "firstName": "Илья",
+            "value": "18",
+            "photo": "assets/cards/match/29310428c9463f6bae1e1ec9c4383b225e6e36f37e31145c3a5dd58925b79a9a.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Баранов",
+            "firstName": "Артем",
+            "value": "15",
+            "photo": "assets/cards/match/50981824e017a91bd3976e62d58695f1780ec246c675cdec184e34e83364a9e2.jpg"
+          },
+          {
+            "lastName": "Саитов",
+            "firstName": "Ильдус",
+            "value": "9",
+            "photo": "assets/cards/match/855d73de30d3de2a8ad5b0447bb86df4f9089b3d100dd89bc2dbebe2fd59b373.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Батталов",
+            "firstName": "Радмир",
+            "value": "6",
+            "photo": "assets/cards/match/86c36ec237f6ec48dfdb3aafbe67685bd51b3fc21842da4d606c45447ccf9c23.jpg"
+          },
+          {
+            "lastName": "Скочилов",
+            "firstName": "Павел",
+            "value": "9",
+            "photo": "assets/cards/match/fdb3c81c0097d6d6fe4a64fe4c0fb847e13e78704ff80b0d80136c137c58e646.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  "sourceHash": "16ec213c0b391ada8683bfe86f59020cc17bc338a374f98cacd02c2818597fcf"
+}

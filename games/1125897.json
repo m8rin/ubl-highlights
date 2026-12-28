@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-27",
+  "gameId": 1125897,
+  "title": "Киты – УКРТБ",
+  "teams": [
+    {
+      "name": "Киты",
+      "score": 63,
+      "players": [
+        {
+          "number": "8",
+          "name": "Мальцев Александр",
+          "points": 8,
+          "fg2": 4,
+          "fg2a": 10,
+          "fg3": 0,
+          "fg3a": 5,
+          "ft": 0,
+          "fta": 2,
+          "url": "https://yadi.sk/i/CX9A9VA6Z55UKw"
+        },
+        {
+          "number": "21",
+          "name": "Алексеенко Михаил",
+          "points": 11,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 3,
+          "fg3a": 7,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/wPfS1lJnkwF5WQ"
+        },
+        {
+          "number": "23",
+          "name": "Кофонов Дмитрий",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 4,
+          "fg3": 1,
+          "fg3a": 6,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/mCqfZToKXapzqA"
+        },
+        {
+          "number": "24",
+          "name": "Салаватов Артур",
+          "points": 15,
+          "fg2": 7,
+          "fg2a": 13,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 1,
+          "fta": 5,
+          "url": "https://yadi.sk/i/jPt6vC57gYYUwg"
+        },
+        {
+          "number": "27",
+          "name": "Труба Иван",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "45",
+          "name": "Якупов Шамиль",
+          "points": 16,
+          "fg2": 7,
+          "fg2a": 15,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 2,
+          "fta": 5,
+          "url": "https://yadi.sk/i/DI3LDooMnxyO4g"
+        },
+        {
+          "number": "74",
+          "name": "Рахманкулов Редик",
+          "points": 10,
+          "fg2": 2,
+          "fg2a": 6,
+          "fg3": 2,
+          "fg3a": 6,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/niO0iwSYaYwE4w"
+        }
+      ]
+    },
+    {
+      "name": "УКРТБ",
+      "score": 70,
+      "players": [
+        {
+          "number": "1",
+          "name": "Горбатиков Елисей",
+          "points": 11,
+          "fg2": 4,
+          "fg2a": 10,
+          "fg3": 1,
+          "fg3a": 8,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/wVnjHhW12XITCw"
+        },
+        {
+          "number": "4",
+          "name": "Губачев Михаил",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "7",
+          "name": "Губачев Матвей",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/_vbIixWtBBgXlg"
+        },
+        {
+          "number": "11",
+          "name": "Волков Прохор",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "12",
+          "name": "Насыров Дамир",
+          "points": 20,
+          "fg2": 9,
+          "fg2a": 16,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 2,
+          "fta": 2,
+          "url": "https://yadi.sk/i/3z0pvozTrqvfMg"
+        },
+        {
+          "number": "13",
+          "name": "Федоров Иван",
+          "points": 28,
+          "fg2": 6,
+          "fg2a": 14,
+          "fg3": 2,
+          "fg3a": 14,
+          "ft": 10,
+          "fta": 16,
+          "url": "https://yadi.sk/i/ZNU5Ne2fahzUrA"
+        },
+        {
+          "number": "55",
+          "name": "Прикот Карен",
+          "points": 9,
+          "fg2": 4,
+          "fg2a": 14,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 1,
+          "fta": 4,
+          "url": "https://yadi.sk/i/-TisItOh8Z0flA"
+        }
+      ]
+    }
+  ],
+  "division": "pretend"
+}

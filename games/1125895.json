@@ -1,0 +1,301 @@
+{
+  "date": "2026-12-27",
+  "gameId": 1125895,
+  "title": "Витязь-УАПО – Уфабаскет",
+  "teams": [
+    {
+      "name": "Витязь-УАПО",
+      "score": 88,
+      "players": [
+        {
+          "number": "4",
+          "name": "Салимов Павел",
+          "points": 8,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 8,
+          "fta": 9
+        },
+        {
+          "number": "5",
+          "name": "Овчинников Егор",
+          "points": 8,
+          "fg2": 3,
+          "fg2a": 6,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 2,
+          "fta": 3,
+          "url": "https://yadi.sk/i/XHWhSNvlc-1i1w"
+        },
+        {
+          "number": "6",
+          "name": "Трушкин Андрей",
+          "points": 15,
+          "fg2": 7,
+          "fg2a": 8,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/nvDA4TMSHADXtg"
+        },
+        {
+          "number": "8",
+          "name": "Ерков Арсений",
+          "points": 1,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 1,
+          "fta": 1
+        },
+        {
+          "number": "9",
+          "name": "Мухамадеев Артем",
+          "points": 5,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 1,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/xaGNi0u3bB3bUg"
+        },
+        {
+          "number": "10",
+          "name": "Шамсутдинов Салават",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/uXIyHt3QFxMr6A"
+        },
+        {
+          "number": "14",
+          "name": "Матузко Даниил",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/dzPKmealcDNrqg"
+        },
+        {
+          "number": "15",
+          "name": "Галимов Азат",
+          "points": 17,
+          "fg2": 6,
+          "fg2a": 14,
+          "fg3": 1,
+          "fg3a": 1,
+          "ft": 2,
+          "fta": 2,
+          "url": "https://yadi.sk/i/NMprEo1Ev4oPzA"
+        },
+        {
+          "number": "24",
+          "name": "Трубин Юрий",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/37HQ3udSsAWcYA"
+        },
+        {
+          "number": "30",
+          "name": "Чернов Денис",
+          "points": 14,
+          "fg2": 0,
+          "fg2a": 0,
+          "fg3": 4,
+          "fg3a": 7,
+          "ft": 2,
+          "fta": 2,
+          "url": "https://yadi.sk/i/7Yr6cdBDPRwB_w"
+        },
+        {
+          "number": "44",
+          "name": "Иванов Дмитрий",
+          "points": 9,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 2,
+          "fg3a": 2,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/SAkSCP6i9eYh9A"
+        },
+        {
+          "number": "71",
+          "name": "Рамазанов Денис",
+          "points": 5,
+          "fg2": 1,
+          "fg2a": 2,
+          "fg3": 1,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/QgWW314EDqtdWQ"
+        }
+      ]
+    },
+    {
+      "name": "Уфабаскет",
+      "score": 55,
+      "players": [
+        {
+          "number": "2",
+          "name": "Сарваев Алмаз",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "4",
+          "name": "Галимов Айдар",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 4,
+          "ft": 0,
+          "fta": 2
+        },
+        {
+          "number": "6",
+          "name": "Томилин Игнат",
+          "points": 15,
+          "fg2": 2,
+          "fg2a": 6,
+          "fg3": 2,
+          "fg3a": 4,
+          "ft": 5,
+          "fta": 6,
+          "url": "https://yadi.sk/i/s5OaWxwv_5SFRg"
+        },
+        {
+          "number": "8",
+          "name": "Бардаков Василий",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 6,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/hi_ko0h8jD7wzA"
+        },
+        {
+          "number": "9",
+          "name": "Волошин Андрей",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "10",
+          "name": "Кочнев Игорь",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "11",
+          "name": "Огнев Артем",
+          "points": 17,
+          "fg2": 2,
+          "fg2a": 8,
+          "fg3": 3,
+          "fg3a": 7,
+          "ft": 4,
+          "fta": 4,
+          "url": "https://yadi.sk/i/LXbq15lCzjaILA"
+        },
+        {
+          "number": "13",
+          "name": "Медведев Сергей",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 5,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 1,
+          "url": "https://yadi.sk/i/frVKF07S1-JNyg"
+        },
+        {
+          "number": "14",
+          "name": "Горев Евгений",
+          "points": 4,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 2,
+          "fta": 4,
+          "url": "https://yadi.sk/i/dvUbLzq7RszV_g"
+        },
+        {
+          "number": "16",
+          "name": "Хадыев Ильмир",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "19",
+          "name": "Тихонов Артур",
+          "points": 10,
+          "fg2": 3,
+          "fg2a": 4,
+          "fg3": 1,
+          "fg3a": 2,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/AcdVln1_qxBcIQ"
+        },
+        {
+          "number": "0",
+          "name": "Аббазов Руслан",
+          "points": 5,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 1,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/sEwdy-KlIDiZJA"
+        }
+      ]
+    }
+  ],
+  "division": "pretend"
+}

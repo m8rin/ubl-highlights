@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-27",
+  "gameId": 1125893,
+  "title": "Башнефть-Переработка – Уфаоргсинтез",
+  "teams": [
+    {
+      "name": "Башнефть-Переработка",
+      "score": 29,
+      "players": [
+        {
+          "number": "6",
+          "name": "Соболев Степан",
+          "points": 8,
+          "fg2": 4,
+          "fg2a": 8,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/DBCqEgwD5sPvSA"
+        },
+        {
+          "number": "7",
+          "name": "Мякишев Владислав",
+          "points": 3,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 1,
+          "fta": 2,
+          "url": "https://yadi.sk/i/UIoQnMAO-eVqog"
+        },
+        {
+          "number": "8",
+          "name": "Фатхуллин Денис",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 1,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/iIse5xtXWvafsg"
+        },
+        {
+          "number": "9",
+          "name": "Сафаргалин Айбулат",
+          "points": 11,
+          "fg2": 1,
+          "fg2a": 7,
+          "fg3": 3,
+          "fg3a": 14,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/C5SXBycuChAAQg"
+        },
+        {
+          "number": "11",
+          "name": "Ялилов Азат",
+          "points": 3,
+          "fg2": 0,
+          "fg2a": 6,
+          "fg3": 1,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/8wwLnN_Zm8k1Tw"
+        },
+        {
+          "number": "15",
+          "name": "Арсланов Альберт",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/d5uIvW5oDa2_zA"
+        },
+        {
+          "number": "29",
+          "name": "Кирсанов Константин",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0
+        }
+      ]
+    },
+    {
+      "name": "Уфаоргсинтез",
+      "score": 78,
+      "players": [
+        {
+          "number": "3",
+          "name": "Галяутдинов Тимур",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 2,
+          "fg3": 0,
+          "fg3a": 5,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/aF7-SxRsk-_zQQ"
+        },
+        {
+          "number": "10",
+          "name": "Сайфуллин Инсаф",
+          "points": 10,
+          "fg2": 5,
+          "fg2a": 5,
+          "fg3": 0,
+          "fg3a": 6,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/raFebnPFSqlvKw"
+        },
+        {
+          "number": "11",
+          "name": "Слепеньков Тимофей",
+          "points": 31,
+          "fg2": 7,
+          "fg2a": 8,
+          "fg3": 5,
+          "fg3a": 9,
+          "ft": 2,
+          "fta": 5,
+          "url": "https://yadi.sk/i/dPmxZVPE4l9Azg"
+        },
+        {
+          "number": "21",
+          "name": "Ишмухаметов Эмиль",
+          "points": 0,
+          "fg2": 0,
+          "fg2a": 3,
+          "fg3": 0,
+          "fg3a": 2,
+          "ft": 0,
+          "fta": 0
+        },
+        {
+          "number": "23",
+          "name": "Закиров Тимур",
+          "points": 18,
+          "fg2": 3,
+          "fg2a": 3,
+          "fg3": 4,
+          "fg3a": 6,
+          "ft": 0,
+          "fta": 2,
+          "url": "https://yadi.sk/i/XpBbWZjeOAoAiA"
+        },
+        {
+          "number": "24",
+          "name": "Варнавский Данил",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 1,
+          "fg3": 0,
+          "fg3a": 3,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/b9Umg9yWGnJd-A"
+        },
+        {
+          "number": "34",
+          "name": "Байтимиров Радмил",
+          "points": 13,
+          "fg2": 2,
+          "fg2a": 3,
+          "fg3": 3,
+          "fg3a": 5,
+          "ft": 0,
+          "fta": 0,
+          "url": "https://yadi.sk/i/ZPcQ82JdfewhAg"
+        },
+        {
+          "number": "50",
+          "name": "Абдрашитов Егор",
+          "points": 2,
+          "fg2": 1,
+          "fg2a": 5,
+          "fg3": 0,
+          "fg3a": 0,
+          "ft": 0,
+          "fta": 2,
+          "url": "https://yadi.sk/i/KEr6YcHQCf5UYg"
+        }
+      ]
+    }
+  ],
+  "division": "pretend"
+}

@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "gameId": 1125894,
+  "date": "2026-12-27",
+  "time": "14:30",
+  "division": "pretend",
+  "stats": {
+    "teams": [
+      {
+        "name": "Транснефть-Урал",
+        "score": 77,
+        "logo": "assets/cards/match/16b19fbbd92730e1f3a9b6840ff7ac21cdebb3f301d606a81f893faad513e7fd.png"
+      },
+      {
+        "name": "Avers Stones",
+        "score": 85,
+        "logo": "assets/cards/match/451d6617891ed748bd0702c0ded3fcfbee6428decbc08ffdf42ca806958b69bc.png"
+      }
+    ],
+    "periods": [
+      "11:17",
+      "20:15",
+      "20:23",
+      "11:7",
+      "12:12",
+      "3:11"
+    ],
+    "metrics": [
+      {
+        "label": "2-ОЧКОВЫЕ",
+        "values": [
+          "37%",
+          "30%"
+        ]
+      },
+      {
+        "label": "3-ОЧКОВЫЕ",
+        "values": [
+          "23%",
+          "25%"
+        ]
+      },
+      {
+        "label": "ШТРАФНЫЕ",
+        "values": [
+          "83%",
+          "67%"
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "values": [
+          "61",
+          "75"
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "values": [
+          "14",
+          "18"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "label": "ОЧКИ",
+        "players": [
+          {
+            "lastName": "Рафиков",
+            "firstName": "Рузиль",
+            "value": "29",
+            "photo": "assets/cards/match/8a1627fc1134497f26989edb471f9c5d89f121b91378c145d56b3bf17d931fd9.jpg"
+          },
+          {
+            "lastName": "Ильяшенко",
+            "firstName": "Семён",
+            "value": "35",
+            "photo": "assets/cards/match/e420b2e760ec2095f1771949e94becc5d3dc96bcfbe7af72e7b71f0896e62e6f.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПОДБОРЫ",
+        "players": [
+          {
+            "lastName": "Габдулхаков",
+            "firstName": "Шамиль",
+            "value": "17",
+            "photo": "assets/cards/match/c1699e84e4935549de0ef6bccd421a4bddc2c6700eb3e233186101aacc676c6d.jpg"
+          },
+          {
+            "lastName": "Лаврухин",
+            "firstName": "Максим",
+            "value": "22",
+            "photo": "assets/cards/match/29b70f14c661b1239eec73bcd48924765bef49302b5365696498cc469b03e639.jpg"
+          }
+        ]
+      },
+      {
+        "label": "ПЕРЕДАЧИ",
+        "players": [
+          {
+            "lastName": "Простов",
+            "firstName": "Иван",
+            "value": "4",
+            "photo": "assets/cards/match/49cd2b6a8ade85405874533de61de2e42d9a21b453aac51f88430edbc1ebf062.jpg"
+          },
+          {
+            "lastName": "Новиков",
+            "firstName": "Николай",
+            "value": "7",
+            "photo": "assets/cards/match/fabc1e39bd8a2e155f1c9a14ecf66a691cab626ba2aad4e01da8f88d6c5b64c2.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  "sourceHash": "06ae9c3c84d16c24cf02e13650aeda9ad1726fb4bc8e7e89b6645704ee863c46"
+}

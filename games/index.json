@@ -32,6 +32,22 @@
     ]
   },
   {
+    "gameId": 1125894,
+    "date": "2026-12-27",
+    "title": "Транснефть-Урал – Avers Stones",
+    "division": "pretend",
+    "teams": [
+      {
+        "name": "Транснефть-Урал",
+        "score": 77
+      },
+      {
+        "name": "Avers Stones",
+        "score": 85
+      }
+    ]
+  },
+  {
     "gameId": 1125813,
     "date": "2026-12-26",
     "title": "Уфанет – Юрматы NEXT",
